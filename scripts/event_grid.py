@@ -144,7 +144,8 @@ def patch_scores(name):
 
 
 # ---------------------------------------------------------------- stage 2: maps
-def run_map(name, thr, keep_final=False, gif=False, ev_l_hit=EV_L_HIT, modes=None):
+def run_map(name, thr, keep_final=False, gif=False, ev_l_hit=EV_L_HIT, modes=None, extra=None):
+    """extra: {label: ({window: score [24,32], NaN = unscored}, threshold)} for more classifiers (mode '<label>_k3')."""
     seq = Sequence(ALL[name])
     frames, _ = gt_frames(seq)
     keys = {i: (dk, mk) for i, dk, mk in frames}
@@ -183,11 +184,15 @@ def run_map(name, thr, keep_final=False, gif=False, ev_l_hit=EV_L_HIT, modes=Non
         density.append(((est > 0) & valid).sum() / max(valid.sum(), 1))
         mv_dil = cv2.dilate(mover.astype(np.uint8), kernel) > 0
         # causal: patch scores of the last full 50 ms window ending at or before the reference time
-        a = scores.get(int((seq.frames[i].ts - t_first) // WIN) - 1, np.full((3, 24, 32), np.nan))
+        w = int((seq.frames[i].ts - t_first) // WIN) - 1
+        a = scores.get(w, np.full((3, 24, 32), np.nan))
         with np.errstate(invalid="ignore"):
             pm = {"cfc": a[0] > thr["cfc"]["thr"], "cfc_iou": a[0] >= thr["cfc_iou"]["thr"],
                   "count": a[1] > thr["count"]["thr"]}
+            for k, (sw, th) in (extra or {}).items():
+                pm[k] = sw.get(w, np.full((24, 32), np.nan)) > th
         for k, m in pm.items():
+            cls_conf.setdefault(k, np.zeros(4))
             sc = ~np.isnan(a[2])
             g = a[2][sc] == 1
             cls_conf[k] += [(m[sc] & g).sum(), (m[sc] & ~g).sum(), g.sum(), (~g).sum()]
@@ -385,6 +390,120 @@ def main_map(fig_seq):
                "results": res}, open(OUT / "metrics.json", "w"))
 
 
+# ---------------------------------------------------------------- round-2 classifier (B1)
+V2_RUNS = Path("results/phase1_v2/runs")
+V2_CACHE = Path("D:/datasets/liquidmap_cache/phase1_v2")
+V2_ARM, V2_SEEDS = "cfc_drop", range(5)
+V2_VAL = "imo__train__scene13_dyn_test_01_000000"   # B1's held-out train (validation) sequence
+V2_FILES = {"scene13_dyn_test_05": "imo__eval__scene13_dyn_test_05_000000",
+            "scene16_d_dyn_test_01": "imo_ll__eval__scene16_d_dyn_test_01_000001",
+            "scene16_d_dyn_test_04": "imo_ll__eval__scene16_d_dyn_test_04_000000"}
+
+
+def window_rank(score, window):
+    """Within-window percentile rank in (0, 1]: the model is trained and scored for within-window ranking,
+    and its raw scores shift between windows and sequences."""
+    out = np.empty(len(score))
+    for w in np.unique(window):
+        m = np.flatnonzero(window == w)
+        out[m] = (np.argsort(np.argsort(score[m])) + 1) / len(m)
+    return out
+
+
+def v2_scores():
+    """Frozen B1 checkpoint scores (drop 0%), saved by B1's train script next to each .pt, aligned with
+    B1's cache rows. Thresholds per seed on B1's validation sequence: 2% static-patch false alarms (as
+    round 1) and B1's best-IoU rule. Returns {seed: {"thr", "iou_thr", "val", seq: {window: [24,32]}}}."""
+    from liquidmap.phase1_baselines import best_threshold, roc_auc
+    vd = np.load(V2_CACHE / f"{V2_VAL}__00.npz")
+    val_lab, val_win = vd["label"].astype(bool), vd["window"]
+    out = {}
+    for sd in V2_SEEDS:
+        r = np.load(V2_RUNS / f"{V2_ARM}_s{sd}.npz")
+        vs = r["val_score"]
+        vr = window_rank(vs, val_win)
+        o_rank = float(np.quantile(vr[~val_lab], 1 - VAL_FPR))
+        thr = float(np.quantile(vs[~val_lab], 1 - VAL_FPR))
+        ti = best_threshold(vs, val_lab)[0]
+        o = {"thr": thr, "iou_thr": ti, "val": {
+            "auc": roc_auc(vs, val_lab), "tpr": float((vs[val_lab] > thr).mean()), "fpr": float((vs[~val_lab] > thr).mean()),
+            "iou_tpr": float((vs[val_lab] > ti).mean()), "iou_fpr": float((vs[~val_lab] > ti).mean()),
+            "rank_tpr": float((vr[val_lab] > o_rank).mean()), "rank_fpr": float((vr[~val_lab] > o_rank).mean())},
+            "rank_thr": o_rank}
+        for name, fn in V2_FILES.items():
+            d = np.load(V2_CACHE / f"{fn}__00.npz")
+            sc = r[f"score/00/{fn.split('__')[-1]}"]
+            for key, val in ((name, sc), (name + "/rank", window_rank(sc, d["window"]))):
+                per = {}
+                for w in np.unique(d["window"]):
+                    m = d["window"] == w
+                    a = np.full(24 * 32, np.nan)
+                    a[d["patch"][m]] = val[m]
+                    per[int(w)] = a.reshape(24, 32)
+                o[key] = per
+            o.setdefault("auc", {})[name] = roc_auc(sc, d["label"])
+        out[sd] = o
+    return out
+
+
+def main_v2():
+    thr = thresholds()
+    v2 = v2_scores()
+    modes = ["none", FIXED, "oracle", "oracle_k3", "cfc_k3"] + [f"v2_s{sd}_k3" for sd in V2_SEEDS] + [f"v2iou_s{sd}_k3" for sd in V2_SEEDS] \
+        + [f"v2rank_s{sd}_k3" for sd in V2_SEEDS]
+    res = {}
+    for name in SEQS:
+        tic = time.time()
+        extra = {f"v2_s{sd}": (v2[sd][name], v2[sd]["thr"]) for sd in V2_SEEDS}
+        extra |= {f"v2iou_s{sd}": (v2[sd][name], v2[sd]["iou_thr"]) for sd in V2_SEEDS}
+        extra |= {f"v2rank_s{sd}": (v2[sd][name + "/rank"], v2[sd]["rank_thr"]) for sd in V2_SEEDS}
+        summ, _, info, _, _ = run_map(name, thr, modes=modes, extra=extra)
+        res[name] = {"summary": summ, "classifier_at_ref_frames": info["classifier_at_ref_frames"],
+                     "v2_auc": {sd: v2[sd]["auc"][name] for sd in V2_SEEDS}}
+        print(name, f"{time.time() - tic:.0f}s", flush=True)
+    keys = ["precision", "recall", "ghost_ratio", "static_recall_unseen", "occupied"]
+
+    def agg(src, prefix, k):   # macro over sequences per seed, then mean/std over seeds
+        v = [np.mean([r["summary"][src][f"{prefix}_s{sd}_k3"][k] for r in res.values()]) for sd in V2_SEEDS]
+        return float(np.mean(v)), float(np.std(v))
+
+    lines = ["", "## Round-2 classifier (B1 cfc_drop, 5 seeds, mean ± std over seeds; macro over the 3 sequences)", "",
+             "| map | decay | " + " | ".join(keys) + " |", "|---|---|" + "---|" * len(keys)]
+    for src in ("gt", "event"):
+        for m in ["none", FIXED, "oracle_k3", "cfc_k3"]:
+            lines.append(f"| {src} | {m} | " + " | ".join(
+                "–" if np.isnan(v := np.nanmean([r["summary"][src][m][k] for r in res.values()])) else f"{v:.3f}" if k != "occupied" else f"{v:.0f}"
+                for k in keys) + " |")
+        for pre, lab in (("v2", "round-2 CfC k3 (2% val FPR)"), ("v2iou", "round-2 CfC k3 (best-IoU thr)"),
+                         ("v2rank", "round-2 CfC k3 (within-window rank, 2% val FPR)")):
+            lines.append(f"| {src} | {lab} | " + " | ".join(
+                "–" if np.isnan(agg(src, pre, k)[0]) else (f"{agg(src, pre, k)[0]:.3f} ± {agg(src, pre, k)[1]:.3f}" if k != "occupied"
+                                                          else f"{agg(src, pre, k)[0]:.0f}") for k in keys) + " |")
+    lines += ["", "Per sequence, event map, ghost ratio / unseen static recall (round-2 = mean over 5 seeds):", "",
+              "| sequence | none | oracle_k3 | round-1 cfc_k3 | round-2 k3 (2% FPR) | round-2 k3 (IoU thr) | round-2 k3 (rank) | round-2 AUC | round-2 patch TPR / FPR at ref frames (2% ; IoU ; rank) |",
+              "|---|---|---|---|---|---|---|---|---|"]
+    for n, r in res.items():
+        e = r["summary"]["event"]
+        f = lambda m: f"{e[m]['ghost_ratio']:.3f} / {e[m]['static_recall_unseen']:.3f}"  # noqa: E731
+        mean = lambda pre, k: np.mean([e[f"{pre}_s{sd}_k3"][k] for sd in V2_SEEDS])  # noqa: E731
+        c = r["classifier_at_ref_frames"]
+        ct = lambda pre, k: np.mean([c[f"{pre}_s{sd}"][k] for sd in V2_SEEDS])  # noqa: E731
+        lines.append(f"| {n} | {f('none')} | {f('oracle_k3')} | {f('cfc_k3')} | "
+                     f"{mean('v2', 'ghost_ratio'):.3f} / {mean('v2', 'static_recall_unseen'):.3f} | "
+                     f"{mean('v2iou', 'ghost_ratio'):.3f} / {mean('v2iou', 'static_recall_unseen'):.3f} | "
+                     f"{mean('v2rank', 'ghost_ratio'):.3f} / {mean('v2rank', 'static_recall_unseen'):.3f} | "
+                     f"{np.mean(list(r['v2_auc'].values())):.3f} | "
+                     f"{ct('v2', 'patch_tpr'):.2f} / {ct('v2', 'patch_fpr'):.3f} ; {ct('v2iou', 'patch_tpr'):.2f} / {ct('v2iou', 'patch_fpr'):.3f} ; {ct('v2rank', 'patch_tpr'):.2f} / {ct('v2rank', 'patch_fpr'):.3f} |")
+    with open(OUT / "table.md", "a", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+    print("\n".join(lines))
+    m = json.load(open(OUT / "metrics.json"))
+    m["round2"] = {"arm": V2_ARM, "seeds": list(V2_SEEDS), "val_seq": V2_VAL,
+                   "thresholds": {sd: {k: v2[sd][k] for k in ("thr", "iou_thr", "rank_thr", "val")} for sd in V2_SEEDS},
+                   "results": res}
+    json.dump(m, open(OUT / "metrics.json", "w"))
+
+
 def self_check():
     """Synthetic: a static plane seen by EMVS-like sparse points must give precision 1 against itself."""
     g = VoxelGrid([-1, -1, 0], [1, 1, 2], 0.05)
@@ -400,12 +519,14 @@ def self_check():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["emvs", "tune", "map", "check"])
+    ap.add_argument("stage", choices=["emvs", "tune", "map", "v2", "check"])
     ap.add_argument("--seqs", nargs="*", default=list(SEQS))
     ap.add_argument("--fig-seq", default="scene13_dyn_test_05")
     a = ap.parse_args()
     if a.stage == "check":
         self_check(); print("ok")
+    elif a.stage == "v2":
+        main_v2()
     elif a.stage == "tune":
         tune()
     elif a.stage == "emvs":

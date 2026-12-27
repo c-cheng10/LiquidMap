@@ -10,6 +10,7 @@ classifier picks which cells decay fast, using A6's k3 rule.
 - **The round-1 CfC does nothing here.** On these sequences its patch AUC is 0.52–0.57. At the train-picked threshold it flags only 4–14% of mover patches, so CfC-k3 decay gives the same map as no decay.
 - Oracle-k3 decay works: ghost ratio drops from 0.212 to 0.142, at a cost of 0.03 unseen static recall.
 - Fixed decay removes nothing (0.216) and loses 0.07 recall. A1's and A6's pattern holds on the event map.
+- **B1's round-2 CfC (drop-trained, 5 seeds) does not close the gap either** (see "Round-2 classifier" below). At a train-picked threshold strict enough for k3, it flags 0–6% of mover patches, and the ghost ratio stays at 0.212. At B1's best-IoU threshold it flags 23–41% of movers, but also 18–24% of static patches. Ghost ratio is then 0.209 ± 0.004, about 4% of the way to oracle-k3, at a cost of 0.014 ± 0.025 unseen recall.
 
 ## Commands
 
@@ -19,6 +20,7 @@ PYTHONPATH=src .venv/Scripts/python scripts/event_grid.py emvs      # moving-eva
 PYTHONPATH=src .venv/Scripts/python scripts/event_grid.py emvs --seqs scene16_d_dyn_test_00 scene15_dyn_test_03   # train, for tune
 PYTHONPATH=src .venv/Scripts/python scripts/event_grid.py tune      # hit-weight sensitivity on train -> tune.json (reported, not adopted)
 PYTHONPATH=src .venv/Scripts/python scripts/event_grid.py map       # maps, metrics.json, table.md, figures, GIF (~3 min)
+PYTHONPATH=src .venv/Scripts/python scripts/event_grid.py v2        # round-2 classifier rows, appended to table.md and metrics.json["round2"] (~2 min); run after map
 ```
 
 Code: `scripts/event_grid.py` only. It imports A1's (`grid.py`, `gt_grid.py`), A2's (`emvs.py`), A4's
@@ -112,6 +114,44 @@ One hit (+0.85) is enough to make a voxel occupied, so single EMVS outliers poll
 | 0.25 (3) | 0.500 | 0.50 / 0.41 | 0.90 / 0.32 | 0.19 / 0.09 |
 
 (Pairs are scene15_03 / scene16_00.) Lower weights raise precision, but memory collapses: one carve (−0.4) then wipes a voxel that sparse EMVS rarely re-hits. F1 alone would pick 0.25, but that is not a map anyone wants. So the main run keeps A1's 0.85. A better fix is asymmetric (weaker carving for sparse sensors) and is untested.
+
+## Round-2 classifier (B1, `results/phase1_v2/`)
+
+Follow-up run (`event_grid.py v2`). Same maps, same frames and same grid as above. Only the classifier driving k3 changes.
+
+- **Model.** B1's drop-trained CfC with per-window context features, `results/phase1_v2/runs/cfc_drop_s{0..4}.pt`, all 5 seeds. B1 reports within-window AUC 0.666 ± 0.007 on moving-eval.
+  - I used the drop-0% patch scores that B1's train script saved next to each frozen checkpoint (`cfc_drop_s*.npz`, `score/00/<seq>`, `val_score`). They line up row for row with B1's feature cache `D:/datasets/liquidmap_cache/phase1_v2/*__00.npz`, which holds `phase1_data_v2.py`'s features, window and patch for every row.
+  - These are the frozen checkpoints' own outputs. I did not re-run the models myself.
+  - The patch AUCs I recompute (0.680 / 0.555 / 0.670 per sequence) match B1's table.
+- **Threshold.** Picked per seed on B1's validation sequence, train scene13_dyn_test_01, which is held out from B1's training. Three rules:
+  1. **2% val static-patch false alarms**, as in round 1. Val TPR is 2–4%.
+  2. **B1's best-IoU threshold**. Val TPR is 0.24–0.78 and val FPR 0.15–0.66. It varies a lot between seeds.
+  3. **Within-window rank at 2% val false alarms**: scores are replaced by their percentile within the 50 ms window. I added this because the model is trained for within-window ranking. Val TPR is 4–8%.
+- Patches are causal, and the label is copied to every pixel of the patch, as in round 1. Mean ± std is over the 5 seeds, after the macro mean over the 3 sequences.
+
+| map | decay | precision (±1 vox) | recall (±1 vox) | ghost ratio | static recall unseen |
+|---|---|---|---|---|---|
+| events | none | 0.345 | 0.729 | 0.212 | 0.611 |
+| events | oracle_k3 | 0.318 | 0.687 | **0.142** | 0.584 |
+| events | round-1 CfC k3 | 0.345 | 0.729 | 0.212 | 0.610 |
+| events | **round-2 CfC k3, 2% val FPR** | 0.345 ± 0.000 | 0.729 ± 0.000 | 0.212 ± 0.000 | 0.611 ± 0.000 |
+| events | **round-2 CfC k3, best-IoU threshold** | 0.342 ± 0.006 | 0.728 ± 0.002 | 0.209 ± 0.004 | 0.597 ± 0.025 |
+| events | **round-2 CfC k3, within-window rank** | 0.345 ± 0.000 | 0.729 ± 0.000 | 0.212 ± 0.000 | 0.611 ± 0.000 |
+| GT depth | round-2 CfC k3, best-IoU threshold | – | – | 0.127 ± 0.003 (none: 0.129, oracle_k3: 0.078) | 0.909 ± 0.049 (none: 0.940) |
+
+Patch TPR / FPR of the round-2 model at the map's reference frames, mean over seeds:
+
+| sequence | 2% val FPR | best-IoU | within-window rank |
+|---|---|---|---|
+| scene13_dyn_test_05 | 0.02 / 0.005 | 0.34 / 0.217 | 0.06 / 0.020 |
+| scene16_d_dyn_test_01 | 0.00 / 0.000 | 0.23 / 0.176 | 0.03 / 0.027 |
+| scene16_d_dyn_test_04 | 0.01 / 0.001 | 0.41 / 0.244 | 0.06 / 0.017 |
+
+**Answer: no.** CfC-k3 with the round-2 model does not move the ghost ratio toward oracle-k3 (0.142).
+- **Strict thresholds** (rules 1 and 3) keep patch false alarms near the 2% that A6 says k3 tolerates. There the model catches only 0–6% of mover patches, and k3 never triggers. The map is identical to no decay.
+- **Best-IoU threshold.** About a third of movers are caught, but about a fifth of static patches are flagged too. That is well past the 10% patch-flip rate at which A6 found every decay rule fails. The result is a 0.003 ghost reduction (4% of the 0.070 gap to oracle-k3) for 0.014 unseen recall, with a seed spread larger than the effect.
+- **Why.** A within-window AUC of 0.67 is a real ranking improvement, but it is far from the operating point k3 needs: high precision at about 2% patch false alarms. The mover-recall-vs-false-alarm curve is nearly flat in that corner.
+- **What would change this.** Phase 1 needs much higher precision at low false-alarm rates, or a decay rule that tolerates far more false alarms, before classifier-driven decay can pay off on these maps.
 
 ## Figures
 
