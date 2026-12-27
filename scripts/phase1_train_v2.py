@@ -206,7 +206,8 @@ def report():
     runs = {}
     for f in sorted((OUT / "runs").glob("*.npz")):
         arm, seed = f.stem.rsplit("_s", 1)
-        runs.setdefault(arm, {})[int(seed)] = dict(np.load(f))
+        if int(seed) < 5:  # main tables are n = 5; seeds 5-9 (drop arms) feed power_check()
+            runs.setdefault(arm, {})[int(seed)] = dict(np.load(f))
     for arm, seeds in runs.items():
         per = []
         for r in seeds.values():
@@ -270,9 +271,48 @@ def report():
     fig.savefig(OUT / "wauc_vs_drop.png", dpi=150)
 
 
+def power_check(arms=("cfc_drop", "gru_drop"), seeds=range(10), n_boot=10000):
+    """n = 10 seeds: within-window AUC per drop rate, Welch t and seed-bootstrap 95% CI of the CfC - GRU gap.
+    Adds metrics.json["power_check_n10"] and a section to table.md; the n = 5 numbers are left as they are."""
+    ev = {tg: {short(r): load(r, rate) for r in MOVING_EVAL} for tg, rate in zip(TAGS, DROP_RATES)}
+    w = {}
+    for a in arms:
+        rs = [dict(np.load(OUT / "runs" / f"{a}_s{k}.npz")) for k in seeds]
+        w[a] = {tg: np.array([metrics({n: r[f"score/{tg}/{n}"] for n in ev[tg]}, ev[tg], 0.0)["within_window"] for r in rs])
+                for tg in TAGS}
+    rng = np.random.default_rng(0)
+    out = {"arms": list(arms), "seeds": list(seeds), "n_boot": n_boot, "metric": "within_window", "rates": {}}
+    a, b = arms
+    for tg in TAGS:
+        x, y = w[a][tg], w[b][tg]
+        d = x.mean() - y.mean()
+        vx, vy = x.var(ddof=1) / len(x), y.var(ddof=1) / len(y)
+        t = d / np.sqrt(vx + vy)
+        df = (vx + vy) ** 2 / (vx ** 2 / (len(x) - 1) + vy ** 2 / (len(y) - 1))
+        from scipy.stats import t as tdist
+        boot = rng.choice(x, (n_boot, len(x))).mean(1) - rng.choice(y, (n_boot, len(y))).mean(1)
+        out["rates"][tg] = {a: {"mean": float(x.mean()), "std": float(x.std(ddof=1)), "values": x.tolist()},
+                            b: {"mean": float(y.mean()), "std": float(y.std(ddof=1)), "values": y.tolist()},
+                            "diff": float(d), "welch_t": float(t), "welch_df": float(df),
+                            "welch_p_two_sided": float(2 * tdist.sf(abs(t), df)),
+                            "boot_ci95": [float(np.percentile(boot, 2.5)), float(np.percentile(boot, 97.5))]}
+    m = json.loads((OUT / "metrics.json").read_text(encoding="utf-8"))
+    m["power_check_n10"] = out
+    (OUT / "metrics.json").write_text(json.dumps(m, indent=1), encoding="utf-8")
+    lines = ["", "**n = 10 power check: within-window AUC, drop-trained CfC vs drop-trained GRU (seeds 0-9, sample std)**", "",
+             f"| drop | {a} | {b} | CfC - GRU | Welch t (df) | p (two-sided) | bootstrap 95% CI |", "|---" * 7 + "|"]
+    for tg, r in out["rates"].items():
+        lines.append(f"| {tg}% | {r[a]['mean']:.3f} ± {r[a]['std']:.3f} | {r[b]['mean']:.3f} ± {r[b]['std']:.3f} | "
+                     f"{r['diff']:+.3f} | {r['welch_t']:.2f} ({r['welch_df']:.1f}) | {r['welch_p_two_sided']:.3f} | "
+                     f"[{r['boot_ci95'][0]:+.3f}, {r['boot_ci95'][1]:+.3f}] |")
+    tbl = (OUT / "table.md").read_text(encoding="utf-8").split("\n**n = 10 power check")[0].rstrip("\n") + "\n"
+    (OUT / "table.md").write_text(tbl + "\n".join(lines) + "\n", encoding="utf-8")
+    print("\n".join(lines))
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["train", "report", "check"])
+    ap.add_argument("mode", choices=["train", "report", "check", "power"])
     ap.add_argument("--arm", default="cfc")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--static", action="store_true", help="add the static train sequences")
@@ -290,5 +330,7 @@ if __name__ == "__main__":
     else:
         if a.mode == "train":
             train(a.arm, a.seed, a.static, a.balance, a.steps, a.patience, a.epochs, a.suffix, a.lr)
+        elif a.mode == "power":
+            power_check()
         else:
             report()

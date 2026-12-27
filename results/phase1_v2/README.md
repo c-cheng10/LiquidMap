@@ -3,11 +3,17 @@
 **Bottom line.** With per-window context features, both learned models now beat every baseline
 *within a window* on moving-eval: within-window AUC at drop 0% is CfC 0.674 ± 0.017 and GRU
 0.663 ± 0.034, against 0.568 for event count. The context is what makes the difference: the same
-models without it score 0.617 and 0.605. **H1 is not supported.** The CfC's mean is a little higher
-than the GRU's at 0–75% drop, but every gap is inside the seed spread (Welch t ≤ 1.7, n = 5). At 90% drop,
-the condition H1 is about, the two are tied (0.561 vs 0.562 when trained with drop, 0.496 vs 0.498
-when trained clean), and plain event count (0.570) is at least as good as both. Round 1's CfC
-robustness edge (pooled AUC at 90% drop) does not reappear once between-sequence effects are removed.
+models without it score 0.617 and 0.605. **H1 is not supported as a robustness claim.** At n = 5,
+the CfC's mean was a little higher than the GRU's at 0–75% drop, but every gap was inside the seed
+spread (Welch t ≤ 1.7).
+
+The n = 10 power check (drop-trained arms, section below) makes the CfC edge real at light to moderate
+drop: +0.022 to +0.026 at 0–50%, p 0.010–0.053, bootstrap CIs above 0 at every one of these rates.
+But the gap **shrinks** as drop rises: +0.010 at 75% (p 0.13, CI includes 0) and −0.005 at 90%
+(p 0.55). That is a small general accuracy edge for the CfC, not the drop robustness H1 predicts. At
+90% drop the two are tied (0.559 vs 0.564), and plain event count (0.570) is at least as good as both.
+Round 1's CfC robustness edge (pooled AUC at 90% drop) does not reappear once between-sequence
+effects are removed.
 
 Every number here is on 3 eval sequences with handheld cameras (0.2–0.37 m travel, a few tenths of a
 m/s), far below drone speeds.
@@ -152,10 +158,11 @@ gru_drop 0.158 and logreg 0.276.
   separates the low-light, mover-heavy sequence (scene16_d_01, 52% movers, few events) from the rest.
   That is the between-sequence effect the within-window metric was added to remove. The sign of event
   count flips the same way: −count gets 0.641 pooled, but +count is better within windows.
-- **H1: not supported.**
+- **H1: not supported as a robustness claim.**
   - **Clean-trained:** the CfC is ahead by 0.005–0.015 from 0% to 75% drop. The largest t is 1.0.
   - **Drop-trained:** the CfC is ahead by 0.016–0.025, with t 1.3–1.7. That is a consistent direction
-    but not significant at n = 5.
+    but not significant at n = 5. At n = 10 the gap is significant at 0–50% but not at 75% or 90%.
+    See the power check below.
   - **90% drop:** both pairs are exactly tied.
   - **Count:** both models fall to count's level at 90%. Clean-trained models fall to chance at 90%.
     Drop-trained models hold about 0.56, which is still not above count's 0.570.
@@ -166,6 +173,45 @@ gru_drop 0.158 and logreg 0.276.
 - **Drop-training helps both models under drop.** At 75% drop it adds about +0.055 for the CfC and +0.044
   for the GRU. It costs a little on clean data for the GRU (0.663 → 0.642). In round 1 it hurt; here,
   with balanced sampling, it helps.
+
+## n = 10 power check (added after the main results)
+
+Requested because the n = 5 CfC-vs-GRU gaps were inside the noise. I trained 5 more seeds (5–9) of
+`cfc_drop` and `gru_drop` with the same frozen configuration and no changes. Eval was scored once
+per new run. The n = 5 tables above are unchanged: `report` reads only seeds 0–4. The n = 10 numbers
+are in `metrics.json["power_check_n10"]` and at the end of `table.md`.
+
+```
+F="--balance --steps 100 --patience 8 --epochs 40 --lr 1e-3"
+PYTHONPATH=src .venv/Scripts/python scripts/phase1_train_v2.py train --arm cfc_drop --seed 5 $F   # seeds 5-9, both arms
+PYTHONPATH=src .venv/Scripts/python scripts/phase1_train_v2.py power
+```
+
+Within-window AUC on moving-eval, mean ± sample std over 10 seeds. The difference is CfC minus GRU,
+with a Welch t-test and a bootstrap 95% CI. The bootstrap resamples seeds within each arm, 10,000
+times.
+
+| drop | CfC, drop-trained | GRU, drop-trained | CfC − GRU | Welch t (df) | p, two-sided | bootstrap 95% CI |
+|---|---|---|---|---|---|---|
+| 0% | 0.667 ± 0.011 | 0.641 ± 0.036 | +0.026 | 2.17 (10.7) | 0.053 | [+0.005, +0.048] |
+| 25% | 0.666 ± 0.011 | 0.640 ± 0.030 | +0.025 | 2.49 (11.5) | 0.029 | [+0.007, +0.045] |
+| 50% | 0.653 ± 0.012 | 0.631 ± 0.020 | +0.022 | 2.94 (14.6) | **0.010** | [+0.008, +0.036] |
+| 75% | 0.621 ± 0.013 | 0.611 ± 0.014 | +0.010 | 1.60 (18.0) | 0.126 | [−0.001, +0.021] |
+| 90% | 0.559 ± 0.014 | 0.564 ± 0.018 | −0.005 | −0.62 (17.0) | 0.545 | [−0.018, +0.009] |
+
+Event count, for reference: 0.568 at 0% drop and 0.570 at 90%.
+
+What it shows:
+- **The CfC edge at 0–50% drop is real across seeds.** All three CIs exclude 0. With 5 rates tested, a
+  Bonferroni threshold of 0.01 leaves only the 50% point, and only just.
+- **The edge does not grow with drop.** It shrinks, from +0.026 to +0.010 to −0.005. H1's mechanism, the
+  CfC treating gaps as elapsed time, predicts the opposite. So this is a small accuracy advantage of the
+  CfC on this task, not packet-drop robustness.
+- **At 90% drop there is no difference**, and neither model beats event count.
+- The CfC is also much more consistent across seeds: its std is 0.011 against the GRU's 0.036 at 0%.
+- **Limits.** The CIs and t-tests cover seed variance only. They say nothing about the variance from
+  having only 3 eval sequences and 191 mixed windows, which is likely larger. A different set of eval
+  sequences could move both arms together, or apart.
 
 ## Caveats
 
