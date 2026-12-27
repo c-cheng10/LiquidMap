@@ -1,0 +1,11 @@
+scene13_dyn_test_01_000000: 133 windows (stride 4) in 203s
+scene13_dyn_test_02_000000: 259 windows (stride 4) in 359s
+scene13_dyn_test_03_000000: 256 windows (stride 4) in 358s
+scene14_dyn_test_00_000000: 161 windows (stride 4) in 235s
+scene14_dyn_test_01_000000: 134 windows (stride 4) in 167s
+scene14_dyn_test_02_000000: 108 windows (stride 4) in 87s
+scene15_dyn_test_00_000000: 130 windows (stride 4) in 119s
+scene15_dyn_test_03_000000: 116 windows (stride 4) in 114s
+scene15_dyn_test_04_000000: 186 windows (stride 4) in 166s
+scene15_dyn_test_06_000000: 28 windows (stride 4) in 20s
+scene6_dyn_train_03_000000: 34 windows (stride 4) in 20s
