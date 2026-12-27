@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+results/**/*.ply
+results/**/*.npz
+results/**/*.pt
+data/
+*.tar.gz
