@@ -131,6 +131,46 @@ def build(rel, rate, seed=0):
             "window": np.array(W, np.int32), "patch": np.array(P, np.int16), "travel_m": camera_travel_m(seq)}
 
 
+def build_grid(rel, rate, seed=0):
+    """Round 3: context of EVERY patch in every window, [n_windows, 768, N_CTX] float16, from the seen events.
+    Same draws as build(), so rows for labelled patches equal build()'s ctx. Used for temporal features."""
+    seq = Sequence(DATA / rel)
+    gyro_cam = lambda tt: seq.gyro_at(tt + IMU_DT) @ R_CI.T
+    wb = window_bounds(seq, WINDOW_S)
+    n_all = (seq.width // PATCH) * (seq.height // PATCH)
+    out = np.zeros((len(wb), n_all, N_CTX), np.float16)
+    for w, (t0, t1) in enumerate(wb):
+        t, x, y, p = events(seq, t0, t1)
+        seen = np.random.default_rng([seed, w]).random(len(t)) >= rate
+        if seen.sum() > 1:
+            w_imu = gyro_cam(np.array([0.5 * (t0 + t1)]))[0]
+            out[w] = window_context(seq, t[seen], x[seen], y[seen], w_imu, np.random.default_rng([seed, w, 1]))
+    return out
+
+
+def load_grid(rel, rate):
+    f = CACHE / "grid" / f"{rel.replace('/', '__')}__{tag(rate)}.npy"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        np.save(f, build_grid(rel, rate))
+    return np.load(f)
+
+
+def _grid_job(a):
+    load_grid(*a)
+    return a
+
+
+def build_grids(workers=10):
+    from multiprocessing import Pool
+    jobs = [(r, d) for r in MOVING_TRAIN + MOVING_EVAL for d in DROP_RATES]
+    # biggest first so the pool finishes together
+    jobs.sort(key=lambda j: -Sequence(DATA / j[0]).t.shape[0])
+    with Pool(workers) as pool:
+        for j in pool.imap_unordered(_grid_job, jobs):
+            print("grid", j, flush=True)
+
+
 def cache_file(rel, rate):
     return CACHE / f"{rel.replace('/', '__')}__{tag(rate)}.npz"
 
@@ -172,5 +212,7 @@ if __name__ == "__main__":
         ctx = window_context(seq, t, x, y, np.array([0.1, -0.3, 0.05]), np.random.default_rng(0))
         assert ctx.shape == (768, N_CTX) and np.isfinite(ctx).all()
         print("ok", len(mine), "patches; ctx of first:", ctx[pid[0]].round(2) if len(pid) else None)
+    elif sys.argv[1:] == ["grids"]:
+        build_grids()
     else:
         build_all(train_drop=sys.argv[1:] == ["train_drop"])

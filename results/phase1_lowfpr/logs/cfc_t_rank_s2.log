@@ -1,0 +1,17 @@
+cfc_t_rank 2 {'epoch': 0, 'val_recall2': 0.03507549361207898, 'val_wauc': 0.6441382367731464}
+cfc_t_rank 2 {'epoch': 1, 'val_recall2': 0.04645760743321719, 'val_wauc': 0.6677044876108168}
+cfc_t_rank 2 {'epoch': 2, 'val_recall2': 0.05063879210220674, 'val_wauc': 0.6550703438059774}
+cfc_t_rank 2 {'epoch': 3, 'val_recall2': 0.0578397212543554, 'val_wauc': 0.6518488721032693}
+cfc_t_rank 2 {'epoch': 4, 'val_recall2': 0.06898954703832752, 'val_wauc': 0.6605156769996711}
+cfc_t_rank 2 {'epoch': 5, 'val_recall2': 0.06318234610917538, 'val_wauc': 0.6568799556604709}
+cfc_t_rank 2 {'epoch': 6, 'val_recall2': 0.06620209059233449, 'val_wauc': 0.6738099770967199}
+cfc_t_rank 2 {'epoch': 7, 'val_recall2': 0.07131242740998839, 'val_wauc': 0.6818783621761161}
+cfc_t_rank 2 {'epoch': 8, 'val_recall2': 0.06387921022067364, 'val_wauc': 0.6522708165210634}
+cfc_t_rank 2 {'epoch': 9, 'val_recall2': 0.06875725900116145, 'val_wauc': 0.6565889703382716}
+cfc_t_rank 2 {'epoch': 10, 'val_recall2': 0.049477351916376304, 'val_wauc': 0.6594948204040701}
+cfc_t_rank 2 {'epoch': 11, 'val_recall2': 0.018583042973286876, 'val_wauc': 0.664452392131333}
+cfc_t_rank 2 {'epoch': 12, 'val_recall2': 0.03484320557491289, 'val_wauc': 0.6652180866924621}
+cfc_t_rank 2 {'epoch': 13, 'val_recall2': 0.02531939605110337, 'val_wauc': 0.6607633144613322}
+cfc_t_rank 2 {'epoch': 14, 'val_recall2': 0.021602787456445994, 'val_wauc': 0.6404807891047649}
+cfc_t_rank 2 {'epoch': 15, 'val_recall2': 0.014401858304297329, 'val_wauc': 0.660633314746851}
+done cfc_t_rank 2 val_recall2 0.07131242740998839

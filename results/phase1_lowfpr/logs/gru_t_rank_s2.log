@@ -1,0 +1,11 @@
+gru_t_rank 2 {'epoch': 0, 'val_recall2': 0.06550522648083623, 'val_wauc': 0.6194430407695718}
+gru_t_rank 2 {'epoch': 1, 'val_recall2': 0.06759581881533101, 'val_wauc': 0.6388373328563298}
+gru_t_rank 2 {'epoch': 2, 'val_recall2': 0.06434378629500581, 'val_wauc': 0.6480806145221721}
+gru_t_rank 2 {'epoch': 3, 'val_recall2': 0.06295005807200929, 'val_wauc': 0.6632384020297507}
+gru_t_rank 2 {'epoch': 4, 'val_recall2': 0.06759581881533101, 'val_wauc': 0.6506000144749454}
+gru_t_rank 2 {'epoch': 5, 'val_recall2': 0.04227642276422764, 'val_wauc': 0.6600783951512866}
+gru_t_rank 2 {'epoch': 6, 'val_recall2': 0.04413472706155633, 'val_wauc': 0.6769241777943207}
+gru_t_rank 2 {'epoch': 7, 'val_recall2': 0.05969802555168409, 'val_wauc': 0.6715257017123059}
+gru_t_rank 2 {'epoch': 8, 'val_recall2': 0.06318234610917538, 'val_wauc': 0.6759600408099193}
+gru_t_rank 2 {'epoch': 9, 'val_recall2': 0.056678281068524974, 'val_wauc': 0.6632365391840098}
+done gru_t_rank 2 val_recall2 0.06759581881533101

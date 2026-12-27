@@ -1,0 +1,11 @@
+cfc_rank 4 {'epoch': 0, 'val_recall2': 0.05505226480836237, 'val_wauc': 0.617803346732125}
+cfc_rank 4 {'epoch': 1, 'val_recall2': 0.06643437862950058, 'val_wauc': 0.6363678543124839}
+cfc_rank 4 {'epoch': 2, 'val_recall2': 0.047386759581881537, 'val_wauc': 0.6461735042131954}
+cfc_rank 4 {'epoch': 3, 'val_recall2': 0.056678281068524974, 'val_wauc': 0.6340659910624168}
+cfc_rank 4 {'epoch': 4, 'val_recall2': 0.04088269454123113, 'val_wauc': 0.6461942832254611}
+cfc_rank 4 {'epoch': 5, 'val_recall2': 0.06155632984901278, 'val_wauc': 0.622598439717999}
+cfc_rank 4 {'epoch': 6, 'val_recall2': 0.05389082462253194, 'val_wauc': 0.6504446894517835}
+cfc_rank 4 {'epoch': 7, 'val_recall2': 0.053426248548199766, 'val_wauc': 0.6188288116212456}
+cfc_rank 4 {'epoch': 8, 'val_recall2': 0.029732868757259, 'val_wauc': 0.6258728837178188}
+cfc_rank 4 {'epoch': 9, 'val_recall2': 0.027177700348432057, 'val_wauc': 0.5880741633469795}
+done cfc_rank 4 val_recall2 0.06643437862950058

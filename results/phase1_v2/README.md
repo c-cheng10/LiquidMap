@@ -213,6 +213,11 @@ What it shows:
   having only 3 eval sequences and 191 mixed windows, which is likely larger. A different set of eval
   sequences could move both arms together, or apart.
 
+## Round 3 follow-up: low false-alarm regime
+
+See `results/phase1_lowfpr/README.md`. At 2% static-patch FPR every model flags only 3–6% of mover
+patches. B2's k3 map rule needs about 50%. A partial-AUC loss and temporal features did not change that.
+
 ## Caveats
 
 - **Only 3 eval sequences** (191 windows with both classes). Two of the three are low-light imo_ll.
