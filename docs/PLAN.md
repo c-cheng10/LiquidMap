@@ -36,3 +36,14 @@ Limit torch to 4 threads per process (`torch.set_num_threads(4)`) because severa
 | A3 | Phase 1 non-learned baselines: event count, IMU-rotation contrast maximization | `src/liquidmap/phase1_baselines.py`, `scripts/phase1_baselines.py`, `results/phase1_baselines/` |
 | A4 | Phase 1 learned: CfC vs GRU packet classifiers, matched params, drop-rate test | `src/liquidmap/phase1_models.py`, `src/liquidmap/phase1_data.py`, `scripts/phase1_train.py`, `results/phase1_learned/` |
 | A5 | Novelty check (Phase 1.0): literature search on the gap | `docs/NOVELTY.md` |
+
+## Round 2 (added 03:30): moving-camera protocol
+
+Round 1 finding: the IMO eval cameras barely move (max travel 0.37–0.55 m, median speed ≤ 0.1 m/s on most), so event count beat every motion-based method. Round 2 adds the low-light IMO set (`D:/datasets/evimo2/npz/left_camera/imo_ll`, 195 MB) and defines a protocol on sequences where the camera actually moves (mean speed ≥ 0.14 m/s or median rotation ≥ 0.14 rad/s):
+
+- **Moving-train:** imo/train scene13_dyn_test_01, scene13_dyn_test_02, scene14_dyn_test_00, scene14_dyn_test_01, scene15_dyn_test_03; imo_ll/train scene16_d_dyn_test_00, scene16_d_dyn_test_02. Use one of these as validation.
+- **Moving-eval:** imo/eval scene13_dyn_test_05; imo_ll/eval scene16_d_dyn_test_01_000001, scene16_d_dyn_test_04_000000.
+- The static train sequences may be added to training, but scoring uses moving-eval only.
+- Report the round-1 metrics (pooled AUC, per-sequence AUC, patch IoU, drop-rate curve). Also report the **within-window AUC**: the mean over windows of the AUC among patches in the same window, for windows that contain both classes. This removes the between-sequence and between-window effects that let models "win" pooled AUC without finding movers.
+
+Even moving-camera speeds here (0.2–0.3 m/s handheld) are far below drone speeds. State that in every results README.
