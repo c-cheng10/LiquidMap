@@ -1,0 +1,142 @@
+{
+ "sequences": [
+  "scene13_dyn_test_00_000000",
+  "scene13_dyn_test_05_000000",
+  "scene14_dyn_test_03_000000",
+  "scene14_dyn_test_04_000000",
+  "scene14_dyn_test_05_000000",
+  "scene15_dyn_test_01_000000",
+  "scene15_dyn_test_02_000000",
+  "scene15_dyn_test_05_000000"
+ ],
+ "best_fixed_objective": 0.7594284322122375,
+ "fa_tolerance": {
+  "gt|base": 0.012563627543331114,
+  "gt|k3": 0.04022143161738545,
+  "now|base": 0.00882275973119379,
+  "now|k3": 0.030588009554977678
+ },
+ "results": {
+  "gt|base|0": {
+   "ghost": 0.0,
+   "recall_unseen": 0.7965108786236197,
+   "objective": 0.7965108786236197,
+   "objective_std": 0.0
+  },
+  "gt|base|0.01": {
+   "ghost": 0.0,
+   "recall_unseen": 0.7659976282803419,
+   "objective": 0.7659976282803419,
+   "objective_std": 0.0009255276015074273
+  },
+  "gt|base|0.02": {
+   "ghost": 0.0,
+   "recall_unseen": 0.7403730164478114,
+   "objective": 0.7403730164478114,
+   "objective_std": 0.001842551666965334
+  },
+  "gt|base|0.05": {
+   "ghost": 0.0,
+   "recall_unseen": 0.6703199616085876,
+   "objective": 0.6703199616085876,
+   "objective_std": 0.0009384537631159964
+  },
+  "gt|base|0.1": {
+   "ghost": 0.0,
+   "recall_unseen": 0.5898239877662762,
+   "objective": 0.5898239877662762,
+   "objective_std": 0.0013746399348521085
+  },
+  "gt|k3|0": {
+   "ghost": 0.00805396795582481,
+   "recall_unseen": 0.7996891277790131,
+   "objective": 0.7916351598231883,
+   "objective_std": 0.0
+  },
+  "gt|k3|0.01": {
+   "ghost": 0.008054704000823872,
+   "recall_unseen": 0.7975556717652701,
+   "objective": 0.7895009677644461,
+   "objective_std": 0.00027161358167893243
+  },
+  "gt|k3|0.02": {
+   "ghost": 0.008062294251315672,
+   "recall_unseen": 0.7907555772931748,
+   "objective": 0.782693283041859,
+   "objective_std": 8.279383229157796e-05
+  },
+  "gt|k3|0.05": {
+   "ghost": 0.008087551640193582,
+   "recall_unseen": 0.756265695591278,
+   "objective": 0.7481781439510845,
+   "objective_std": 0.0015621057461502337
+  },
+  "gt|k3|0.1": {
+   "ghost": 0.008131058112894675,
+   "recall_unseen": 0.7047455203524454,
+   "objective": 0.6966144622395506,
+   "objective_std": 0.0009958233514694216
+  },
+  "now|base|0": {
+   "ghost": 0.011783533421015234,
+   "recall_unseen": 0.7981051797207515,
+   "objective": 0.7863216462997362,
+   "objective_std": 0.0
+  },
+  "now|base|0.01": {
+   "ghost": 0.011598212473230791,
+   "recall_unseen": 0.7674382238799585,
+   "objective": 0.7558400114067277,
+   "objective_std": 0.0008851359162041152
+  },
+  "now|base|0.02": {
+   "ghost": 0.011489828237144728,
+   "recall_unseen": 0.7417954408473576,
+   "objective": 0.7303056126102131,
+   "objective_std": 0.0018383158044237942
+  },
+  "now|base|0.05": {
+   "ghost": 0.010844902305929839,
+   "recall_unseen": 0.6716912155989467,
+   "objective": 0.6608463132930168,
+   "objective_std": 0.0010031186709920684
+  },
+  "now|base|0.1": {
+   "ghost": 0.010167218804626088,
+   "recall_unseen": 0.5910426262,
+   "objective": 0.580875407395374,
+   "objective_std": 0.0014471214688213153
+  },
+  "now|k3|0": {
+   "ghost": 0.020747710250270536,
+   "recall_unseen": 0.8008068590374632,
+   "objective": 0.7800591487871926,
+   "objective_std": 0.0
+  },
+  "now|k3|0.01": {
+   "ghost": 0.02062639837491711,
+   "recall_unseen": 0.7987137460061277,
+   "objective": 0.7780873476312106,
+   "objective_std": 0.0003307857199838147
+  },
+  "now|k3|0.02": {
+   "ghost": 0.020418103919221223,
+   "recall_unseen": 0.7919546858435748,
+   "objective": 0.7715365819243535,
+   "objective_std": 6.027073383483486e-05
+  },
+  "now|k3|0.05": {
+   "ghost": 0.02009956439949424,
+   "recall_unseen": 0.7573289907175602,
+   "objective": 0.737229426318066,
+   "objective_std": 0.0016497164969167795
+  },
+  "now|k3|0.1": {
+   "ghost": 0.019512769378030596,
+   "recall_unseen": 0.705816601247078,
+   "objective": 0.6863038318690475,
+   "objective_std": 0.0010175802057922998
+  }
+ },
+ "now_share_of_gt_mover_pixels": 0.315695884772515
+}

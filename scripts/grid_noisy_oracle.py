@@ -159,7 +159,9 @@ def patch_mask(win_frames, seq, h, w):
     return (mv >= 0.5 * n) & (n > 0), n > 0
 
 
-def run_sequence(path, sets, frame_step, seq_idx, variants):
+def run_sequence(path, sets, frame_step, seq_idx, variants, oracle=None):
+    """oracle: optional fn(seq, frame index, mask key, GT mover mask) -> mask that replaces the GT mover mask as the
+    clean label the pixel noise degrades (D1's 'moving now' oracle). Metrics stay on the GT mask."""
     seq = Sequence(path)
     frames, _ = gt_frames(seq)
     rays, u, v = pixel_rays(seq.K, seq.D, seq.width, seq.height, STRIDE)
@@ -188,7 +190,7 @@ def run_sequence(path, sets, frame_step, seq_idx, variants):
         fv = frame_voxels(g0, depth, mover, T, rays, u, v, full_rays=full)
         hi_, inv, sel = lattice_hits(g0, depth, T, rays, u, v)
         assert np.array_equal(hi_, fv["hit"]), "lattice_hits must reproduce frame_voxels' hit set"
-        gt_lat = mover[v, u]
+        gt_lat = (mover if oracle is None else oracle(seq, i, mk, mover))[v, u]
         valid = depth[v, u] > 0
         t = seq.frames[i].ts - t0
         w = win_of(i)

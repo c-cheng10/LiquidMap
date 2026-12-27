@@ -467,7 +467,7 @@ def main_v2():
         v = [np.mean([r["summary"][src][f"{prefix}_s{sd}_k3"][k] for r in res.values()]) for sd in V2_SEEDS]
         return float(np.mean(v)), float(np.std(v))
 
-    lines = ["", "## Round-2 classifier (B1 cfc_drop, 5 seeds, mean ± std over seeds; macro over the 3 sequences)", "",
+    lines = ["", f"## Round-2 classifier (B1 {V2_ARM}, 5 seeds, mean ± std over seeds; macro over the 3 sequences)", "",
              "| map | decay | " + " | ".join(keys) + " |", "|---|---|" + "---|" * len(keys)]
     for src in ("gt", "event"):
         for m in ["none", FIXED, "oracle_k3", "cfc_k3"]:
@@ -497,8 +497,8 @@ def main_v2():
     with open(OUT / "table.md", "a", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
     print("\n".join(lines))
-    m = json.load(open(OUT / "metrics.json"))
-    m["round2"] = {"arm": V2_ARM, "seeds": list(V2_SEEDS), "val_seq": V2_VAL,
+    m = json.load(open(OUT / "metrics.json")) if (OUT / "metrics.json").exists() else {}   # D1 reruns v2 into a new OUT
+    m["round2"] = {"arm": V2_ARM, "runs": str(V2_RUNS), "seeds": list(V2_SEEDS), "val_seq": V2_VAL,
                    "thresholds": {sd: {k: v2[sd][k] for k in ("thr", "iou_thr", "rank_thr", "val")} for sd in V2_SEEDS},
                    "results": res}
     json.dump(m, open(OUT / "metrics.json", "w"))

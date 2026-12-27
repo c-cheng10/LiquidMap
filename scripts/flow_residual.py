@@ -28,6 +28,7 @@ from liquidmap.evimo import Sequence
 from liquidmap.phase1_baselines import (PATCH, MIN_EVENTS, events, patch_labels, patch_sharpness, roc_auc,
                                         undistort_lut, window_bounds)
 from liquidmap.phase1_data_v2 import DATA, MOVING_EVAL
+from liquidmap.moving_now import NOW_PX, distort_to_pix, object_indep_px, window_indep_px  # shared 'moving now' code
 
 OUT = Path("results/flow_residual")
 CACHE = Path("D:/datasets/liquidmap_cache/flow_residual")
@@ -54,17 +55,6 @@ class Poses:
         out[:3, :3] = self.slerp([t]).as_matrix()[0]
         out[:3, 3] = [np.interp(t, self.ts, self.p[:, k]) for k in range(3)]
         return out
-
-
-def distort_to_pix(xn, K, D):
-    """Normalised undistorted coords [..., 2] -> distorted pixels (radtan k1 k2 p1 p2, same model as A3)."""
-    k1, k2, p1, p2 = np.r_[D.ravel(), np.zeros(4)][:4]
-    x, y = xn[..., 0], xn[..., 1]
-    r2 = x * x + y * y
-    rad = 1 + k1 * r2 + k2 * r2 * r2
-    xd = x * rad + 2 * p1 * x * y + p2 * (r2 + 2 * x * x)
-    yd = y * rad + p1 * (r2 + 2 * y * y) + 2 * p2 * x * y
-    return np.stack([K[0, 0] * xd + K[0, 2], K[1, 1] * yd + K[1, 2]], -1)
 
 
 def filled_depth(seq, fi):
@@ -268,20 +258,7 @@ def run_sequence(rel, stride=1):
         P["win"].append(np.full(len(pid), k)); P["pid"].append(pid); P["label"].append(label)
         P["count"].append(cnt[pid].astype(float))
         # independent motion of each mover object over this window; events/patches inherit their object's
-        near = lambda tq: int(np.argmin(np.abs(seq.frame_ts - tq)))
-        fi = near(0.5 * (t0 + t1))
-        ip = object_indep_px(seq, fi, near(t0), near(t1), lut)
-        oid = seq.mask(fi)[ev["y"], ev["x"]]
-        ev_ip = np.array([ip.get(o, (np.nan,))[0] for o in range(oid.max() + 1)])[oid] if len(oid) else np.zeros(0)
-        ev_ip[oid == 0] = np.nan
-        ev["indep_px"] = np.where(ev["lab"] == 1, ev_ip, np.nan)
-        mv = ev["lab"] == 1
-        # patch: median independent motion over its mover events (nan if none / unknown)
-        pi = np.full(n_pat, np.nan)
-        for q in np.unique(gid[mv]):
-            vals = ev["indep_px"][mv & (gid == q)]
-            if np.isfinite(vals).any():
-                pi[q] = np.nanmedian(vals)
+        ev["indep_px"], pi = window_indep_px(seq, t0, t1, ev["x"], ev["y"], ev["lab"], lut)
         P["indep_px"].append(pi[pid])
         gain, gflow = patch_gain(ev, n_pat, rng)
         P["gain"].append(gain[pid]); P["gain_flow"].append(gflow[pid])
@@ -350,7 +327,7 @@ def metrics(s, l, g, train_s=None, train_l=None):
     return out
 
 
-NOW_PX = 2.0  # "moving now": the object's independent motion over the 50 ms window is at least this many px
+# NOW_PX ("moving now": independent motion over the 50 ms window >= this many px) lives in liquidmap.moving_now
 
 
 def gather(rels, level, name, proto="all"):
@@ -502,31 +479,6 @@ def check():
         print("window", k, "IWE var warp / none / reversed", np.round(var, 3), "median |flow| px/s", np.median(np.linalg.norm(f, axis=1)).round(1))
         assert var[0] > var[1] > var[2], var
     print("ok")
-
-
-def object_indep_px(seq, fi, i0, i1, lut):
-    """{object id: median px of independent motion between frames i0 and i1} for movers visible (with GT
-    depth) in frame fi: displacement from GT object + camera poses minus what ego-motion alone gives."""
-    m, d = seq.mask(fi), seq.depth_m(fi)
-    out = {}
-    for obj in seq.movers:
-        key = str(obj)
-        if not all(key in seq.frames[i].T_co for i in (fi, i0, i1)):
-            continue
-        yy, xx = np.nonzero((m == obj) & (d > 0))
-        if len(yy) < 20:
-            continue
-        X = np.concatenate([lut[yy, xx], np.ones((len(yy), 1))], 1) * d[yy, xx, None]
-        Xo = X @ np.linalg.inv(seq.frames[fi].T_co[key])[:3, :3].T + np.linalg.inv(seq.frames[fi].T_co[key])[:3, 3]
-        Xw = X @ seq.frames[fi].T_wc[:3, :3].T + seq.frames[fi].T_wc[:3, 3]
-
-        def proj(T, P):
-            Y = P @ T[:3, :3].T + T[:3, 3]
-            return distort_to_pix(Y[:, :2] / Y[:, 2:], seq.K, seq.D)
-        true = proj(seq.frames[i1].T_co[key], Xo) - proj(seq.frames[i0].T_co[key], Xo)
-        ego = proj(np.linalg.inv(seq.frames[i1].T_wc), Xw) - proj(np.linalg.inv(seq.frames[i0].T_wc), Xw)
-        out[obj] = (float(np.median(np.linalg.norm(true - ego, axis=1))), float(np.median(np.linalg.norm(ego, axis=1))))
-    return out
 
 
 def motion(step=3, gap=3):
