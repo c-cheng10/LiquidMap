@@ -114,12 +114,9 @@ class Sequence:
 
     # ---- events ----
     def event_range(self, t0, t1):
-        """Index range [a, b) of events with t0 <= t < t1 (uses the coarse index, then searchsorted)."""
-        lo = max(int(t0 / self.discretization) - 1, 0)
-        hi = min(int(t1 / self.discretization) + 2, len(self.index) - 1)
-        a0, b0 = int(self.index[lo]), int(self.index[hi]) if hi < len(self.index) else len(self.t)
-        seg = self.t[a0:b0]
-        return a0 + int(np.searchsorted(seg, t0)), a0 + int(np.searchsorted(seg, t1))
+        """Index range [a, b) of events with t0 <= t < t1 (binary search on the memory-mapped times)."""
+        t = self.t.ravel()
+        return int(np.searchsorted(t, t0)), int(np.searchsorted(t, t1))
 
     def events(self, t0, t1):
         """(t [N] float64, x [N] int, y [N] int, p [N] int8 in {-1,+1}) for t0 <= t < t1."""
