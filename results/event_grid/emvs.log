@@ -1,0 +1,252 @@
+scene16_d_dyn_test_04 frame 0: skipped (baseline 0.000 m)
+scene16_d_dyn_test_04 frame 2: skipped (baseline 0.001 m)
+scene16_d_dyn_test_04 frame 4: skipped (baseline 0.001 m)
+scene16_d_dyn_test_04 frame 6: skipped (baseline 0.001 m)
+scene16_d_dyn_test_04 frame 8: skipped (baseline 0.002 m)
+scene16_d_dyn_test_04 frame 10: skipped (baseline 0.002 m)
+scene16_d_dyn_test_04 frame 12: skipped (baseline 0.002 m)
+scene16_d_dyn_test_04 frame 14: skipped (baseline 0.003 m)
+scene16_d_dyn_test_04 frame 16: skipped (baseline 0.003 m)
+scene16_d_dyn_test_04 frame 18: skipped (baseline 0.003 m)
+scene16_d_dyn_test_04 frame 20: skipped (baseline 0.004 m)
+scene16_d_dyn_test_04 frame 22: skipped (baseline 0.004 m)
+scene16_d_dyn_test_04 frame 24: skipped (baseline 0.004 m)
+scene16_d_dyn_test_04 frame 26: skipped (baseline 0.005 m)
+scene16_d_dyn_test_04 frame 28: skipped (baseline 0.005 m)
+scene16_d_dyn_test_04 frame 30: skipped (baseline 0.006 m)
+scene16_d_dyn_test_04 frame 32: skipped (baseline 0.006 m)
+scene16_d_dyn_test_04 frame 34: skipped (baseline 0.007 m)
+scene16_d_dyn_test_04 frame 36: skipped (baseline 0.007 m)
+scene16_d_dyn_test_04 frame 38: skipped (baseline 0.007 m)
+scene16_d_dyn_test_04 frame 40: skipped (baseline 0.008 m)
+scene16_d_dyn_test_04 frame 42: skipped (baseline 0.008 m)
+scene16_d_dyn_test_04 frame 44: skipped (baseline 0.009 m)
+scene16_d_dyn_test_04 frame 46: skipped (baseline 0.010 m)
+scene16_d_dyn_test_04 frame 48: skipped (baseline 0.010 m)
+scene16_d_dyn_test_04 frame 50: skipped (baseline 0.011 m)
+scene16_d_dyn_test_04 frame 52: skipped (baseline 0.011 m)
+scene16_d_dyn_test_04 frame 54: skipped (baseline 0.012 m)
+scene16_d_dyn_test_04 frame 56: skipped (baseline 0.011 m)
+scene16_d_dyn_test_04 frame 58: skipped (baseline 0.010 m)
+scene16_d_dyn_test_04 frame 60: skipped (baseline 0.008 m)
+scene16_d_dyn_test_04 frame 62: skipped (baseline 0.005 m)
+scene16_d_dyn_test_04 frame 64: skipped (baseline 0.007 m)
+scene16_d_dyn_test_04 frame 66: skipped (baseline 0.008 m)
+scene16_d_dyn_test_04 frame 68: skipped (baseline 0.009 m)
+scene16_d_dyn_test_04 frame 70: skipped (baseline 0.010 m)
+scene16_d_dyn_test_04 frame 72: skipped (baseline 0.010 m)
+scene16_d_dyn_test_04 frame 74: skipped (baseline 0.012 m)
+scene16_d_dyn_test_04 frame 76: skipped (baseline 0.018 m)
+scene16_d_dyn_test_04 frame 80 t=1.35 w=0.5 base=0.042 ev=265728 3.6s
+scene16_d_dyn_test_04 frame 82 t=1.38 w=0.25 base=0.060 ev=249606 3.6s
+scene16_d_dyn_test_04 frame 86 t=1.45 w=0.25 base=0.101 ev=279877 3.6s
+scene16_d_dyn_test_04 frame 88 t=1.48 w=0.25 base=0.121 ev=273639 3.0s
+scene16_d_dyn_test_04 frame 92 t=1.55 w=0.25 base=0.153 ev=211399 2.0s
+scene16_d_dyn_test_04 frame 94 t=1.58 w=0.25 base=0.163 ev=158418 1.4s
+scene16_d_dyn_test_04 frame 98 t=1.65 w=0.25 base=0.169 ev=81013 0.7s
+scene16_d_dyn_test_04 frame 100 t=1.68 w=0.25 base=0.164 ev=68440 0.6s
+scene16_d_dyn_test_04 frame 104 t=1.75 w=0.25 base=0.146 ev=62627 0.5s
+scene16_d_dyn_test_04 frame 106 t=1.78 w=0.25 base=0.135 ev=69151 0.7s
+scene16_d_dyn_test_04 frame 110 t=1.85 w=0.25 base=0.109 ev=78435 0.9s
+scene16_d_dyn_test_04 frame 112 t=1.88 w=0.25 base=0.096 ev=82119 1.0s
+scene16_d_dyn_test_04 frame 116 t=1.95 w=0.25 base=0.071 ev=81485 1.0s
+scene16_d_dyn_test_04 frame 118 t=1.98 w=0.25 base=0.060 ev=77035 1.1s
+scene16_d_dyn_test_04 frame 122 t=2.05 w=0.5 base=0.164 ev=128142 1.2s
+scene16_d_dyn_test_04 frame 124 t=2.08 w=0.5 base=0.141 ev=123821 1.3s
+scene16_d_dyn_test_04 frame 128 t=2.15 w=0.5 base=0.097 ev=123308 1.4s
+scene16_d_dyn_test_04 frame 130 t=2.18 w=0.5 base=0.069 ev=123808 1.6s
+scene16_d_dyn_test_04 frame 134 t=2.25 w=0.5 base=0.043 ev=126696 1.5s
+scene16_d_dyn_test_04 frame 136 t=2.28 w=0.5 base=0.030 ev=126305 1.6s
+scene16_d_dyn_test_04 frame 140 t=2.35 w=0.5 base=0.029 ev=124327 1.4s
+scene16_d_dyn_test_04 frame 142 t=2.38 w=0.5 base=0.032 ev=124567 1.4s
+scene16_d_dyn_test_04 frame 146 t=2.45 w=0.5 base=0.040 ev=130302 1.3s
+scene16_d_dyn_test_04 frame 148 t=2.48 w=0.5 base=0.044 ev=135692 1.4s
+scene16_d_dyn_test_04 frame 152 t=2.55 w=0.5 base=0.054 ev=149368 1.3s
+scene16_d_dyn_test_04 frame 154 t=2.58 w=0.5 base=0.058 ev=153569 1.4s
+scene16_d_dyn_test_04 frame 158 t=2.65 w=0.5 base=0.067 ev=153858 1.3s
+scene16_d_dyn_test_04 frame 160 t=2.68 w=0.5 base=0.072 ev=153242 1.3s
+scene16_d_dyn_test_04 frame 164 t=2.75 w=0.25 base=0.052 ev=67660 0.7s
+scene16_d_dyn_test_04 frame 166 t=2.78 w=0.25 base=0.055 ev=71047 0.8s
+scene16_d_dyn_test_04 frame 170 t=2.85 w=0.25 base=0.056 ev=79082 0.9s
+scene16_d_dyn_test_04 frame 172 t=2.88 w=0.25 base=0.055 ev=83013 0.9s
+scene16_d_dyn_test_04 frame 176 t=2.95 w=0.25 base=0.050 ev=86508 0.9s
+scene16_d_dyn_test_04 frame 178 t=2.98 w=0.5 base=0.098 ev=151731 1.3s
+scene16_d_dyn_test_04 frame 182 t=3.05 w=0.5 base=0.094 ev=150191 1.3s
+scene16_d_dyn_test_04 frame 184 t=3.08 w=0.5 base=0.090 ev=147895 1.4s
+scene16_d_dyn_test_04 frame 188 t=3.15 w=0.5 base=0.079 ev=141323 1.3s
+scene16_d_dyn_test_04 frame 190 t=3.18 w=0.5 base=0.071 ev=135900 1.3s
+scene16_d_dyn_test_04 frame 194 t=3.25 w=0.5 base=0.056 ev=125151 1.2s
+scene16_d_dyn_test_04 frame 196 t=3.28 w=0.5 base=0.049 ev=119512 1.2s
+scene16_d_dyn_test_04 frame 200 t=3.35 w=0.5 base=0.036 ev=108035 1.1s
+scene16_d_dyn_test_04 frame 202 t=3.38 w=0.5 base=0.031 ev=101223 1.1s
+scene16_d_dyn_test_04 frame 206 t=3.45 w=0.5 base=0.023 ev=86029 0.9s
+scene16_d_dyn_test_04 frame 208 t=3.48 w=0.5 base=0.021 ev=78472 0.8s
+scene16_d_dyn_test_04 frame 210: skipped (baseline 0.019 m)
+scene16_d_dyn_test_04 frame 212: skipped (baseline 0.018 m)
+scene16_d_dyn_test_04 frame 214: skipped (baseline 0.018 m)
+scene16_d_dyn_test_04 frame 216: skipped (baseline 0.017 m)
+scene16_d_dyn_test_04 frame 218: skipped (baseline 0.015 m)
+scene16_d_dyn_test_04 frame 220: skipped (baseline 0.014 m)
+scene16_d_dyn_test_04 frame 222: skipped (baseline 0.012 m)
+scene16_d_dyn_test_04 frame 224: skipped (baseline 0.010 m)
+scene16_d_dyn_test_04 frame 226: skipped (baseline 0.008 m)
+scene16_d_dyn_test_04 frame 228: skipped (baseline 0.006 m)
+scene16_d_dyn_test_04 frame 230: skipped (baseline 0.006 m)
+scene16_d_dyn_test_04 frame 232: skipped (baseline 0.006 m)
+scene16_d_dyn_test_04 frame 234: skipped (baseline 0.007 m)
+scene16_d_dyn_test_01 frame 0: skipped (baseline 0.000 m)
+scene16_d_dyn_test_01 frame 2: skipped (baseline 0.053 m)
+scene16_d_dyn_test_01 frame 4: skipped (baseline 0.098 m)
+scene16_d_dyn_test_01 frame 6: skipped (baseline 0.129 m)
+scene16_d_dyn_test_01 frame 8: skipped (baseline 0.145 m)
+scene16_d_dyn_test_01 frame 10: skipped (baseline 0.149 m)
+scene16_d_dyn_test_01 frame 12: skipped (baseline 0.146 m)
+scene16_d_dyn_test_01 frame 14: skipped (baseline 0.136 m)
+scene16_d_dyn_test_01 frame 16 t=2.65 w=0.25 base=0.097 ev=56973 0.8s
+scene16_d_dyn_test_01 frame 18: skipped (baseline 0.113 m)
+scene16_d_dyn_test_01 frame 20: skipped (baseline 0.103 m)
+scene16_d_dyn_test_01 frame 22 t=2.75 w=0.25 base=0.059 ev=68651 0.9s
+scene16_d_dyn_test_01 frame 26 t=2.82 w=0.25 base=0.080 ev=51922 0.5s
+scene16_d_dyn_test_01 frame 28 t=2.85 w=0.25 base=0.085 ev=35576 0.4s
+scene16_d_dyn_test_01 frame 32 t=2.92 w=0.25 base=0.088 ev=22639 0.3s
+scene16_d_dyn_test_01 frame 34 t=2.95 w=0.25 base=0.089 ev=19206 0.3s
+scene16_d_dyn_test_01 frame 38 t=3.02 w=0.25 base=0.089 ev=18004 0.3s
+scene16_d_dyn_test_01 frame 40 t=3.05 w=0.25 base=0.086 ev=19454 0.3s
+scene16_d_dyn_test_01 frame 44 t=3.12 w=0.25 base=0.080 ev=24001 0.4s
+scene16_d_dyn_test_01 frame 46 t=3.15 w=0.25 base=0.077 ev=26354 0.4s
+scene16_d_dyn_test_01 frame 50 t=3.22 w=0.25 base=0.078 ev=30549 0.4s
+scene16_d_dyn_test_01 frame 52 t=3.25 w=0.25 base=0.081 ev=33439 0.4s
+scene16_d_dyn_test_01 frame 56 t=3.32 w=0.25 base=0.086 ev=39758 0.5s
+scene16_d_dyn_test_01 frame 58 t=3.35 w=0.25 base=0.089 ev=43002 0.5s
+scene16_d_dyn_test_01 frame 62 t=3.42 w=0.25 base=0.088 ev=50297 0.6s
+scene16_d_dyn_test_01 frame 64 t=3.45 w=0.25 base=0.086 ev=54517 0.6s
+scene16_d_dyn_test_01 frame 68 t=3.52 w=0.25 base=0.080 ev=61288 0.7s
+scene16_d_dyn_test_01 frame 70 t=3.55 w=0.25 base=0.077 ev=62595 0.7s
+scene16_d_dyn_test_01 frame 74 t=3.62 w=0.25 base=0.066 ev=58172 0.7s
+scene16_d_dyn_test_01 frame 76 t=3.65 w=0.25 base=0.057 ev=52786 0.6s
+scene16_d_dyn_test_01 frame 80 t=3.72 w=0.5 base=0.101 ev=101805 1.1s
+scene16_d_dyn_test_01 frame 82 t=3.75 w=0.5 base=0.083 ev=106440 1.1s
+scene16_d_dyn_test_01 frame 86 t=3.82 w=0.5 base=0.055 ev=112977 1.2s
+scene16_d_dyn_test_01 frame 88 t=3.85 w=0.25 base=0.062 ev=53607 0.6s
+scene16_d_dyn_test_01 frame 92 t=3.92 w=0.25 base=0.080 ev=60700 0.7s
+scene16_d_dyn_test_01 frame 94 t=3.95 w=0.25 base=0.084 ev=61353 0.6s
+scene16_d_dyn_test_01 frame 98 t=4.02 w=0.25 base=0.076 ev=48870 0.5s
+scene16_d_dyn_test_01 frame 100 t=4.05 w=0.25 base=0.068 ev=42136 0.5s
+scene16_d_dyn_test_01 frame 104 t=4.12 w=0.5 base=0.111 ev=83800 0.8s
+scene16_d_dyn_test_01 frame 106 t=4.15 w=0.5 base=0.105 ev=83445 0.8s
+scene16_d_dyn_test_01 frame 110 t=4.22 w=0.5 base=0.092 ev=79751 0.8s
+scene16_d_dyn_test_01 frame 112 t=4.25 w=0.5 base=0.085 ev=72002 0.7s
+scene16_d_dyn_test_01 frame 116 t=4.32 w=0.25 base=0.061 ev=19135 0.3s
+scene16_d_dyn_test_01 frame 118 t=4.35 w=0.25 base=0.066 ev=21996 0.3s
+scene16_d_dyn_test_01 frame 122 t=4.42 w=0.25 base=0.069 ev=26891 0.3s
+scene16_d_dyn_test_01 frame 124 t=4.45 w=0.25 base=0.068 ev=28762 0.3s
+scene16_d_dyn_test_01 frame 128 t=4.52 w=0.25 base=0.060 ev=31540 0.4s
+scene16_d_dyn_test_01 frame 130 t=4.55 w=0.25 base=0.055 ev=32521 0.4s
+scene16_d_dyn_test_01 frame 134 t=4.62 w=0.5 base=0.110 ev=54356 0.5s
+scene16_d_dyn_test_01 frame 136 t=4.65 w=0.5 base=0.105 ev=53420 0.5s
+scene16_d_dyn_test_01 frame 140 t=4.72 w=0.5 base=0.091 ev=50435 0.5s
+scene16_d_dyn_test_01 frame 142 t=4.75 w=0.5 base=0.082 ev=50013 0.5s
+scene16_d_dyn_test_01 frame 146 t=4.82 w=0.5 base=0.063 ev=48356 0.5s
+scene16_d_dyn_test_01 frame 148 t=4.85 w=0.5 base=0.053 ev=45626 0.5s
+scene16_d_dyn_test_01 frame 152 t=4.92 w=0.5 base=0.035 ev=38741 0.4s
+scene16_d_dyn_test_01 frame 154 t=4.95 w=0.5 base=0.026 ev=35439 0.4s
+scene16_d_dyn_test_01 frame 156: skipped (baseline 0.019 m)
+scene16_d_dyn_test_01 frame 158: skipped (baseline 0.014 m)
+scene16_d_dyn_test_01 frame 160: skipped (baseline 0.011 m)
+scene16_d_dyn_test_01 frame 162: skipped (baseline 0.013 m)
+scene16_d_dyn_test_01 frame 164: skipped (baseline 0.014 m)
+scene16_d_dyn_test_01 frame 166: skipped (baseline 0.016 m)
+scene16_d_dyn_test_01 frame 168: skipped (baseline 0.018 m)
+scene16_d_dyn_test_01 frame 170: skipped (baseline 0.020 m)
+scene16_d_dyn_test_01 frame 172 t=5.25 w=0.5 base=0.022 ev=33192 0.4s
+scene16_d_dyn_test_01 frame 176 t=5.32 w=0.5 base=0.025 ev=35740 0.4s
+scene16_d_dyn_test_01 frame 178 t=5.35 w=0.5 base=0.026 ev=37593 0.4s
+scene16_d_dyn_test_01 frame 182 t=5.42 w=0.5 base=0.026 ev=40818 0.4s
+scene16_d_dyn_test_01 frame 184 t=5.45 w=0.5 base=0.026 ev=41678 0.4s
+scene16_d_dyn_test_01 frame 188 t=5.52 w=0.5 base=0.024 ev=38685 0.4s
+scene16_d_dyn_test_01 frame 190 t=5.55 w=0.5 base=0.023 ev=36462 0.4s
+scene16_d_dyn_test_01 frame 194: skipped (baseline 0.019 m)
+scene16_d_dyn_test_01 frame 196: skipped (baseline 0.018 m)
+scene16_d_dyn_test_01 frame 198: skipped (baseline 0.016 m)
+scene16_d_dyn_test_01 frame 200: skipped (baseline 0.014 m)
+scene16_d_dyn_test_01 frame 202: skipped (baseline 0.013 m)
+scene16_d_dyn_test_01 frame 204: skipped (baseline 0.011 m)
+scene16_d_dyn_test_01 frame 206: skipped (baseline 0.009 m)
+scene16_d_dyn_test_01 frame 208: skipped (baseline 0.008 m)
+scene16_d_dyn_test_01 frame 210: skipped (baseline 0.007 m)
+scene16_d_dyn_test_01 frame 212: skipped (baseline 0.006 m)
+scene16_d_dyn_test_01 frame 214: skipped (baseline 0.005 m)
+scene16_d_dyn_test_01 frame 216: skipped (baseline 0.005 m)
+scene16_d_dyn_test_01 frame 218: skipped (baseline 0.005 m)
+scene16_d_dyn_test_01 frame 220: skipped (baseline 0.005 m)
+scene16_d_dyn_test_01 frame 222: skipped (baseline 0.004 m)
+scene16_d_dyn_test_01 frame 224: skipped (baseline 0.005 m)
+scene16_d_dyn_test_01 frame 226: skipped (baseline 0.005 m)
+scene16_d_dyn_test_01 frame 228: skipped (baseline 0.006 m)
+scene16_d_dyn_test_01 frame 230: skipped (baseline 0.007 m)
+scene16_d_dyn_test_01 frame 232: skipped (baseline 0.007 m)
+scene16_d_dyn_test_01 frame 234: skipped (baseline 0.008 m)
+scene16_d_dyn_test_01 frame 236: skipped (baseline 0.008 m)
+scene16_d_dyn_test_01 frame 238: skipped (baseline 0.009 m)
+scene16_d_dyn_test_01 frame 240: skipped (baseline 0.010 m)
+scene16_d_dyn_test_01 frame 242: skipped (baseline 0.011 m)
+scene16_d_dyn_test_01 frame 244: skipped (baseline 0.013 m)
+scene16_d_dyn_test_01 frame 246: skipped (baseline 0.013 m)
+scene16_d_dyn_test_01 frame 248: skipped (baseline 0.014 m)
+scene16_d_dyn_test_01 frame 250: skipped (baseline 0.015 m)
+scene16_d_dyn_test_01 frame 252: skipped (baseline 0.015 m)
+scene16_d_dyn_test_01 frame 254: skipped (baseline 0.015 m)
+scene13_dyn_test_05 frame 0: skipped (baseline 0.000 m)
+scene13_dyn_test_05 frame 2: skipped (baseline 0.027 m)
+scene13_dyn_test_05 frame 4: skipped (baseline 0.038 m)
+scene13_dyn_test_05 frame 6: skipped (baseline 0.047 m)
+scene13_dyn_test_05 frame 8: skipped (baseline 0.056 m)
+scene13_dyn_test_05 frame 10: skipped (baseline 0.063 m)
+scene13_dyn_test_05 frame 12: skipped (baseline 0.069 m)
+scene13_dyn_test_05 frame 14: skipped (baseline 0.073 m)
+scene13_dyn_test_05 frame 16: skipped (baseline 0.076 m)
+scene13_dyn_test_05 frame 18: skipped (baseline 0.078 m)
+scene13_dyn_test_05 frame 20: skipped (baseline 0.078 m)
+scene13_dyn_test_05 frame 22: skipped (baseline 0.075 m)
+scene13_dyn_test_05 frame 24: skipped (baseline 0.069 m)
+scene13_dyn_test_05 frame 26: skipped (baseline 0.060 m)
+scene13_dyn_test_05 frame 28: skipped (baseline 0.045 m)
+scene13_dyn_test_05 frame 30: skipped (baseline 0.048 m)
+scene13_dyn_test_05 frame 32 t=2.83 w=0.25 base=0.063 ev=1454407 3.8s
+scene13_dyn_test_05 frame 34 t=2.87 w=0.25 base=0.078 ev=1453222 3.8s
+scene13_dyn_test_05 frame 38 t=2.93 w=0.25 base=0.102 ev=1453148 3.9s
+scene13_dyn_test_05 frame 40 t=2.97 w=0.25 base=0.109 ev=1455386 3.9s
+scene13_dyn_test_05 frame 44 t=3.03 w=0.25 base=0.112 ev=1455362 4.1s
+scene13_dyn_test_05 frame 46 t=3.07 w=0.25 base=0.110 ev=1453041 4.3s
+scene13_dyn_test_05 frame 50 t=3.13 w=0.25 base=0.099 ev=1453192 4.5s
+scene13_dyn_test_05 frame 52 t=3.17 w=0.25 base=0.093 ev=1455783 4.6s
+scene13_dyn_test_05 frame 56 t=3.23 w=0.25 base=0.080 ev=1456502 4.7s
+scene13_dyn_test_05 frame 58 t=3.27 w=0.25 base=0.074 ev=1454034 4.7s
+scene13_dyn_test_05 frame 62 t=3.33 w=0.25 base=0.066 ev=1453789 4.8s
+scene13_dyn_test_05 frame 64 t=3.37 w=0.25 base=0.062 ev=1456587 4.7s
+scene13_dyn_test_05 frame 68 t=3.43 w=0.25 base=0.058 ev=1456626 4.8s
+scene13_dyn_test_05 frame 70 t=3.47 w=0.25 base=0.056 ev=1450686 4.8s
+scene13_dyn_test_05 frame 74 t=3.53 w=0.25 base=0.053 ev=1394589 4.8s
+scene13_dyn_test_05 frame 76 t=3.57 w=0.25 base=0.052 ev=1345350 4.8s
+scene13_dyn_test_05 frame 80 t=3.63 w=0.5 base=0.109 ev=2551719 3.9s
+scene13_dyn_test_05 frame 82 t=3.67 w=0.5 base=0.104 ev=2411924 3.9s
+scene13_dyn_test_05 frame 86 t=3.73 w=0.5 base=0.095 ev=2140857 4.2s
+scene13_dyn_test_05 frame 88 t=3.77 w=0.5 base=0.091 ev=2020084 4.4s
+scene13_dyn_test_05 frame 92 t=3.83 w=0.5 base=0.084 ev=1692561 4.2s
+scene13_dyn_test_05 frame 94 t=3.87 w=0.5 base=0.081 ev=1544748 4.1s
+scene13_dyn_test_05 frame 98 t=3.93 w=0.5 base=0.075 ev=1434445 4.1s
+scene13_dyn_test_05 frame 100 t=3.97 w=0.5 base=0.072 ev=1381872 4.1s
+scene13_dyn_test_05 frame 104 t=4.03 w=0.5 base=0.068 ev=1409726 4.1s
+scene13_dyn_test_05 frame 106 t=4.07 w=0.5 base=0.067 ev=1463892 4.1s
+scene13_dyn_test_05 frame 110 t=4.13 w=0.5 base=0.064 ev=1710442 4.4s
+scene13_dyn_test_05 frame 112 t=4.17 w=0.5 base=0.066 ev=1847492 4.4s
+scene13_dyn_test_05 frame 116 t=4.23 w=0.5 base=0.071 ev=2119694 4.4s
+scene13_dyn_test_05 frame 118 t=4.27 w=0.5 base=0.074 ev=2243543 4.4s
+scene13_dyn_test_05 frame 122 t=4.33 w=0.5 base=0.079 ev=2570843 4.2s
+scene13_dyn_test_05 frame 124 t=4.37 w=0.5 base=0.082 ev=2715471 3.4s
+scene13_dyn_test_05 frame 128 t=4.43 w=0.5 base=0.087 ev=2826624 2.9s
+scene13_dyn_test_05 frame 130 t=4.47 w=0.5 base=0.088 ev=2885154 2.8s
+scene13_dyn_test_05 frame 134 t=4.53 w=0.5 base=0.090 ev=2900730 4.3s
+scene13_dyn_test_05 frame 136 t=4.57 w=0.5 base=0.090 ev=2817629 4.8s
+scene13_dyn_test_05 frame 140 t=4.63 w=0.5 base=0.087 ev=2544287 6.0s
+scene13_dyn_test_05 frame 142 t=4.67 w=0.5 base=0.085 ev=2398611 4.5s
