@@ -1,0 +1,42 @@
+{
+ "scene13_dyn_test_01_000000": {
+  "n_object_frames": 225,
+  "span_ms": 50.00099999999996,
+  "independent_px_median": 0.06280704911926857,
+  "independent_px_p25": 0.02493681211276564,
+  "independent_px_p75": 6.591511889342072,
+  "ego_px_median": 14.317901531927363,
+  "frac_independent_below_2px": 0.68,
+  "frac_independent_below_ego": 0.9111111111111111
+ },
+ "scene13_dyn_test_05_000000": {
+  "n_object_frames": 50,
+  "span_ms": 50.00099999999996,
+  "independent_px_median": 2.898994717608012,
+  "independent_px_p25": 0.01781676545687177,
+  "independent_px_p75": 43.34385108481247,
+  "ego_px_median": 10.400798660961318,
+  "frac_independent_below_2px": 0.5,
+  "frac_independent_below_ego": 0.66
+ },
+ "scene16_d_dyn_test_01_000001": {
+  "n_object_frames": 251,
+  "span_ms": 50.00099999999996,
+  "independent_px_median": 0.19849243597304828,
+  "independent_px_p25": 0.035666480407211494,
+  "independent_px_p75": 3.5857483661254026,
+  "ego_px_median": 4.416804520605915,
+  "frac_independent_below_2px": 0.6932270916334662,
+  "frac_independent_below_ego": 0.8924302788844621
+ },
+ "scene16_d_dyn_test_04_000000": {
+  "n_object_frames": 245,
+  "span_ms": 50.00099999999996,
+  "independent_px_median": 0.06978113102280611,
+  "independent_px_p25": 0.03362179284420924,
+  "independent_px_p75": 0.38505331498515044,
+  "ego_px_median": 5.809521135265833,
+  "frac_independent_below_2px": 0.8408163265306122,
+  "frac_independent_below_ego": 0.9387755102040817
+ }
+}
