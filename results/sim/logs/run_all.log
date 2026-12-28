@@ -1,0 +1,22 @@
+RENDER_DONE train_0
+{'name': 'train_0', 'events': 216837462, 'duration_s': 7.998, 'mev_per_s': 27.111460615153785, 'mover_event_share': 0.04915606787539323, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 4.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}
+RENDER_DONE train_1
+{'name': 'train_1', 'events': 210586588, 'duration_s': 7.998, 'mev_per_s': 26.329905976494125, 'mover_event_share': 0.016399748116912364, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 6.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}
+indep train_0
+RENDER_DONE train_2
+{'name': 'train_2', 'events': 178147449, 'duration_s': 7.998, 'mev_per_s': 22.273999624906224, 'mover_event_share': 0.015784649265452012, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 8.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}
+RENDER_DONE val_0
+{'name': 'val_0', 'events': 96565229, 'duration_s': 4.998, 'mev_per_s': 19.320774109643857, 'mover_event_share': 0.06528259773505016, 'render_frames': 2500, 'gt_frames': 500, 'camera_speed_mps': 5.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}
+indep train_1
+indep val_0
+RENDER_DONE eval_0
+{'name': 'eval_0', 'events': 217911542, 'duration_s': 7.998, 'mev_per_s': 27.245754188547135, 'mover_event_share': 0.01491520352786086, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 5.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}
+indep train_2
+RENDER_DONE eval_1
+{'name': 'eval_1', 'events': 175372933, 'duration_s': 7.998, 'mev_per_s': 21.9270983995999, 'mover_event_share': 0.009505845465902085, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 7.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}
+indep eval_0
+RENDER_DONE slow_0
+{'name': 'slow_0', 'events': 60291514, 'duration_s': 7.998, 'mev_per_s': 7.538323830957739, 'mover_event_share': 0.14854601262791312, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 0.3, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}
+indep eval_1
+indep slow_0
+ALL_DONE

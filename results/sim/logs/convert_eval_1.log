@@ -1,0 +1,17 @@
+eval_1: chunk_0000.npz done, 6.7 M events, 13s
+eval_1: chunk_0001.npz done, 19.9 M events, 37s
+eval_1: chunk_0002.npz done, 26.7 M events, 57s
+eval_1: chunk_0003.npz done, 36.9 M events, 80s
+eval_1: chunk_0004.npz done, 49.2 M events, 99s
+eval_1: chunk_0005.npz done, 67.3 M events, 118s
+eval_1: chunk_0006.npz done, 79.4 M events, 130s
+eval_1: chunk_0007.npz done, 96.5 M events, 145s
+eval_1: chunk_0008.npz done, 106.9 M events, 156s
+eval_1: chunk_0009.npz done, 124.6 M events, 171s
+eval_1: chunk_0010.npz done, 131.3 M events, 182s
+eval_1: chunk_0011.npz done, 139.7 M events, 192s
+eval_1: chunk_0012.npz done, 148.0 M events, 203s
+eval_1: chunk_0013.npz done, 157.8 M events, 215s
+eval_1: chunk_0014.npz done, 165.7 M events, 225s
+eval_1: chunk_0015.npz done, 175.4 M events, 235s
+{'name': 'eval_1', 'events': 175372933, 'duration_s': 7.998, 'mev_per_s': 21.9270983995999, 'mover_event_share': 0.009505845465902085, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 7.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}

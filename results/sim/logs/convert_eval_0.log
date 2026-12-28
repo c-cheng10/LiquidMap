@@ -1,0 +1,17 @@
+eval_0: chunk_0000.npz done, 9.3 M events, 17s
+eval_0: chunk_0001.npz done, 22.2 M events, 45s
+eval_0: chunk_0002.npz done, 33.2 M events, 69s
+eval_0: chunk_0003.npz done, 47.5 M events, 98s
+eval_0: chunk_0004.npz done, 68.4 M events, 120s
+eval_0: chunk_0005.npz done, 88.2 M events, 142s
+eval_0: chunk_0006.npz done, 111.6 M events, 167s
+eval_0: chunk_0007.npz done, 126.6 M events, 186s
+eval_0: chunk_0008.npz done, 152.1 M events, 212s
+eval_0: chunk_0009.npz done, 155.7 M events, 224s
+eval_0: chunk_0010.npz done, 164.2 M events, 239s
+eval_0: chunk_0011.npz done, 170.3 M events, 253s
+eval_0: chunk_0012.npz done, 181.7 M events, 269s
+eval_0: chunk_0013.npz done, 193.3 M events, 287s
+eval_0: chunk_0014.npz done, 205.4 M events, 303s
+eval_0: chunk_0015.npz done, 217.9 M events, 321s
+{'name': 'eval_0', 'events': 217911542, 'duration_s': 7.998, 'mev_per_s': 27.245754188547135, 'mover_event_share': 0.01491520352786086, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 5.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}

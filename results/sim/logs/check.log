@@ -1,0 +1,7 @@
+ok train_0: 216.8 M events, 800 GT frames, movers [1, 2, 3, 4] ['walker0', 'walker1', 'drone0', 'drone1'], label agreement with nearest mask 0.982, reprojection median err 0.0005, |w| 1.51 rad/s
+ok train_1: 210.6 M events, 800 GT frames, movers [1, 2, 3, 4] ['walker0', 'walker1', 'drone0', 'drone1'], label agreement with nearest mask 0.999, reprojection median err 0.0004, |w| 2.24 rad/s
+ok train_2: 178.1 M events, 800 GT frames, movers [1, 2, 3, 4] ['walker0', 'walker1', 'drone0', 'drone1'], label agreement with nearest mask 1.000, reprojection median err 0.0007, |w| 0.86 rad/s
+ok val_0: 96.6 M events, 500 GT frames, movers [1, 2, 3, 4] ['walker0', 'walker1', 'drone0', 'drone1'], label agreement with nearest mask 0.991, reprojection median err 0.0004, |w| 0.44 rad/s
+ok eval_0: 217.9 M events, 800 GT frames, movers [1, 2, 3, 4] ['walker0', 'walker1', 'drone0', 'drone1'], label agreement with nearest mask 1.000, reprojection median err 0.0004, |w| 0.41 rad/s
+ok eval_1: 175.4 M events, 800 GT frames, movers [1, 2, 3, 4] ['walker0', 'walker1', 'drone0', 'drone1'], label agreement with nearest mask 1.000, reprojection median err 0.0006, |w| 1.79 rad/s
+ok slow_0: 60.3 M events, 800 GT frames, movers [1, 2, 3, 4] ['walker0', 'walker1', 'drone0', 'drone1'], label agreement with nearest mask 0.993, reprojection median err 0.0004, |w| 0.24 rad/s

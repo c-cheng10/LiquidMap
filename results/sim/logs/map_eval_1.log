@@ -1,0 +1,2 @@
+map classifier: gru
+eval_1 429s {'none': 4.04, 'fixed_2s': 2.507, 'oracle': 0.003, 'oracle_k3': 1.015, 'now_oracle_k3': 1.015, 'oracle_k3_fa0.01': 1.015, 'oracle_k3_fa0.05': 1.015, 'oracle_k3_fa0.1': 1.007, 'oracle_k3_fa0.25': 0.989, 'patch_r1_fa0.02_k3': 1.59, 'patch_r1_fa0.05_k3': 1.573, 'patch_r1_fa0.1_k3': 1.554, 'patch_r0.5_fa0.02_k3': 3.397, 'patch_r0.5_fa0.05_k3': 3.397, 'patch_r0.25_fa0.02_k3': 3.857}
