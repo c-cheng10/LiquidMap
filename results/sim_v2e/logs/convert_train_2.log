@@ -1,0 +1,18 @@
+train_2: chunk_0000.npz done, 14.8 M events, 16s
+train_2: chunk_0001.npz done, 21.4 M events, 26s
+train_2: chunk_0002.npz done, 41.1 M events, 41s
+train_2: chunk_0003.npz done, 53.7 M events, 55s
+train_2: chunk_0004.npz done, 76.0 M events, 70s
+train_2: chunk_0005.npz done, 86.6 M events, 83s
+train_2: chunk_0006.npz done, 105.8 M events, 101s
+train_2: chunk_0007.npz done, 121.0 M events, 115s
+train_2: chunk_0008.npz done, 143.1 M events, 132s
+train_2: chunk_0009.npz done, 157.1 M events, 147s
+train_2: chunk_0010.npz done, 167.6 M events, 157s
+train_2: chunk_0011.npz done, 172.6 M events, 166s
+train_2: chunk_0012.npz done, 182.9 M events, 180s
+train_2: chunk_0013.npz done, 189.3 M events, 190s
+train_2: chunk_0014.npz done, 202.5 M events, 204s
+train_2: chunk_0015.npz done, 208.3 M events, 212s
+{'name': 'train_2', 'events': 208338921, 'duration_s': 7.998, 'mev_per_s': 26.048877344336084, 'mover_event_share': 0.018293072565159343, 'render_frames': 4000, 'gt_frames': 800, 'camera_speed_mps': 8.0, 'model': {'C': [0.2, 0.03, 0.08, 0.01], 'refractory_s': 0.0003, 'noise_hz_per_px': 0.2, 'log_eps': 0.01}}
+model {'simulator': 'v2e 1.8.5 EventEmulator', 'input': 'sRGB-decoded linear luma x255, 500 Hz, no SloMo', 'label_rule': 'GT instance id at the nearer of the two frames', 'pos_thres': 0.2, 'neg_thres': 0.2, 'sigma_thres': 0.03, 'cutoff_hz': 200.0, 'leak_rate_hz': 0.1, 'leak_jitter_fraction': 0.1, 'shot_noise_rate_hz': 1.0, 'refractory_period_s': 0.0003, 'noise_rate_cov_decades': 0.1}

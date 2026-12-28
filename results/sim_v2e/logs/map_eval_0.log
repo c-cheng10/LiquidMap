@@ -1,0 +1,2 @@
+map classifier: cfc
+eval_0 420s {'none': 1.126, 'fixed_2s': 0.79, 'oracle': 0.001, 'oracle_k3': 0.187, 'now_oracle_k3': 0.231, 'oracle_k3_fa0.01': 0.187, 'oracle_k3_fa0.05': 0.187, 'oracle_k3_fa0.1': 0.187, 'oracle_k3_fa0.25': 0.187, 'patch_r1_fa0.02_k3': 0.383, 'patch_r1_fa0.05_k3': 0.373, 'patch_r1_fa0.1_k3': 0.369, 'patch_r0.5_fa0.02_k3': 0.946, 'patch_r0.5_fa0.05_k3': 0.946, 'patch_r0.25_fa0.02_k3': 1.062}

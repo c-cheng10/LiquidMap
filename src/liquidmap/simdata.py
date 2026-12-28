@@ -14,13 +14,14 @@ event was generated with) when called with a contiguous slice from events(); oth
 nearest GT frame's mask like evimo.Sequence. 'Moving now' still comes from liquidmap.moving_now (walkers pause).
 """
 
+import os
 from pathlib import Path
 
 import numpy as np
 
 from liquidmap import evimo
 
-ROOT = Path("D:/datasets/liquidsim")
+ROOT = Path(os.environ.get("LIQUIDSIM_ROOT", "D:/datasets/liquidsim"))   # e.g. D:/datasets/liquidsim_v2e
 SPLITS = {"train": ["train_0", "train_1", "train_2"], "val": ["val_0"], "eval": ["eval_0", "eval_1"], "slow": ["slow_0"]}
 
 

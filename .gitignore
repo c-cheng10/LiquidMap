@@ -6,3 +6,4 @@ results/**/*.npz
 results/**/*.pt
 data/
 *.tar.gz
+.venv-v2e/

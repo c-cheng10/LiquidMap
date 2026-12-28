@@ -1,0 +1,79 @@
+{
+ "train_0": {
+  "speed_mps": 4.0,
+  "mev_per_s": 28.012421730432607,
+  "events_M": 224.043349,
+  "mover_event_share": 0.042770347982970025,
+  "windows": 159,
+  "patches": 93332,
+  "mover_patches": 2422,
+  "now_movers": 2223,
+  "ignored": 199
+ },
+ "train_1": {
+  "speed_mps": 6.0,
+  "mev_per_s": 29.22308414603651,
+  "events_M": 233.726227,
+  "mover_event_share": 0.020959539127801862,
+  "windows": 159,
+  "patches": 95585,
+  "mover_patches": 1018,
+  "now_movers": 1007,
+  "ignored": 11
+ },
+ "train_2": {
+  "speed_mps": 8.0,
+  "mev_per_s": 26.048877344336084,
+  "events_M": 208.338921,
+  "mover_event_share": 0.018293072565159343,
+  "windows": 159,
+  "patches": 95925,
+  "mover_patches": 1068,
+  "now_movers": 1068,
+  "ignored": 0
+ },
+ "val_0": {
+  "speed_mps": 5.0,
+  "mev_per_s": 25.48964845938375,
+  "events_M": 127.397263,
+  "mover_event_share": 0.054774701086003706,
+  "windows": 99,
+  "patches": 59454,
+  "mover_patches": 1766,
+  "now_movers": 1394,
+  "ignored": 372
+ },
+ "eval_0": {
+  "speed_mps": 5.0,
+  "mev_per_s": 31.567587271817953,
+  "events_M": 252.477563,
+  "mover_event_share": 0.018514084754533217,
+  "windows": 159,
+  "patches": 96522,
+  "mover_patches": 798,
+  "now_movers": 772,
+  "ignored": 26
+ },
+ "eval_1": {
+  "speed_mps": 7.0,
+  "mev_per_s": 26.369055638909728,
+  "events_M": 210.899707,
+  "mover_event_share": 0.010116789778185893,
+  "windows": 159,
+  "patches": 94843,
+  "mover_patches": 513,
+  "now_movers": 512,
+  "ignored": 1
+ },
+ "slow_0": {
+  "speed_mps": 0.3,
+  "mev_per_s": 10.770453113278318,
+  "events_M": 86.142084,
+  "mover_event_share": 0.15292659973259992,
+  "windows": 159,
+  "patches": 88185,
+  "mover_patches": 6190,
+  "now_movers": 5515,
+  "ignored": 675
+ }
+}

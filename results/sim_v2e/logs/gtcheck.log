@@ -1,0 +1,7 @@
+gt train_0: poses identical, 800 frames; pixels with a different mask id: mean 2.5e-06, worst frame 4.2e-04; with > 1% depth difference: mean 2.4e-06, worst 4.2e-04
+gt train_1: poses identical, 800 frames; pixels with a different mask id: mean 2.6e-06, worst frame 8.7e-04; with > 1% depth difference: mean 2.8e-06, worst 8.7e-04
+gt train_2: poses identical, 800 frames; pixels with a different mask id: mean 2.1e-06, worst frame 6.2e-04; with > 1% depth difference: mean 2.1e-06, worst 6.2e-04
+gt val_0: poses identical, 500 frames; pixels with a different mask id: mean 1.7e-06, worst frame 3.9e-04; with > 1% depth difference: mean 1.6e-06, worst 3.9e-04
+gt eval_0: poses identical, 800 frames; pixels with a different mask id: mean 7.8e-07, worst frame 2.9e-04; with > 1% depth difference: mean 7.5e-07, worst 2.7e-04
+gt eval_1: poses identical, 800 frames; pixels with a different mask id: mean 1.2e-06, worst frame 6.6e-04; with > 1% depth difference: mean 2.9e-06, worst 2.0e-03
+gt slow_0: poses identical, 800 frames; pixels with a different mask id: mean 1.1e-06, worst frame 6.3e-04; with > 1% depth difference: mean 1.2e-06, worst 5.6e-04

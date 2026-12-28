@@ -16,6 +16,7 @@ and grid_noisy_oracle's k3 decay.
 
 import functools
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -30,7 +31,7 @@ from liquidmap.moving_now import IGNORE, NOW_PX, now_labels, object_indep_px  # 
 from liquidmap.phase1_baselines import PATCH, events, undistort_lut, window_bounds  # noqa: E402
 
 # the round-2 data builder, pointed at the sim sequences (module globals read at call time; spawn-safe)
-CACHE = Path("D:/datasets/liquidmap_cache/sim")
+CACHE = Path(os.environ.get("LIQUIDSIM_CACHE", "D:/datasets/liquidmap_cache/sim"))
 EVIMO_GLOBALS = (d2.Sequence, d2.DATA, d2.CACHE)
 d2.Sequence, d2.DATA, d2.CACHE = simdata.Sequence, simdata.ROOT, CACHE
 
@@ -47,7 +48,7 @@ def evimo_val():
     finally:
         d2.Sequence, d2.DATA, d2.CACHE = sim
 
-OUT = Path("results/sim")
+OUT = Path(os.environ.get("LIQUIDSIM_OUT", "results/sim"))   # v2e run: LIQUIDSIM_ROOT/_CACHE/_OUT
 DROPS = (0.0, 0.5, 0.9)
 TAGS = [d2.tag(r) for r in DROPS]
 TRAIN, VAL, EVAL, SLOW = simdata.SPLITS["train"], simdata.SPLITS["val"][0], simdata.SPLITS["eval"], simdata.SPLITS["slow"]
