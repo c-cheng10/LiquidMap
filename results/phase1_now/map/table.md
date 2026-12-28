@@ -25,3 +25,15 @@ Per sequence, event map, ghost ratio / unseen static recall (round-2 = mean over
 | scene13_dyn_test_05 | 0.027 / 0.680 | 0.023 / 0.676 | 0.027 / 0.678 | 0.027 / 0.679 | 0.028 / 0.659 | 0.027 / 0.680 | 0.654 | 0.10 / 0.072 ; 0.48 / 0.354 ; 0.07 / 0.019 |
 | scene16_d_dyn_test_01 | 0.253 / 0.492 | 0.145 / 0.487 | 0.253 / 0.491 | 0.253 / 0.492 | 0.243 / 0.485 | 0.253 / 0.491 | 0.531 | 0.02 / 0.006 ; 0.72 / 0.674 ; 0.03 / 0.025 |
 | scene16_d_dyn_test_04 | 0.356 / 0.661 | 0.256 / 0.589 | 0.356 / 0.661 | 0.356 / 0.661 | 0.360 / 0.642 | 0.356 / 0.661 | 0.592 | 0.04 / 0.003 ; 0.63 / 0.509 ; 0.06 / 0.016 |
+
+## Correction (audit batch A, AUDIT bug 1)
+
+The "round-2 AUC" and "patch TPR / FPR at ref frames" columns above use the cache's **old** (protocol-mover) labels, although the
+model here was trained on "moving now" labels. Corrected values beside the old ones (2% val-FPR threshold; mean over 5 seeds;
+computed by `scripts/audit_a.py eg_labels`, which reproduces the old columns exactly). The map columns are unaffected.
+
+| sequence | AUC, old labels (table) | AUC, moving-now labels | patch TPR / FPR, old labels (table) | patch TPR / FPR, moving-now labels |
+|---|---|---|---|---|
+| scene13_dyn_test_05 | 0.654 | 0.632 | 0.10 / 0.072 | 0.11 / 0.072 |
+| scene16_d_dyn_test_01 | 0.531 | 0.574 | 0.02 / 0.006 | 0.06 / 0.006 |
+| scene16_d_dyn_test_04 | 0.592 | 0.323 | 0.04 / 0.003 | 0.02 / 0.003 |

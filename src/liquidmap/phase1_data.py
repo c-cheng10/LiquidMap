@@ -36,6 +36,9 @@ TRAIN_MAX_NEG = 12000                    # static patches kept per train sequenc
 
 
 def camera_travel_m(seq):
+    """Max displacement of the camera from its start (m), NOT path length. The map scripts (gt_grid, event_grid,
+    sim_eval, m3ed_eval) report "camera travel" as path length; see results/audit_a/README.md (AUDIT bug 2).
+    PLAN.md's "travel > 0.4 m" subset is defined on this displacement."""
     pos = np.array([f.T_wc[:3, 3] for f in seq.frames])
     return float(np.linalg.norm(pos - pos[0], axis=1).max())
 

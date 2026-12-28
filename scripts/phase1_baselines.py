@@ -30,6 +30,7 @@ MOVING_M = 0.4
 
 
 def camera_travel(seq):
+    """Max displacement from the start (m), not path length (AUDIT bug 2; see results/audit_a/README.md)."""
     T = np.array([f.T_wc[:3, 3] for f in seq.frames])
     return float(np.linalg.norm(T - T[0], axis=1).max())
 

@@ -1,0 +1,51 @@
+  conflict2_evimo_train scene13_dyn_test_01_000000 done
+  conflict2_evimo_train scene13_dyn_test_02_000000 done
+  conflict2_evimo_train scene13_dyn_test_03_000000 done
+  conflict2_evimo_train scene14_dyn_test_00_000000 done
+  conflict2_evimo_train scene14_dyn_test_01_000000 done
+  conflict2_evimo_train scene14_dyn_test_02_000000 done
+  conflict2_evimo_train scene15_dyn_test_00_000000 done
+  conflict2_evimo_train scene15_dyn_test_03_000000 done
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_a.py:398: RuntimeWarning: Mean of empty slice
+  out[n] = {kk: float(np.nanmean([r[kk] for r in rows])) for kk in keys if kk != "t"}
+  conflict2_evimo_train scene15_dyn_test_04_000000 done
+  conflict2_evimo_train scene15_dyn_test_06_000000 done
+  conflict2_evimo_train scene6_dyn_train_03_000000 done
+now|k1_hl0.02                removal 0.80 drop 0.3pp eq 0.7773
+fixed_0.25s                  removal 0.77 drop 29.3pp eq 0.4930
+now|k1_hl0.25                removal 0.68 drop 0.2pp eq 0.7757
+fixed_0.5s                   removal 0.60 drop 15.2pp eq 0.6270
+fixed_1s                     removal 0.38 drop 2.5pp eq 0.7467
+now|k3_hl0.02                removal 0.35 drop 0.1pp eq 0.7683
+now|k3_hl0.25                removal 0.29 drop 0.1pp eq 0.7671
+fixed_2s                     removal 0.21 drop 0.5pp eq 0.7605
+fixed_4s                     removal 0.11 drop 0.1pp eq 0.7618
+conf2_n1_park0.5|k1_hl0.02   removal 0.11 drop 13.5pp eq 0.6291
+conf2_n1_park0.5|k1_hl0.25   removal 0.11 drop 4.0pp eq 0.7235
+conf2_n1_park2|k1_hl0.25     removal 0.10 drop 5.3pp eq 0.7115
+conf2_n1_park2|k1_hl0.02     removal 0.09 drop 16.2pp eq 0.6019
+conf2_n1_park1e+09|k1_hl0.25 removal 0.09 drop 5.7pp eq 0.7088
+conf2_n1_park1e+09|k1_hl0.02 removal 0.07 drop 17.7pp eq 0.5898
+conf2_n1_park0.5|k3_hl0.25   removal 0.05 drop 3.6pp eq 0.7261
+conf2_n10_park0.5|k1_hl0.02  removal 0.05 drop 1.4pp eq 0.7477
+conf2_n1_park2|k3_hl0.25     removal 0.04 drop 4.7pp eq 0.7159
+conf2_n10_park2|k1_hl0.02    removal 0.04 drop 3.2pp eq 0.7302
+conf2_n10_park2|k3_hl0.25    removal 0.04 drop 1.2pp eq 0.7506
+conf2_n10_park0.5|k3_hl0.25  removal 0.04 drop 0.5pp eq 0.7569
+conf2_n10_park0.5|k1_hl0.25  removal 0.04 drop 0.4pp eq 0.7581
+conf2_n10_park2|k1_hl0.25    removal 0.04 drop 1.1pp eq 0.7516
+conf2_n3_park0.5|k3_hl0.25   removal 0.04 drop 2.0pp eq 0.7417
+conf2_n3_park0.5|k1_hl0.25   removal 0.04 drop 2.1pp eq 0.7408
+conf2_n3_park0.5|k1_hl0.02   removal 0.04 drop 7.3pp eq 0.6887
+conf2_n3_park2|k3_hl0.25     removal 0.04 drop 3.0pp eq 0.7322
+conf2_n3_park2|k1_hl0.25     removal 0.04 drop 3.2pp eq 0.7305
+conf2_n1_park1e+09|k3_hl0.25 removal 0.03 drop 5.1pp eq 0.7134
+conf2_n10_park1e+09|k3_hl0.25 removal 0.03 drop 1.5pp eq 0.7481
+conf2_n10_park1e+09|k1_hl0.25 removal 0.03 drop 1.5pp eq 0.7484
+conf2_n3_park2|k1_hl0.02     removal 0.03 drop 10.3pp eq 0.6597
+conf2_n10_park1e+09|k1_hl0.02 removal 0.02 drop 4.5pp eq 0.7196
+conf2_n3_park1e+09|k3_hl0.25 removal 0.02 drop 3.4pp eq 0.7291
+conf2_n3_park1e+09|k1_hl0.25 removal 0.02 drop 3.7pp eq 0.7263
+none                         removal 0.00 drop 0.0pp eq 0.7606
+conf2_n3_park1e+09|k1_hl0.02 removal -0.00 drop 11.9pp eq 0.6457
+{'pick_conservative': 'conf2_n10_park0.5|k1_hl0.02', 'pick_w3': 'conf2_n10_park0.5|k1_hl0.25', 'pick_equal': 'conf2_n10_park0.5|k1_hl0.25'}

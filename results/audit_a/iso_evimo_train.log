@@ -1,0 +1,14 @@
+  iso_evimo_train scene13_dyn_test_01_000000 done
+  iso_evimo_train scene13_dyn_test_02_000000 done
+  iso_evimo_train scene13_dyn_test_03_000000 done
+  iso_evimo_train scene14_dyn_test_00_000000 done
+  iso_evimo_train scene14_dyn_test_01_000000 done
+  iso_evimo_train scene14_dyn_test_02_000000 done
+  iso_evimo_train scene15_dyn_test_00_000000 done
+  iso_evimo_train scene15_dyn_test_03_000000 done
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_a.py:404: RuntimeWarning: Mean of empty slice
+  out[n] = {kk: float(np.nanmean([r[kk] for r in rows])) for kk in keys if kk != "t"}
+  iso_evimo_train scene15_dyn_test_04_000000 done
+  iso_evimo_train scene15_dyn_test_06_000000 done
+  iso_evimo_train scene6_dyn_train_03_000000 done
+done 384

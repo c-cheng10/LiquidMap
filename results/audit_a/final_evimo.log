@@ -1,0 +1,15 @@
+picks: {'rule_new': 'k3_w0.5_hl0.25', 'rule_w3': 'k5_w0.1_hl0.25', 'rule_equal': 'k2_w0.25_hl0.25', 'rule_oldcrit': 'k5_w0.5_hl0.25', 'fixed_equal': 'fixed_4s', 'conflict2': 'conf2_n10_park0.5|k1_hl0.02', 'conflict1': 'conf_h0.25_n10|k3_hl0.25', 'bin': 'bin_f0.2_k3_hl0.25', 'prob': 'prob_p0.02_t0.1_hl0.1'}
+  final_evimo_eval scene13_dyn_test_00_000000 done
+  final_evimo_eval scene13_dyn_test_05_000000 done
+  final_evimo_eval scene14_dyn_test_03_000000 done
+  final_evimo_eval scene14_dyn_test_04_000000 done
+  final_evimo_eval scene14_dyn_test_05_000000 done
+  final_evimo_eval scene15_dyn_test_01_000000 done
+  final_evimo_eval scene15_dyn_test_02_000000 done
+  final_evimo_eval scene15_dyn_test_05_000000 done
+done evimo
+picks: {'rule_new': 'k3_w0.5_hl0.25', 'rule_w3': 'k5_w0.1_hl0.25', 'rule_equal': 'k2_w0.25_hl0.25', 'rule_oldcrit': 'k5_w0.5_hl0.25', 'fixed_equal': 'fixed_4s', 'conflict2': 'conf2_n10_park0.5|k1_hl0.02', 'conflict1': 'conf_h0.25_n10|k3_hl0.25', 'bin': 'bin_f0.2_k3_hl0.25', 'prob': 'prob_p0.02_t0.1_hl0.1'}
+  final_evimo_moving scene13_dyn_test_05_000000 done
+  final_evimo_moving scene16_d_dyn_test_01_000001 done
+  final_evimo_moving scene16_d_dyn_test_04_000000 done
+done moving

@@ -1,0 +1,50 @@
+{
+ "a1|conflict2 n1": {
+  "voxel_tpr": 0.6130232322721061,
+  "voxel_fpr": 0.23875759952931946
+ },
+ "a1|conflict2 n3": {
+  "voxel_tpr": 0.5426431138330718,
+  "voxel_fpr": 0.15216382297182454
+ },
+ "a1|conflict2 n10": {
+  "voxel_tpr": 0.48420812876448854,
+  "voxel_fpr": 0.0481025691312022
+ },
+ "a1|conflict h=inf n1": {
+  "voxel_tpr": 0.6130232322721061,
+  "voxel_fpr": 0.23875759952931946
+ },
+ "a1|now oracle": {
+  "voxel_tpr": 0.19524725413777394,
+  "voxel_fpr": 0.0
+ },
+ "a1|gt oracle": {
+  "voxel_tpr": 1.0,
+  "voxel_fpr": 0.0
+ },
+ "surface|conflict2 n1": {
+  "voxel_tpr": 0.6429872956420509,
+  "voxel_fpr": 0.3147104007321697
+ },
+ "surface|conflict2 n3": {
+  "voxel_tpr": 0.5503112820772385,
+  "voxel_fpr": 0.17601000196116887
+ },
+ "surface|conflict2 n10": {
+  "voxel_tpr": 0.484461203624032,
+  "voxel_fpr": 0.05106720271948748
+ },
+ "surface|conflict h=inf n1": {
+  "voxel_tpr": 0.6429872956420509,
+  "voxel_fpr": 0.3147104007321697
+ },
+ "surface|now oracle": {
+  "voxel_tpr": 0.19524725413777394,
+  "voxel_fpr": 0.0
+ },
+ "surface|gt oracle": {
+  "voxel_tpr": 1.0,
+  "voxel_fpr": 0.0
+ }
+}

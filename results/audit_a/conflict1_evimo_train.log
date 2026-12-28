@@ -1,0 +1,72 @@
+  conflict_evimo_train scene13_dyn_test_01_000000 done
+  conflict_evimo_train scene13_dyn_test_02_000000 done
+  conflict_evimo_train scene13_dyn_test_03_000000 done
+  conflict_evimo_train scene14_dyn_test_00_000000 done
+  conflict_evimo_train scene14_dyn_test_01_000000 done
+  conflict_evimo_train scene14_dyn_test_02_000000 done
+  conflict_evimo_train scene15_dyn_test_00_000000 done
+  conflict_evimo_train scene15_dyn_test_03_000000 done
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_a.py:381: RuntimeWarning: Mean of empty slice
+  out[n] = {kk: float(np.nanmean([r[kk] for r in rows])) for kk in keys if kk != "t"}
+  conflict_evimo_train scene15_dyn_test_04_000000 done
+  conflict_evimo_train scene15_dyn_test_06_000000 done
+  conflict_evimo_train scene6_dyn_train_03_000000 done
+now|k1_hl0.02                removal 0.80 drop 0.3pp eq 0.7773
+fixed_0.25s                  removal 0.77 drop 29.3pp eq 0.4930
+now|k1_hl0.25                removal 0.68 drop 0.2pp eq 0.7757
+fixed_0.5s                   removal 0.60 drop 15.2pp eq 0.6270
+fixed_1s                     removal 0.38 drop 2.5pp eq 0.7467
+now|k3_hl0.02                removal 0.35 drop 0.1pp eq 0.7683
+now|k3_hl0.25                removal 0.29 drop 0.1pp eq 0.7671
+fixed_2s                     removal 0.21 drop 0.5pp eq 0.7605
+fixed_4s                     removal 0.11 drop 0.1pp eq 0.7618
+conf_h1_n1|k1_hl0.25         removal 0.10 drop 4.6pp eq 0.7180
+conf_h1_n1|k1_hl0.02         removal 0.10 drop 14.6pp eq 0.6177
+conf_h3_n1|k1_hl0.25         removal 0.10 drop 5.3pp eq 0.7112
+conf_h0.25_n1|k1_hl0.02      removal 0.09 drop 10.4pp eq 0.6594
+conf_h0.25_n1|k1_hl0.25      removal 0.09 drop 3.0pp eq 0.7332
+conf_h3_n1|k1_hl0.02         removal 0.09 drop 16.5pp eq 0.5999
+conf_h1e+09_n1|k1_hl0.25     removal 0.09 drop 5.7pp eq 0.7088
+conf_h1e+09_n1|k1_hl0.02     removal 0.07 drop 17.7pp eq 0.5898
+conf_h1_n1|k3_hl0.25         removal 0.05 drop 4.1pp eq 0.7214
+conf_h3_n1|k3_hl0.25         removal 0.04 drop 4.8pp eq 0.7155
+conf_h1_n1|k3_hl0.02         removal 0.04 drop 13.1pp eq 0.6312
+conf_h0.25_n1|k3_hl0.25      removal 0.03 drop 2.6pp eq 0.7358
+conf_h1e+09_n1|k3_hl0.25     removal 0.03 drop 5.1pp eq 0.7134
+conf_h1_n3|k3_hl0.25         removal 0.03 drop 3.4pp eq 0.7279
+conf_h0.25_n1|k3_hl0.02      removal 0.03 drop 8.6pp eq 0.6751
+conf_h1_n3|k1_hl0.25         removal 0.03 drop 3.8pp eq 0.7243
+conf_h3_n1|k3_hl0.02         removal 0.03 drop 14.9pp eq 0.6146
+conf_h3_n3|k3_hl0.25         removal 0.02 drop 3.8pp eq 0.7241
+conf_h3_n3|k1_hl0.25         removal 0.02 drop 4.3pp eq 0.7199
+conf_h1_n10|k3_hl0.25        removal 0.02 drop 2.5pp eq 0.7364
+conf_h1_n10|k1_hl0.25        removal 0.02 drop 2.7pp eq 0.7342
+conf_h0.25_n3|k3_hl0.25      removal 0.02 drop 2.2pp eq 0.7387
+conf_h3_n10|k3_hl0.25        removal 0.02 drop 2.8pp eq 0.7345
+conf_h0.25_n3|k1_hl0.25      removal 0.02 drop 2.5pp eq 0.7362
+conf_h1e+09_n3|k3_hl0.25     removal 0.01 drop 4.0pp eq 0.7230
+conf_h1_n3|k3_hl0.02         removal 0.01 drop 10.9pp eq 0.6527
+conf_h1_n3|k1_hl0.02         removal 0.01 drop 12.1pp eq 0.6403
+conf_h3_n10|k1_hl0.25        removal 0.01 drop 3.0pp eq 0.7320
+conf_h1e+09_n3|k1_hl0.25     removal 0.01 drop 4.5pp eq 0.7186
+conf_h0.25_n10|k3_hl0.25     removal 0.01 drop 1.8pp eq 0.7435
+conf_h1e+09_n10|k3_hl0.25    removal 0.01 drop 2.9pp eq 0.7342
+conf_h1e+09_n1|k3_hl0.02     removal 0.01 drop 15.8pp eq 0.6069
+conf_h0.25_n10|k1_hl0.25     removal 0.01 drop 1.8pp eq 0.7429
+conf_h0.25_n3|k3_hl0.02      removal 0.01 drop 7.5pp eq 0.6858
+conf_h1_n10|k1_hl0.02        removal 0.01 drop 8.6pp eq 0.6750
+conf_h1_n10|k3_hl0.02        removal 0.01 drop 7.9pp eq 0.6826
+conf_h0.25_n3|k1_hl0.02      removal 0.01 drop 8.9pp eq 0.6719
+conf_h1e+09_n10|k1_hl0.25    removal 0.01 drop 3.2pp eq 0.7316
+conf_h3_n3|k3_hl0.02         removal 0.00 drop 12.0pp eq 0.6424
+conf_h3_n3|k1_hl0.02         removal 0.00 drop 13.4pp eq 0.6294
+conf_h0.25_n10|k3_hl0.02     removal 0.00 drop 5.8pp eq 0.7031
+conf_h0.25_n10|k1_hl0.02     removal 0.00 drop 6.5pp eq 0.6953
+none                         removal 0.00 drop 0.0pp eq 0.7606
+conf_h3_n10|k3_hl0.02        removal -0.00 drop 8.5pp eq 0.6773
+conf_h3_n10|k1_hl0.02        removal -0.00 drop 9.3pp eq 0.6693
+conf_h1e+09_n3|k3_hl0.02     removal -0.01 drop 12.6pp eq 0.6378
+conf_h1e+09_n10|k3_hl0.02    removal -0.01 drop 8.9pp eq 0.6746
+conf_h1e+09_n10|k1_hl0.02    removal -0.01 drop 9.9pp eq 0.6649
+conf_h1e+09_n3|k1_hl0.02     removal -0.01 drop 14.2pp eq 0.6226
+{'pick_conservative': 'conf_h0.25_n10|k3_hl0.25', 'pick_w3': 'conf_h0.25_n10|k3_hl0.25', 'pick_equal': 'conf_h0.25_n10|k3_hl0.25'}
