@@ -1,0 +1,7 @@
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_w20_s1 {'step': 200, 'loss': 1.1553024706244468, 'val_ap': 0.07215694906279577, 's': 56.53575325012207}
+gru_w20_s1 {'step': 400, 'loss': 1.042405052483082, 'val_ap': 0.0798939576826622, 's': 108.93571901321411}
+gru_w20_s1 {'step': 600, 'loss': 1.0244481346011163, 'val_ap': 0.08808794952712148, 's': 160.95841526985168}
+gru_w20_s1 {'step': 800, 'loss': 1.0055152866244317, 'val_ap': 0.09084144925647027, 's': 212.95730566978455}
+done gru_w20_s1 val_ap 0.0908 train 213s total 219s

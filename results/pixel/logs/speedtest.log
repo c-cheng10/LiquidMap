@@ -1,0 +1,14 @@
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:165: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_w10_s99 {'step': 100, 'loss': 1.1729827469587326, 'val_ap': 0.059931014932553525, 's': 27.333080291748047}
+gru_w10_s99 {'step': 200, 'loss': 1.0490575540065765, 'val_ap': 0.0723375648961811, 's': 53.33232665061951}
+gru_w10_s99 {'step': 300, 'loss': 1.0432053631544114, 'val_ap': 0.0757259030149301, 's': 79.00061821937561}
+gru_w10_s99 {'step': 400, 'loss': 1.024535084962845, 'val_ap': 0.07511023686896766, 's': 104.79652500152588}
+done gru_w10_s99 val_ap 0.0757 train 105s total 116s
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:165: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_w10_s98 {'step': 100, 'loss': 1.4625854945182801, 'val_ap': 0.06670217363111255, 's': 28.630760192871094}
+gru_w10_s98 {'step': 200, 'loss': 1.235537497997284, 'val_ap': 0.0730081236891663, 's': 54.87118315696716}
+gru_w10_s98 {'step': 300, 'loss': 1.2388190603256226, 'val_ap': 0.07265541542675191, 's': 81.21723341941833}
+gru_w10_s98 {'step': 400, 'loss': 1.2183415162563325, 'val_ap': 0.07435617350869693, 's': 107.21342754364014}
+done gru_w10_s98 val_ap 0.0744 train 107s total 119s

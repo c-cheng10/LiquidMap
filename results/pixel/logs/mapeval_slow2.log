@@ -1,0 +1,12 @@
+cfc_w10_s4_slow_0 17s
+cfc_w10_s3_slow_0 17s
+cfc_n_s2_slow_0 22s
+cfc_w50_s2_slow_0 14s
+ff_w10_s3_slow_0 16s
+ff_n_s2_slow_0 21s
+ff_w10_s4_slow_0 15s
+ff_w50_s2_slow_0 19s
+gru_n_s2_slow_0 19s
+gru_w10_s3_slow_0 15s
+gru_w10_s4_slow_0 16s
+gru_w50_s2_slow_0 19s

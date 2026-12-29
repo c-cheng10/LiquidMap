@@ -1,0 +1,262 @@
+{
+ "none": {
+  "ghost_ratio": 0.004827482997428677,
+  "ghost": 137.5597014925373,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6688604782111808,
+  "static_recall": 0.7281377305129949,
+  "occupied": 27689.0,
+  "ghost_per_mover": 0.12886605145413868,
+  "objective": 0.6640329952137521
+ },
+ "fixed_0.25s": {
+  "ghost_ratio": 0.002469640785615767,
+  "ghost": 47.87313432835821,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.4249423152223199,
+  "static_recall": 0.5437880149230508,
+  "occupied": 19380.925373134327,
+  "ghost_per_mover": 0.04484759507829978,
+  "objective": 0.4224726744367041
+ },
+ "fixed_0.5s": {
+  "ghost_ratio": 0.00314854663280199,
+  "ghost": 72.80597014925372,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.5550247034787161,
+  "static_recall": 0.6418471236575103,
+  "occupied": 23027.044776119405,
+  "ghost_per_mover": 0.06820469798657718,
+  "objective": 0.5518761568459142
+ },
+ "fixed_1s": {
+  "ghost_ratio": 0.0033892560343861842,
+  "ghost": 87.11940298507463,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6390254088747346,
+  "static_recall": 0.7055234460715059,
+  "occupied": 25455.44776119403,
+  "ghost_per_mover": 0.08161353467561522,
+  "objective": 0.6356361528403484
+ },
+ "fixed_2s": {
+  "ghost_ratio": 0.004211671444337421,
+  "ghost": 116.40298507462687,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6613225049452645,
+  "static_recall": 0.7223816469573352,
+  "occupied": 27110.29104477612,
+  "ghost_per_mover": 0.10904642058165549,
+  "objective": 0.657110833500927
+ },
+ "fixed_4s": {
+  "ghost_ratio": 0.0045991529154966165,
+  "ghost": 129.69402985074626,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6667081519648539,
+  "static_recall": 0.7264403944299147,
+  "occupied": 27522.216417910447,
+  "ghost_per_mover": 0.12149748322147651,
+  "objective": 0.6621089990493573
+ },
+ "fixed_8s": {
+  "ghost_ratio": 0.0047902586881129324,
+  "ghost": 136.1417910447761,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6678097997680821,
+  "static_recall": 0.7272814413409884,
+  "occupied": 27640.074626865673,
+  "ghost_per_mover": 0.12753775167785233,
+  "objective": 0.6630195410799692
+ },
+ "oracle_single": {
+  "ghost_ratio": 1.621454302869787e-06,
+  "ghost": 0.04477611940298507,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6681731329796139,
+  "static_recall": 0.7276328115790469,
+  "occupied": 27533.723880597016,
+  "ghost_per_mover": 4.194630872483221e-05,
+  "objective": 0.6681715115253111
+ },
+ "oracle_k3": {
+  "ghost_ratio": 0.00044942585906266984,
+  "ghost": 12.402985074626866,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6685761388181931,
+  "static_recall": 0.7279215569115501,
+  "occupied": 27530.798507462685,
+  "ghost_per_mover": 0.011619127516778524,
+  "objective": 0.6681267129591304
+ },
+ "patchoracle_single": {
+  "ghost_ratio": 0.0006757483462042143,
+  "ghost": 18.902985074626866,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6549934508975125,
+  "static_recall": 0.7182334662303169,
+  "occupied": 27181.746268656716,
+  "ghost_per_mover": 0.017708333333333333,
+  "objective": 0.6543177025513083
+ },
+ "patchoracle_k3": {
+  "ghost_ratio": 0.0010045774461590819,
+  "ghost": 28.074626865671643,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6683145202830729,
+  "static_recall": 0.7277267160072718,
+  "occupied": 27543.432835820895,
+  "ghost_per_mover": 0.0263003355704698,
+  "objective": 0.6673099428369138
+ },
+ "evoracle_w5_single": {
+  "ghost_ratio": 0.00016591205233690203,
+  "ghost": 4.507462686567164,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6622070971293358,
+  "static_recall": 0.7237220012498161,
+  "occupied": 27381.014925373136,
+  "ghost_per_mover": 0.004222595078299776,
+  "objective": 0.6620411850769989
+ },
+ "evoracle_w5_k3": {
+  "ghost_ratio": 0.0005692365547165419,
+  "ghost": 15.880597014925373,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6683046500217845,
+  "static_recall": 0.727713577255252,
+  "occupied": 27526.171641791047,
+  "ghost_per_mover": 0.014876957494407159,
+  "objective": 0.667735413467068
+ },
+ "evoracle_w5_looks": {
+  "ghost_ratio": 0.0005426395851868445,
+  "ghost": 15.313432835820896,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6646637852060354,
+  "static_recall": 0.7252900438388248,
+  "occupied": 27449.83582089552,
+  "ghost_per_mover": 0.014345637583892618,
+  "objective": 0.6641211456208486
+ },
+ "evoracle_w10_single": {
+  "ghost_ratio": 0.00026792901351142833,
+  "ghost": 7.432835820895522,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6621787886905489,
+  "static_recall": 0.7237071860789905,
+  "occupied": 27382.283582089553,
+  "ghost_per_mover": 0.006963087248322147,
+  "objective": 0.6619108596770374
+ },
+ "evoracle_w10_k3": {
+  "ghost_ratio": 0.0005802174162452189,
+  "ghost": 16.16417910447761,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6683005982727203,
+  "static_recall": 0.7277096607259355,
+  "occupied": 27526.507462686568,
+  "ghost_per_mover": 0.01514261744966443,
+  "objective": 0.667720380856475
+ },
+ "evoracle_w10_looks": {
+  "ghost_ratio": 0.0006798720010950769,
+  "ghost": 19.20149253731343,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6657627543281096,
+  "static_recall": 0.7259903606298533,
+  "occupied": 27480.126865671642,
+  "ghost_per_mover": 0.01798797539149888,
+  "objective": 0.6650828823270145
+ },
+ "evoracle_w20_single": {
+  "ghost_ratio": 0.0004010150440196693,
+  "ghost": 11.26865671641791,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6624392471837862,
+  "static_recall": 0.723882582845679,
+  "occupied": 27390.63432835821,
+  "ghost_per_mover": 0.01055648769574944,
+  "objective": 0.6620382321397665
+ },
+ "evoracle_w20_k3": {
+  "ghost_ratio": 0.0006397598809960735,
+  "ghost": 17.85820895522388,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6683774160934363,
+  "static_recall": 0.7277677893537693,
+  "occupied": 27530.985074626864,
+  "ghost_per_mover": 0.016729586129753914,
+  "objective": 0.6677376562124402
+ },
+ "evoracle_w20_looks": {
+  "ghost_ratio": 0.0007317518561368963,
+  "ghost": 20.567164179104477,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6677924476308853,
+  "static_recall": 0.7273346607038187,
+  "occupied": 27521.492537313432,
+  "ghost_per_mover": 0.019267337807606266,
+  "objective": 0.6670606957747484
+ },
+ "evoracle_w50_single": {
+  "ghost_ratio": 0.0005103036174302192,
+  "ghost": 14.134328358208956,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6594229231083055,
+  "static_recall": 0.7219414000922749,
+  "occupied": 27315.611940298506,
+  "ghost_per_mover": 0.013241051454138703,
+  "objective": 0.6589126194908753
+ },
+ "evoracle_w50_k3": {
+  "ghost_ratio": 0.0008605048143907247,
+  "ghost": 24.104477611940297,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6678919931384246,
+  "static_recall": 0.7274036230490204,
+  "occupied": 27521.761194029852,
+  "ghost_per_mover": 0.022581096196868006,
+  "objective": 0.6670314883240339
+ },
+ "evoracle_w50_looks": {
+  "ghost_ratio": 0.0015244708942619084,
+  "ghost": 43.32089552238806,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.668456871451197,
+  "static_recall": 0.7278295160212167,
+  "occupied": 27560.768656716416,
+  "ghost_per_mover": 0.04058305369127516,
+  "objective": 0.6669324005569351
+ },
+ "evoracle_n_single": {
+  "ghost_ratio": 0.0005158451944080487,
+  "ghost": 14.544776119402986,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.662377920432439,
+  "static_recall": 0.7238249499351901,
+  "occupied": 27392.641791044774,
+  "ghost_per_mover": 0.013625559284116332,
+  "objective": 0.661862075238031
+ },
+ "evoracle_n_k3": {
+  "ghost_ratio": 0.0006878366041198283,
+  "ghost": 19.26865671641791,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6684136089553486,
+  "static_recall": 0.7277957795162986,
+  "occupied": 27534.514925373136,
+  "ghost_per_mover": 0.018050894854586132,
+  "objective": 0.6677257723512288
+ },
+ "evoracle_n_looks": {
+  "ghost_ratio": 0.0008803371760061044,
+  "ghost": 25.029850746268657,
+  "cur": 1067.4626865671642,
+  "static_recall_unseen": 0.6681014287081362,
+  "static_recall": 0.7275693015981873,
+  "occupied": 27534.05223880597,
+  "ghost_per_mover": 0.02344798657718121,
+  "objective": 0.66722109153213
+ }
+}

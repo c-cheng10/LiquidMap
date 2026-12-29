@@ -1,0 +1,7 @@
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+cfc_w20_s2 {'step': 200, 'loss': 1.1382023286819458, 'val_ap': 0.062423931397969507, 's': 77.6864013671875}
+cfc_w20_s2 {'step': 400, 'loss': 1.043410664498806, 'val_ap': 0.06716010800278642, 's': 155.94391298294067}
+cfc_w20_s2 {'step': 600, 'loss': 1.0378570830821991, 'val_ap': 0.06714839226169451, 's': 233.17098140716553}
+cfc_w20_s2 {'step': 800, 'loss': 1.0326564428210259, 'val_ap': 0.07400836037066486, 's': 313.2996189594269}
+done cfc_w20_s2 val_ap 0.074 train 313s total 322s
