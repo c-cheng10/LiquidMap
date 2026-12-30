@@ -1,0 +1,34 @@
+| arm | subset | metric | old lag (-25 ms) | lag 0 on imo_ll | diff | Welch p |
+|---|---|---|---|---|---|---|
+| cfc | all | within_window_auc | 0.704 ± 0.020 | 0.705 ± 0.015 | +0.001 | 0.94 |
+| cfc | all | roc_pooled_2 | 0.037 ± 0.020 | 0.039 ± 0.022 | +0.002 | 0.87 |
+| cfc | all | val_pooled_2 | 0.086 ± 0.034 | 0.084 ± 0.034 | -0.003 | 0.92 |
+| cfc | all | val_pooled_2_fpr | 0.043 ± 0.013 | 0.041 ± 0.012 | -0.002 | 0.87 |
+| cfc | scene13_dyn_test_05_000000 | within_window_auc | 0.813 ± 0.040 | 0.805 ± 0.043 | -0.008 | 0.79 |
+| cfc | scene13_dyn_test_05_000000 | roc_pooled_2 | 0.050 ± 0.032 | 0.065 ± 0.039 | +0.015 | 0.57 |
+| cfc | scene13_dyn_test_05_000000 | val_pooled_2 | 0.159 ± 0.056 | 0.165 ± 0.056 | +0.006 | 0.89 |
+| cfc | scene13_dyn_test_05_000000 | val_pooled_2_fpr | 0.055 ± 0.017 | 0.053 ± 0.016 | -0.002 | 0.88 |
+| cfc | scene16_d_dyn_test_01_000001 | within_window_auc | 0.681 ± 0.036 | 0.689 ± 0.029 | +0.008 | 0.73 |
+| cfc | scene16_d_dyn_test_01_000001 | roc_pooled_2 | 0.140 ± 0.062 | 0.132 ± 0.058 | -0.008 | 0.85 |
+| cfc | scene16_d_dyn_test_01_000001 | val_pooled_2 | 0.041 ± 0.027 | 0.024 ± 0.022 | -0.018 | 0.33 |
+| cfc | scene16_d_dyn_test_01_000001 | val_pooled_2_fpr | 0.001 ± 0.001 | 0.002 ± 0.001 | +0.001 | 0.55 |
+| cfc | scene16_d_dyn_test_04_000000 | within_window_auc | 0.629 ± 0.054 | 0.625 ± 0.051 | -0.004 | 0.93 |
+| cfc | scene16_d_dyn_test_04_000000 | roc_pooled_2 | 0.072 ± 0.014 | 0.090 ± 0.014 | +0.018 | 0.11 |
+| cfc | scene16_d_dyn_test_04_000000 | val_pooled_2 | 0.018 ± 0.010 | 0.026 ± 0.014 | +0.008 | 0.38 |
+| cfc | scene16_d_dyn_test_04_000000 | val_pooled_2_fpr | 0.003 ± 0.004 | 0.003 ± 0.002 | -0.001 | 0.71 |
+| gru | all | within_window_auc | 0.687 ± 0.019 | 0.709 ± 0.030 | +0.022 | 0.26 |
+| gru | all | roc_pooled_2 | 0.061 ± 0.008 | 0.052 ± 0.012 | -0.009 | 0.27 |
+| gru | all | val_pooled_2 | 0.107 ± 0.026 | 0.092 ± 0.027 | -0.015 | 0.46 |
+| gru | all | val_pooled_2_fpr | 0.046 ± 0.018 | 0.041 ± 0.017 | -0.004 | 0.75 |
+| gru | scene13_dyn_test_05_000000 | within_window_auc | 0.805 ± 0.030 | 0.808 ± 0.019 | +0.004 | 0.84 |
+| gru | scene13_dyn_test_05_000000 | roc_pooled_2 | 0.114 ± 0.016 | 0.098 ± 0.032 | -0.016 | 0.41 |
+| gru | scene13_dyn_test_05_000000 | val_pooled_2 | 0.213 ± 0.045 | 0.195 ± 0.049 | -0.018 | 0.60 |
+| gru | scene13_dyn_test_05_000000 | val_pooled_2_fpr | 0.059 ± 0.024 | 0.054 ± 0.022 | -0.005 | 0.77 |
+| gru | scene16_d_dyn_test_01_000001 | within_window_auc | 0.633 ± 0.035 | 0.676 ± 0.056 | +0.044 | 0.23 |
+| gru | scene16_d_dyn_test_01_000001 | roc_pooled_2 | 0.099 ± 0.041 | 0.098 ± 0.036 | -0.001 | 0.98 |
+| gru | scene16_d_dyn_test_01_000001 | val_pooled_2 | 0.025 ± 0.021 | 0.013 ± 0.014 | -0.012 | 0.37 |
+| gru | scene16_d_dyn_test_01_000001 | val_pooled_2_fpr | 0.002 ± 0.002 | 0.001 ± 0.001 | -0.001 | 0.29 |
+| gru | scene16_d_dyn_test_04_000000 | within_window_auc | 0.669 ± 0.041 | 0.665 ± 0.034 | -0.004 | 0.90 |
+| gru | scene16_d_dyn_test_04_000000 | roc_pooled_2 | 0.087 ± 0.012 | 0.089 ± 0.021 | +0.002 | 0.87 |
+| gru | scene16_d_dyn_test_04_000000 | val_pooled_2 | 0.040 ± 0.017 | 0.028 ± 0.021 | -0.012 | 0.39 |
+| gru | scene16_d_dyn_test_04_000000 | val_pooled_2_fpr | 0.003 ± 0.003 | 0.001 ± 0.002 | -0.002 | 0.31 |

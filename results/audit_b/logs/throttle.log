@@ -1,0 +1,117 @@
+gru_s3200_f2_s1 t=80C util=97% mult=1 mean_util=87% max_t=80C
+gru_s3200_f2_s1 t=79C util=76% mult=2 mean_util=90% max_t=81C
+gru_s3200_f2_s1 t=79C util=98% mult=2 mean_util=92% max_t=81C
+gru_s3200_f2_s1 t=76C util=88% mult=1 mean_util=77% max_t=81C
+gru_s3200_f2_s1 t=80C util=98% mult=2 mean_util=75% max_t=81C
+gru_s3200_f2_s1 t=81C util=96% mult=2 mean_util=73% max_t=81C
+gru_s3200_f2_s1 t=81C util=98% mult=2 mean_util=74% max_t=81C
+gru_s3200_f2_s1 t=81C util=82% mult=2 mean_util=72% max_t=81C
+gru_s3200_f3_s1 t=78C util=97% mult=4 mean_util=83% max_t=84C
+gru_s3200_f3_s1 t=79C util=98% mult=2 mean_util=80% max_t=84C
+gru_s3200_f3_s1 t=73C util=19% mult=1 mean_util=67% max_t=84C
+gru_s3200_f3_s1 t=81C util=67% mult=2 mean_util=63% max_t=84C
+gru_s3200_f3_s1 t=73C util=36% mult=1 mean_util=66% max_t=84C
+gru_s3200_f3_s1 t=75C util=0% mult=2 mean_util=62% max_t=84C
+gru_s3200_f3_s1 t=79C util=98% mult=2 mean_util=63% max_t=84C
+gru_s3200_f3_s1 t=80C util=97% mult=2 mean_util=64% max_t=84C
+gru_s3200_f3_s1 t=80C util=96% mult=2 mean_util=66% max_t=84C
+gru_c5k_f0 t=74C util=50% mult=1 mean_util=44% max_t=74C
+gru_c5k_f1 t=73C util=44% mult=1 mean_util=46% max_t=74C
+gru_c5k_f2 t=75C util=22% mult=1 mean_util=46% max_t=76C
+gru_c5k_f3 t=70C util=53% mult=1 mean_util=38% max_t=75C
+gru_c20k_f0 t=76C util=84% mult=1 mean_util=77% max_t=77C
+gru_c20k_f1 t=80C util=82% mult=2 mean_util=46% max_t=81C
+gru_c20k_f2 t=76C util=84% mult=1 mean_util=61% max_t=80C
+gru_c20k_f3 t=78C util=39% mult=1 mean_util=44% max_t=81C
+gru_c80k_f0 t=70C util=0% mult=1 mean_util=62% max_t=81C
+gru_c80k_f1 t=83C util=90% mult=2 mean_util=66% max_t=83C
+gru_c80k_f2 t=81C util=94% mult=4 mean_util=82% max_t=81C
+gru_c80k_f3 t=80C util=93% mult=2 mean_util=83% max_t=81C
+ff_c5k_f0 t=70C util=33% mult=1 mean_util=50% max_t=75C
+ff_c20k_f0 t=79C util=11% mult=2 mean_util=56% max_t=81C
+ff_c20k_f1 t=78C util=75% mult=1 mean_util=54% max_t=80C
+ff_c20k_f2 t=75C util=85% mult=2 mean_util=67% max_t=81C
+ff_c20k_f3 t=75C util=27% mult=2 mean_util=64% max_t=81C
+ff_c80k_f0 t=77C util=80% mult=1 mean_util=78% max_t=80C
+ff_c80k_f1 t=81C util=99% mult=8 mean_util=68% max_t=82C
+ff_c80k_f1 duty=0.5 t=65C util=0% mult=1 mean_util=24% max_t=70C
+ff_c80k_f1 duty=0.5 t=65C util=0% mult=1 mean_util=26% max_t=70C
+ff_c80k_f2 duty=0.5 t=71C util=60% mult=1 mean_util=42% max_t=71C
+ff_c80k_f2 duty=0.5 t=65C util=48% mult=1 mean_util=43% max_t=72C
+ff_c80k_f3 duty=0.5 t=68C util=5% mult=1 mean_util=45% max_t=72C
+ff_c80k_f3 duty=0.5 t=66C util=57% mult=1 mean_util=47% max_t=72C
+gru_nogyro_f0 duty=0.5 t=64C util=0% mult=1 mean_util=54% max_t=72C
+gru_nogyro_f0 duty=0.5 t=70C util=97% mult=1 mean_util=64% max_t=72C
+gru_nogyro_f0 duty=0.5 t=72C util=98% mult=1 mean_util=60% max_t=72C
+gru_nogyro_f1 duty=0.5 t=70C util=97% mult=1 mean_util=77% max_t=72C
+gru_nogyro_f1 duty=0.5 t=70C util=43% mult=1 mean_util=62% max_t=72C
+gru_nogyro_f2 duty=0.5 t=64C util=17% mult=1 mean_util=53% max_t=74C
+gru_nogyro_f2 duty=0.5 t=63C util=0% mult=1 mean_util=63% max_t=74C
+gru_nogyro_f3 duty=0.5 t=69C util=98% mult=1 mean_util=74% max_t=71C
+gru_nogyro_f3 duty=0.5 t=68C util=20% mult=1 mean_util=64% max_t=71C
+gru_flow_f0 duty=0.5 t=63C util=34% mult=1 mean_util=83% max_t=71C
+gru_flow_f0 duty=0.5 t=69C util=96% mult=1 mean_util=67% max_t=71C
+gru_flow_f0 duty=0.5 t=66C util=97% mult=1 mean_util=71% max_t=71C
+gru_flow_f1 duty=0.5 t=69C util=73% mult=1 mean_util=85% max_t=72C
+gru_flow_f1 duty=0.5 t=64C util=6% mult=1 mean_util=77% max_t=72C
+gru_flow_f2 duty=0.5 t=70C util=80% mult=1 mean_util=94% max_t=72C
+gru_flow_f2 duty=0.5 t=64C util=32% mult=1 mean_util=75% max_t=72C
+gru_flow_f2 duty=0.5 t=62C util=0% mult=1 mean_util=66% max_t=72C
+gru_flow_f3 duty=0.5 t=69C util=42% mult=1 mean_util=61% max_t=70C
+gru_flow_f3 duty=0.5 t=65C util=40% mult=1 mean_util=52% max_t=71C
+gru_depth_f0 duty=0.5 t=65C util=0% mult=1 mean_util=33% max_t=72C
+gru_depth_f0 duty=0.5 t=67C util=99% mult=1 mean_util=44% max_t=72C
+gru_depth_f0 duty=0.5 t=70C util=99% mult=1 mean_util=54% max_t=72C
+gru_depth_f1 duty=0.5 t=70C util=98% mult=1 mean_util=64% max_t=71C
+gru_depth_f1 duty=0.5 t=66C util=99% mult=1 mean_util=69% max_t=71C
+gru_depth_f1 duty=0.5 t=64C util=31% mult=1 mean_util=58% max_t=71C
+gru_depth_f2 duty=0.5 t=67C util=95% mult=1 mean_util=63% max_t=71C
+gru_depth_f2 duty=0.5 t=69C util=98% mult=1 mean_util=74% max_t=71C
+gru_depth_f2 duty=0.5 t=68C util=72% mult=1 mean_util=76% max_t=71C
+gru_depth_f3 duty=0.5 t=70C util=69% mult=1 mean_util=80% max_t=72C
+gru_depth_f3 duty=0.5 t=62C util=0% mult=1 mean_util=56% max_t=72C
+gru_depth_f3 duty=0.5 t=69C util=92% mult=1 mean_util=54% max_t=72C
+gru_nocount_f0 duty=0.5 t=63C util=0% mult=1 mean_util=38% max_t=70C
+gru_nocount_f0 duty=0.5 t=65C util=41% mult=1 mean_util=33% max_t=71C
+gru_nocount_f1 duty=0.5 t=70C util=96% mult=1 mean_util=48% max_t=70C
+gru_nocount_f1 duty=0.5 t=71C util=64% mult=1 mean_util=53% max_t=71C
+gru_nocount_f2 duty=0.5 t=64C util=0% mult=1 mean_util=49% max_t=72C
+gru_nocount_f2 duty=0.5 t=70C util=97% mult=1 mean_util=61% max_t=72C
+gru_nocount_f3 duty=0.5 t=63C util=0% mult=1 mean_util=38% max_t=71C
+gru_nocount_f3 duty=0.5 t=65C util=0% mult=1 mean_util=54% max_t=72C
+gru_dropfix_f0 duty=0.5 t=63C util=0% mult=1 mean_util=68% max_t=71C
+gru_dropfix_f0 duty=0.5 t=63C util=0% mult=1 mean_util=62% max_t=72C
+gru_dropfix_f1 duty=0.5 t=64C util=0% mult=1 mean_util=67% max_t=70C
+gru_dropfix_f1 duty=0.5 t=69C util=79% mult=1 mean_util=68% max_t=71C
+gru_dropfix_f2 duty=0.5 t=63C util=0% mult=1 mean_util=49% max_t=69C
+gru_dropfix_f2 duty=0.5 t=64C util=73% mult=1 mean_util=47% max_t=69C
+gru_dropfix_f3 duty=0.5 t=64C util=0% mult=1 mean_util=12% max_t=70C
+gru_dropfix_f3 duty=0.5 t=62C util=32% mult=1 mean_util=34% max_t=70C
+gru_dropres_f0 duty=0.5 t=63C util=23% mult=1 mean_util=55% max_t=72C
+gru_dropres_f0 duty=0.5 t=71C util=95% mult=1 mean_util=64% max_t=72C
+gru_dropres_f1 duty=0.5 t=70C util=94% mult=1 mean_util=90% max_t=73C
+gru_dropres_f1 duty=0.5 t=63C util=0% mult=1 mean_util=76% max_t=73C
+gru_dropres_f2 duty=0.5 t=71C util=98% mult=1 mean_util=63% max_t=71C
+gru_dropres_f2 duty=0.5 t=70C util=99% mult=1 mean_util=75% max_t=72C
+gru_dropres_f3 duty=0.5 t=68C util=13% mult=1 mean_util=48% max_t=71C
+gru_dropres_f3 duty=0.5 t=66C util=96% mult=1 mean_util=60% max_t=74C
+gru_w25_f0 duty=0.5 t=63C util=0% mult=1 mean_util=64% max_t=71C
+gru_w25_f0 duty=0.5 t=67C util=98% mult=1 mean_util=72% max_t=71C
+gru_w25_f1 duty=0.5 t=68C util=12% mult=1 mean_util=76% max_t=71C
+gru_w25_f1 duty=0.5 t=70C util=69% mult=1 mean_util=70% max_t=72C
+gru_w25_f2 duty=0.5 t=63C util=0% mult=1 mean_util=74% max_t=71C
+gru_w25_f2 duty=0.5 t=63C util=0% mult=1 mean_util=51% max_t=71C
+gru_w25_f3 duty=0.5 t=69C util=86% mult=1 mean_util=90% max_t=71C
+gru_w25_f3 duty=0.5 t=66C util=97% mult=1 mean_util=82% max_t=71C
+gru_w100_f0 duty=0.5 t=64C util=28% mult=1 mean_util=72% max_t=70C
+gru_w100_f0 duty=0.5 t=70C util=87% mult=1 mean_util=79% max_t=71C
+gru_w100_f0 duty=0.5 t=64C util=0% mult=1 mean_util=69% max_t=71C
+gru_w100_f1 duty=0.5 t=64C util=20% mult=1 mean_util=64% max_t=70C
+gru_w100_f1 duty=0.5 t=70C util=97% mult=1 mean_util=72% max_t=70C
+gru_w100_f1 duty=0.5 t=64C util=0% mult=1 mean_util=63% max_t=70C
+gru_w100_f2 duty=0.5 t=70C util=98% mult=1 mean_util=77% max_t=70C
+gru_w100_f2 duty=0.5 t=66C util=70% mult=1 mean_util=64% max_t=70C
+gru_w100_f2 duty=0.5 t=70C util=41% mult=1 mean_util=51% max_t=70C
+gru_w100_f3 duty=0.5 t=70C util=88% mult=1 mean_util=89% max_t=70C
+gru_w100_f3 duty=0.5 t=65C util=44% mult=1 mean_util=81% max_t=70C
+gru_w100_f3 duty=0.5 t=70C util=92% mult=1 mean_util=63% max_t=70C

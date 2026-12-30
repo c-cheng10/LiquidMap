@@ -1,0 +1,463 @@
+map gru_f0_oof.json 169s
+map gru_f2_oof.json 201s
+map gru_f1_oof.json 203s
+map gru_f3_oof.json 76s
+map gru_f0_oof_full.json 595s
+map gru_f2_oof_full.json 698s
+map gru_f1_oof_full.json 705s
+map gru_f3_oof_full.json 269s
+map gru_f0_oof_or.json 54s
+map gru_f2_oof_or.json 63s
+map gru_f1_oof_or.json 64s
+map gru_f3_oof_or.json 28s
+map ff_f0_oof.json 120s
+map ff_f2_oof.json 142s
+map ff_f1_oof.json 143s
+map ff_f3_oof.json 52s
+map ff_f0_oof_or.json 55s
+map ff_f2_oof_or.json 63s
+map ff_f1_oof_or.json 63s
+map ff_f3_oof_or.json 28s
+map ff_f0_oof_full.json 494s
+map ff_f2_oof_full.json 572s
+map ff_f1_oof_full.json 582s
+map ff_f3_oof_full.json 231s
+map cfc_f0_oof.json 118s
+map cfc_f2_oof.json 137s
+map cfc_f1_oof.json 141s
+map cfc_f3_oof.json 49s
+map cfc_f0_oof_or.json 52s
+map cfc_f2_oof_or.json 60s
+map cfc_f1_oof_or.json 62s
+map cfc_f3_oof_or.json 25s
+map cfc_f0_oof_full.json 488s
+map cfc_f2_oof_full.json 567s
+map cfc_f1_oof_full.json 581s
+map cfc_f3_oof_full.json 225s
+map gru_sw3_f0_oof.json 111s
+map gru_sw3_f2_oof.json 128s
+map gru_sw3_f1_oof.json 131s
+map gru_sw3_f3_oof.json 49s
+map gru_sw3_f0_oof_or.json 53s
+map gru_sw3_f2_oof_or.json 60s
+map gru_sw3_f1_oof_or.json 61s
+map gru_sw3_f3_oof_or.json 24s
+map gru_sw10_f0_oof.json 108s
+map gru_sw10_f2_oof.json 122s
+map gru_sw10_f1_oof.json 126s
+map gru_sw10_f3_oof.json 49s
+map gru_sw10_f0_oof_or.json 52s
+map gru_sw10_f2_oof_or.json 59s
+map gru_sw10_f1_oof_or.json 61s
+map gru_sw10_f3_oof_or.json 23s
+map gru_samp_f0_oof.json 109s
+map gru_samp_f2_oof.json 126s
+map gru_samp_f1_oof.json 129s
+map gru_samp_f3_oof.json 51s
+map gru_samp_f0_oof_or.json 52s
+map gru_samp_f2_oof_or.json 60s
+map gru_samp_f1_oof_or.json 61s
+map gru_samp_f3_oof_or.json 23s
+map gru_lr1e-3_f0_oof.json 111s
+map gru_lr1e-3_f2_oof.json 131s
+map gru_lr1e-3_f1_oof.json 133s
+map gru_lr1e-3_f3_oof.json 52s
+map gru_lr1e-3_f0_oof_or.json 50s
+map gru_lr1e-3_f2_oof_or.json 57s
+map gru_lr1e-3_f1_oof_or.json 59s
+map gru_lr1e-3_f3_oof_or.json 26s
+map gru_lr4e-3_f0_oof.json 109s
+map gru_lr4e-3_f2_oof.json 132s
+map gru_lr4e-3_f1_oof.json 134s
+map gru_lr4e-3_f3_oof.json 52s
+map gru_lr4e-3_f0_oof_or.json 51s
+map gru_lr4e-3_f2_oof_or.json 59s
+map gru_lr4e-3_f1_oof_or.json 60s
+map gru_lr4e-3_f3_oof_or.json 25s
+map gru_s1600_f0_oof.json 108s
+map gru_s1600_f2_oof.json 127s
+map gru_s1600_f1_oof.json 128s
+map gru_s1600_f3_oof.json 46s
+map gru_s1600_f0_oof_or.json 49s
+map gru_s1600_f2_oof_or.json 55s
+map gru_s1600_f1_oof_or.json 56s
+map gru_s1600_f3_oof_or.json 21s
+map gru_s3200_f0_oof.json 105s
+map gru_s3200_f2_oof.json 122s
+map gru_s3200_f1_oof.json 124s
+map gru_s3200_f3_oof.json 45s
+map gru_s3200_f0_oof_or.json 48s
+map gru_s3200_f2_oof_or.json 55s
+map gru_s3200_f1_oof_or.json 55s
+map gru_s3200_f3_oof_or.json 23s
+map ff_s1600_f0_oof.json 106s
+map ff_s1600_f2_oof.json 123s
+map ff_s1600_f1_oof.json 124s
+map ff_s1600_f3_oof.json 45s
+map ff_s1600_f0_oof_or.json 49s
+map ff_s1600_f2_oof_or.json 57s
+map ff_s1600_f1_oof_or.json 57s
+map ff_s1600_f3_oof_or.json 23s
+map gru_s3200_f0_s1_oof.json 87s
+map gru_s3200_f0_s1_oof_or.json 40s
+map gru_s3200_f1_s1_oof.json 103s
+map gru_s3200_f1_s1_oof_or.json 52s
+map gru_s3200_f2_s1_oof.json 100s
+map gru_s3200_f2_s1_oof_or.json 46s
+map gru_s3200_f3_s1_oof.json 42s
+map gru_s3200_f3_s1_oof_or.json 21s
+map gru_s3200_f0_s1__eval_0__0fd1f64c.json 16s
+map gru_s3200_f0_s1__eval_1__0fd1f64c.json 15s
+map gru_s3200_f0_s1__slow_0__0fd1f64c.json 12s
+map gru_s3200_f1_s1__eval_0__0fd1f64c.json 16s
+map gru_s3200_f1_s1__eval_1__0fd1f64c.json 15s
+map gru_s3200_f1_s1__slow_0__0fd1f64c.json 12s
+map gru_s3200_f2_s1__eval_0__0fd1f64c.json 15s
+map gru_s3200_f2_s1__eval_1__0fd1f64c.json 15s
+map gru_s3200_f2_s1__slow_0__0fd1f64c.json 12s
+map gru_s3200_f3_s1__eval_0__0fd1f64c.json 16s
+map gru_s3200_f3_s1__eval_1__0fd1f64c.json 14s
+map gru_s3200_f3_s1__slow_0__0fd1f64c.json 12s
+map ff_s1600_f0__eval_0__f05e41ce.json 16s
+map ff_s1600_f0__eval_1__f05e41ce.json 16s
+map ff_s1600_f0__slow_0__f05e41ce.json 11s
+map ff_s1600_f1__eval_0__f05e41ce.json 15s
+map ff_s1600_f1__eval_1__f05e41ce.json 15s
+map ff_s1600_f1__slow_0__f05e41ce.json 12s
+map ff_s1600_f2__eval_0__f05e41ce.json 15s
+map ff_s1600_f2__eval_1__f05e41ce.json 14s
+map ff_s1600_f2__slow_0__f05e41ce.json 11s
+map ff_s1600_f3__eval_0__f05e41ce.json 14s
+map ff_s1600_f3__eval_1__f05e41ce.json 14s
+map ff_s1600_f3__slow_0__f05e41ce.json 11s
+map gru_c5k_f0_oof.json 110s
+map gru_c5k_f1_oof.json 124s
+map gru_c5k_f2_oof.json 103s
+map gru_c5k_f3_oof.json 46s
+map gru_c5k_f0_oof_or.json 44s
+map gru_c5k_f1_oof_or.json 52s
+map gru_c5k_f2_oof_or.json 47s
+map gru_c5k_f3_oof_or.json 21s
+map gru_c5k_f0__eval_0__24a9cc19.json 14s
+map gru_c5k_f0__eval_1__24a9cc19.json 15s
+map gru_c5k_f0__slow_0__24a9cc19.json 12s
+map gru_c5k_f1__eval_0__24a9cc19.json 16s
+map gru_c5k_f1__eval_1__24a9cc19.json 14s
+map gru_c5k_f1__slow_0__24a9cc19.json 11s
+map gru_c5k_f2__eval_0__24a9cc19.json 16s
+map gru_c5k_f2__eval_1__24a9cc19.json 16s
+map gru_c5k_f2__slow_0__24a9cc19.json 12s
+map gru_c5k_f3__eval_0__24a9cc19.json 16s
+map gru_c5k_f3__eval_1__24a9cc19.json 15s
+map gru_c5k_f3__slow_0__24a9cc19.json 11s
+map gru_c20k_f0_oof.json 89s
+map gru_c20k_f1_oof.json 104s
+map gru_c20k_f2_oof.json 106s
+map gru_c20k_f3_oof.json 41s
+map gru_c20k_f0_oof_or.json 41s
+map gru_c20k_f1_oof_or.json 51s
+map gru_c20k_f2_oof_or.json 49s
+map gru_c20k_f3_oof_or.json 22s
+map gru_c20k_f0__eval_0__8729f60b.json 16s
+map gru_c20k_f0__eval_1__8729f60b.json 15s
+map gru_c20k_f0__slow_0__8729f60b.json 11s
+map gru_c20k_f1__eval_0__8729f60b.json 14s
+map gru_c20k_f1__eval_1__8729f60b.json 15s
+map gru_c20k_f1__slow_0__8729f60b.json 11s
+map gru_c20k_f2__eval_0__8729f60b.json 15s
+map gru_c20k_f2__eval_1__8729f60b.json 14s
+map gru_c20k_f2__slow_0__8729f60b.json 11s
+map gru_c20k_f3__eval_0__8729f60b.json 16s
+map gru_c20k_f3__eval_1__8729f60b.json 16s
+map gru_c20k_f3__slow_0__8729f60b.json 11s
+map gru_c80k_f0_oof.json 90s
+map gru_c80k_f1_oof.json 110s
+map gru_c80k_f2_oof.json 104s
+map gru_c80k_f3_oof.json 42s
+map gru_c80k_f0_oof_or.json 43s
+map gru_c80k_f1_oof_or.json 49s
+map gru_c80k_f2_oof_or.json 48s
+map gru_c80k_f3_oof_or.json 21s
+map ff_c5k_f0_oof.json 108s
+map ff_c5k_f1_oof.json 125s
+map ff_c5k_f2_oof.json 105s
+map ff_c5k_f3_oof.json 44s
+map ff_c5k_f0_oof_or.json 47s
+map ff_c5k_f1_oof_or.json 53s
+map ff_c5k_f2_oof_or.json 50s
+map ff_c5k_f3_oof_or.json 21s
+map ff_c20k_f0_oof.json 99s
+map ff_c20k_f1_oof.json 135s
+map ff_c20k_f2_oof.json 142s
+map ff_c20k_f3_oof.json 36s
+map ff_c20k_f0_oof_or.json 36s
+map ff_c20k_f1_oof_or.json 43s
+map ff_c20k_f2_oof_or.json 41s
+map ff_c20k_f3_oof_or.json 17s
+map ff_c80k_f0_oof.json 70s
+map ff_c80k_f1_oof.json 85s
+map ff_c80k_f2_oof.json 82s
+map ff_c80k_f3_oof.json 34s
+map ff_c80k_f0_oof_or.json 34s
+map ff_c80k_f1_oof_or.json 41s
+map ff_c80k_f2_oof_or.json 40s
+map ff_c80k_f3_oof_or.json 17s
+map gru_nogyro_f0_oof.json 73s
+map gru_nogyro_f1_oof.json 83s
+map gru_nogyro_f2_oof.json 82s
+map gru_nogyro_f3_oof.json 35s
+map gru_nogyro_f0_oof_or.json 34s
+map gru_nogyro_f1_oof_or.json 40s
+map gru_nogyro_f2_oof_or.json 40s
+map gru_nogyro_f3_oof_or.json 17s
+map gru_flow_f0_oof.json 71s
+map gru_flow_f1_oof.json 84s
+map gru_flow_f2_oof.json 83s
+map gru_flow_f3_oof.json 34s
+map gru_flow_f0_oof_or.json 34s
+map gru_flow_f1_oof_or.json 40s
+map gru_flow_f2_oof_or.json 40s
+map gru_flow_f3_oof_or.json 17s
+map gru_depth_f0_oof.json 70s
+map gru_depth_f1_oof.json 82s
+map gru_depth_f2_oof.json 79s
+map gru_depth_f3_oof.json 34s
+map gru_depth_f0_oof_or.json 34s
+map gru_depth_f1_oof_or.json 40s
+map gru_depth_f2_oof_or.json 40s
+map gru_depth_f3_oof_or.json 17s
+map gru_nocount_f0_oof.json 69s
+map gru_nocount_f1_oof.json 85s
+map gru_nocount_f2_oof.json 83s
+map gru_nocount_f3_oof.json 35s
+map gru_nocount_f0_oof_or.json 34s
+map gru_nocount_f1_oof_or.json 41s
+map gru_nocount_f2_oof_or.json 40s
+map gru_nocount_f3_oof_or.json 17s
+map gru_dropfix_f0_oof.json 71s
+map gru_dropfix_f1_oof.json 88s
+map gru_dropfix_f2_oof.json 83s
+map gru_dropfix_f3_oof.json 34s
+map gru_dropfix_f0_oof_or.json 34s
+map gru_dropfix_f1_oof_or.json 40s
+map gru_dropfix_f2_oof_or.json 40s
+map gru_dropfix_f3_oof_or.json 17s
+map gru_dropres_f0_oof.json 71s
+map gru_dropres_f1_oof.json 86s
+map gru_dropres_f2_oof.json 83s
+map gru_dropres_f3_oof.json 35s
+map gru_dropres_f0_oof_or.json 34s
+map gru_dropres_f1_oof_or.json 41s
+map gru_dropres_f2_oof_or.json 40s
+map gru_dropres_f3_oof_or.json 17s
+map gru_w25_f0_oof.json 70s
+map gru_w25_f1_oof.json 87s
+map gru_w25_f2_oof.json 83s
+map gru_w25_f3_oof.json 34s
+map gru_w25_f0_oof_or.json 34s
+map gru_w25_f1_oof_or.json 41s
+map gru_w25_f2_oof_or.json 39s
+map gru_w25_f3_oof_or.json 17s
+map gru_w100_f0_oof.json 69s
+map gru_w100_f1_oof.json 81s
+map gru_w100_f2_oof.json 80s
+map gru_w100_f3_oof.json 33s
+map gru_w100_f0_oof_or.json 34s
+map gru_w100_f1_oof_or.json 39s
+map gru_w100_f2_oof_or.json 39s
+map gru_w100_f3_oof_or.json 16s
+map gru_c80k_f0__eval_0__68eb9d35.json 13s
+map gru_c80k_f0__eval_1__68eb9d35.json 13s
+map gru_c80k_f0__slow_0__68eb9d35.json 10s
+map gru_c80k_f1__eval_0__68eb9d35.json 13s
+map gru_c80k_f1__eval_1__68eb9d35.json 13s
+map gru_c80k_f1__slow_0__68eb9d35.json 10s
+map gru_c80k_f2__eval_0__68eb9d35.json 13s
+map gru_c80k_f2__eval_1__68eb9d35.json 13s
+map gru_c80k_f2__slow_0__68eb9d35.json 10s
+map gru_c80k_f3__eval_0__68eb9d35.json 13s
+map gru_c80k_f3__eval_1__68eb9d35.json 13s
+map gru_c80k_f3__slow_0__68eb9d35.json 10s
+map ff_c5k_f0__eval_0__3781f56a.json 13s
+map ff_c5k_f0__eval_1__3781f56a.json 13s
+map ff_c5k_f0__slow_0__3781f56a.json 9s
+map ff_c5k_f1__eval_0__3781f56a.json 13s
+map ff_c5k_f1__eval_1__3781f56a.json 13s
+map ff_c5k_f1__slow_0__3781f56a.json 9s
+map ff_c5k_f2__eval_0__3781f56a.json 13s
+map ff_c5k_f2__eval_1__3781f56a.json 13s
+map ff_c5k_f2__slow_0__3781f56a.json 10s
+map ff_c5k_f3__eval_0__3781f56a.json 13s
+map ff_c5k_f3__eval_1__3781f56a.json 13s
+map ff_c5k_f3__slow_0__3781f56a.json 10s
+map ff_c20k_f0__eval_0__b0839e4e.json 13s
+map ff_c20k_f0__eval_1__b0839e4e.json 13s
+map ff_c20k_f0__slow_0__b0839e4e.json 10s
+map ff_c20k_f1__eval_0__b0839e4e.json 13s
+map ff_c20k_f1__eval_1__b0839e4e.json 13s
+map ff_c20k_f1__slow_0__b0839e4e.json 10s
+map ff_c20k_f2__eval_0__b0839e4e.json 13s
+map ff_c20k_f2__eval_1__b0839e4e.json 13s
+map ff_c20k_f2__slow_0__b0839e4e.json 10s
+map ff_c20k_f3__eval_0__b0839e4e.json 13s
+map ff_c20k_f3__eval_1__b0839e4e.json 13s
+map ff_c20k_f3__slow_0__b0839e4e.json 10s
+map ff_c80k_f0__eval_0__3d4dcbcc.json 13s
+map ff_c80k_f0__eval_1__3d4dcbcc.json 13s
+map ff_c80k_f0__slow_0__3d4dcbcc.json 10s
+map ff_c80k_f1__eval_0__3d4dcbcc.json 13s
+map ff_c80k_f1__eval_1__3d4dcbcc.json 13s
+map ff_c80k_f1__slow_0__3d4dcbcc.json 10s
+map ff_c80k_f2__eval_0__3d4dcbcc.json 13s
+map ff_c80k_f2__eval_1__3d4dcbcc.json 13s
+map ff_c80k_f2__slow_0__3d4dcbcc.json 9s
+map ff_c80k_f3__eval_0__3d4dcbcc.json 13s
+map ff_c80k_f3__eval_1__3d4dcbcc.json 13s
+map ff_c80k_f3__slow_0__3d4dcbcc.json 10s
+map gru_nogyro_f0__eval_0__b53096b9.json 13s
+map gru_nogyro_f0__eval_1__b53096b9.json 13s
+map gru_nogyro_f0__slow_0__b53096b9.json 10s
+map gru_nogyro_f1__eval_0__b53096b9.json 13s
+map gru_nogyro_f1__eval_1__b53096b9.json 13s
+map gru_nogyro_f1__slow_0__b53096b9.json 9s
+map gru_nogyro_f2__eval_0__b53096b9.json 13s
+map gru_nogyro_f2__eval_1__b53096b9.json 13s
+map gru_nogyro_f2__slow_0__b53096b9.json 10s
+map gru_nogyro_f3__eval_0__b53096b9.json 13s
+map gru_nogyro_f3__eval_1__b53096b9.json 13s
+map gru_nogyro_f3__slow_0__b53096b9.json 10s
+map gru_flow_f0__eval_0__b53096b9.json 13s
+map gru_flow_f0__eval_1__b53096b9.json 13s
+map gru_flow_f0__slow_0__b53096b9.json 9s
+map gru_flow_f1__eval_0__b53096b9.json 13s
+map gru_flow_f1__eval_1__b53096b9.json 13s
+map gru_flow_f1__slow_0__b53096b9.json 10s
+map gru_flow_f2__eval_0__b53096b9.json 13s
+map gru_flow_f2__eval_1__b53096b9.json 13s
+map gru_flow_f2__slow_0__b53096b9.json 10s
+map gru_flow_f3__eval_0__b53096b9.json 13s
+map gru_flow_f3__eval_1__b53096b9.json 13s
+map gru_flow_f3__slow_0__b53096b9.json 10s
+map gru_depth_f0__eval_0__261a3528.json 13s
+map gru_depth_f0__eval_1__261a3528.json 13s
+map gru_depth_f0__slow_0__261a3528.json 10s
+map gru_depth_f1__eval_0__261a3528.json 13s
+map gru_depth_f1__eval_1__261a3528.json 13s
+map gru_depth_f1__slow_0__261a3528.json 10s
+map gru_depth_f2__eval_0__261a3528.json 13s
+map gru_depth_f2__eval_1__261a3528.json 13s
+map gru_depth_f2__slow_0__261a3528.json 10s
+map gru_depth_f3__eval_0__261a3528.json 13s
+map gru_depth_f3__eval_1__261a3528.json 13s
+map gru_depth_f3__slow_0__261a3528.json 9s
+map gru_nocount_f0__eval_0__15d54964.json 13s
+map gru_nocount_f0__eval_1__15d54964.json 13s
+map gru_nocount_f0__slow_0__15d54964.json 10s
+map gru_nocount_f1__eval_0__15d54964.json 13s
+map gru_nocount_f1__eval_1__15d54964.json 13s
+map gru_nocount_f1__slow_0__15d54964.json 10s
+map gru_nocount_f2__eval_0__15d54964.json 13s
+map gru_nocount_f2__eval_1__15d54964.json 13s
+map gru_nocount_f2__slow_0__15d54964.json 10s
+map gru_nocount_f3__eval_0__15d54964.json 13s
+map gru_nocount_f3__eval_1__15d54964.json 13s
+map gru_nocount_f3__slow_0__15d54964.json 10s
+map gru_dropfix_f0__eval_0__b0839e4e.json 13s
+map gru_dropfix_f0__eval_1__b0839e4e.json 13s
+map gru_dropfix_f0__slow_0__b0839e4e.json 10s
+map gru_dropfix_f1__eval_0__b0839e4e.json 13s
+map gru_dropfix_f1__eval_1__b0839e4e.json 13s
+map gru_dropfix_f1__slow_0__b0839e4e.json 10s
+map gru_dropfix_f2__eval_0__b0839e4e.json 13s
+map gru_dropfix_f2__eval_1__b0839e4e.json 13s
+map gru_dropfix_f2__slow_0__b0839e4e.json 10s
+map gru_dropfix_f3__eval_0__b0839e4e.json 13s
+map gru_dropfix_f3__eval_1__b0839e4e.json 13s
+map gru_dropfix_f3__slow_0__b0839e4e.json 9s
+map gru_dropres_f0__eval_0__68eb9d35.json 13s
+map gru_dropres_f0__eval_1__68eb9d35.json 13s
+map gru_dropres_f0__slow_0__68eb9d35.json 10s
+map gru_dropres_f1__eval_0__68eb9d35.json 14s
+map gru_dropres_f1__eval_1__68eb9d35.json 13s
+map gru_dropres_f1__slow_0__68eb9d35.json 10s
+map gru_dropres_f2__eval_0__68eb9d35.json 13s
+map gru_dropres_f2__eval_1__68eb9d35.json 13s
+map gru_dropres_f2__slow_0__68eb9d35.json 10s
+map gru_dropres_f3__eval_0__68eb9d35.json 13s
+map gru_dropres_f3__eval_1__68eb9d35.json 13s
+map gru_dropres_f3__slow_0__68eb9d35.json 9s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 643, in _job
+    sc = {run: frame_scores(run, name, [fr["ts"] for fr in G["frames"]], drop)}
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 441, in frame_scores
+    c = pt.Cached("v2e", name, cfg(run.rsplit("_f", 1)[0])["tag"], 0.5 if drop else 0.0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py", line 153, in __init__
+    d = cdir(sim, name, tag, drop)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 46, in cdir
+    alt = AB / d.relative_to(pt.CACHE)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'D:\\datasets\\liquidmap_cache\\audit_b\\v2e\\eval_0\\w25' is not in the subpath of 'D:\\datasets\\liquidmap_cache\\pixel'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 881, in <module>
+    audit_b_report.post_eval()
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b_report.py", line 407, in post_eval
+    ab.mapeval({c: list(set(d.values())) for c, d in prev.items()})
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 781, in mapeval
+    pool_jobs(jobs, workers)
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 660, in pool_jobs
+    list(p.imap_unordered(_job, jobs))
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+ValueError: 'D:\\datasets\\liquidmap_cache\\audit_b\\v2e\\eval_0\\w25' is not in the subpath of 'D:\\datasets\\liquidmap_cache\\pixel'
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 643, in _job
+    sc = {run: frame_scores(run, name, [fr["ts"] for fr in G["frames"]], drop)}
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 441, in frame_scores
+    c = pt.Cached("v2e", name, cfg(run.rsplit("_f", 1)[0])["tag"], 0.5 if drop else 0.0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py", line 153, in __init__
+    d = cdir(sim, name, tag, drop)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 46, in cdir
+    alt = AB / d.relative_to(pt.CACHE)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'D:\\datasets\\liquidmap_cache\\audit_b\\v2e\\eval_0\\w25' is not in the subpath of 'D:\\datasets\\liquidmap_cache\\pixel'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 881, in <module>
+    audit_b_report.post_eval()
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b_report.py", line 407, in post_eval
+    ab.mapeval({c: list(set(d.values())) for c, d in prev.items()})
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 781, in mapeval
+    pool_jobs(jobs, workers)
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 660, in pool_jobs
+    list(p.imap_unordered(_job, jobs))
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+ValueError: 'D:\\datasets\\liquidmap_cache\\audit_b\\v2e\\eval_0\\w25' is not in the subpath of 'D:\\datasets\\liquidmap_cache\\pixel'
+post done

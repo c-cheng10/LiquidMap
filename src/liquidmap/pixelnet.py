@@ -104,14 +104,22 @@ C1, C2, C3 = 16, 32, 48
 CELLS = {"gru": lambda: ConvGRUCell(C3, C3), "cfc": lambda: ConvCfCCell(C3, C3, 117), "ff": lambda: FFBlock(C3, C3, 144)}
 
 
+def make_cell(cell, c3):
+    """Bottleneck cell at width c3; the CfC backbone and FF mid widths scale with c3 from the matched defaults."""
+    return {"gru": lambda: ConvGRUCell(c3, c3), "cfc": lambda: ConvCfCCell(c3, c3, max(2, round(117 * c3 / C3))),
+            "ff": lambda: FFBlock(c3, c3, max(2, round(144 * c3 / C3)))}[cell]()
+
+
 class PixelNet(nn.Module):
-    def __init__(self, cell="gru"):
+    def __init__(self, cell="gru", chans=(C1, C2, C3), nimg=NIMG):
+        """chans: U-Net widths per level (capacity sweeps); nimg: image input channels (input ablations)."""
         super().__init__()
         self.kind = cell
-        self.e1, self.e2, self.e3 = block(NIMG + NGLOB, C1), block(C1, C2), block(C2, C3)
-        self.cell = CELLS[cell]()
-        self.d3, self.d2, self.d1 = block(C3 + C3, C3), block(C3 + C2, C2), block(C2 + C1, C1)
-        self.out = nn.Conv2d(C1, 1, 1)
+        c1, c2, c3 = chans
+        self.e1, self.e2, self.e3 = block(nimg + NGLOB, c1), block(c1, c2), block(c2, c3)
+        self.cell = CELLS[cell]() if tuple(chans) == (C1, C2, C3) else make_cell(cell, c3)
+        self.d3, self.d2, self.d1 = block(c3 + c3, c3), block(c3 + c2, c2), block(c2 + c1, c1)
+        self.out = nn.Conv2d(c1, 1, 1)
 
     def init_state(self, x):
         B, _, H, W = x.shape
@@ -155,6 +163,9 @@ def self_check():
         X, G, DT = torch.randn(2, 3, 4, 180, 320), torch.randn(2, 3, 4), torch.ones(2, 3)
         y, h = m(X, G, DT)
         assert y.shape == (2, 3, 180, 320) and h.shape == (2, C3, 23, 40), (y.shape, h.shape)
+    assert all(make_cell(k, C3).__class__ is CELLS[k]().__class__ and n_params(make_cell(k, C3)) == n_params(CELLS[k]()) for k in CELLS)
+    m = PixelNet("gru", (4, 8, 12), nimg=6)
+    assert m(torch.randn(1, 2, 6, 40, 64), torch.randn(1, 2, 4), torch.ones(1, 2))[0].shape == (1, 2, 40, 64)
     # features: pixel (1,2) gets a mover ON event and a static OFF event (50% -> mover), pixel (1,3) one static
     X, Y = window_features(np.array([0.0, 0.5, 1.0]), np.array([4, 5, 6]), np.array([2, 3, 2]), np.array([1, -1, 1]),
                            0.0, 1.0, (4, 4), lab=np.array([1, 0, 0]))

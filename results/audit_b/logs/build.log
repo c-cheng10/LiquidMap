@@ -1,0 +1,62 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 114, in build_aux_one
+    out = np.lib.format.open_memmap(str(f) + ".tmp.npy", "w+", np.float16, (c.n, 3, H, W))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\lib\_format_impl.py", line 968, in open_memmap
+    with open(os.fspath(filename), mode + 'b') as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\datasets\\liquidmap_cache\\audit_b\\v2e\\train_1\\w10_aux.npy.tmp.npy'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 748, in <module>
+    globals()[cmd]()
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 149, in build_aux
+    list(p.imap_unordered(build_aux_one, [(n, tag) for n in FOLDS + TESTS]))
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\datasets\\liquidmap_cache\\audit_b\\v2e\\train_1\\w10_aux.npy.tmp.npy'
+v2e train_2 w25 0.0 27s
+v2e train_0 w25 0.0 29s
+v2e train_1 w25 0.0 29s
+v2e train_2 w100 0.0 17s
+v2e train_0 w100 0.0 18s
+v2e train_1 w100 0.0 19s
+v2e val_0 w25 0.0 15s
+v2e val_0 w100 0.0 11s
+v2e eval_1 w25 0.0 24s
+v2e eval_0 w25 0.0 28s
+v2e slow_0 w25 0.0 13s
+v2e eval_1 w100 0.0 18s
+v2e slow_0 w100 0.0 7s
+v2e eval_0 w100 0.0 20s
+drop draw train_0 0
+drop draw train_0 2
+drop draw train_0 1
+drop draw train_1 0
+drop draw train_1 1
+drop draw train_1 2
+drop draw train_2 2
+drop draw train_2 0
+drop draw train_2 1
+drop draw val_0 2
+drop draw val_0 0
+drop draw val_0 1
+v2e train_2 w10 0.5 27s
+v2e train_0 w10 0.5 29s
+v2e train_1 w10 0.5 31s
+v2e val_0 w10 0.5 16s
+aux train_0 w10
+aux train_1 w10
+aux train_2 w10
+aux val_0 w10
+aux eval_0 w10
+aux eval_1 w10
+aux slow_0 w10

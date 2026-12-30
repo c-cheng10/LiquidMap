@@ -1,0 +1,7 @@
+map base_train_0.json 183s
+map base_train_2.json 209s
+map base_train_1.json 214s
+map base_val_0.json 85s
+map base_slow_0.json 120s
+map base_eval_0.json 197s
+map base_eval_1.json 198s

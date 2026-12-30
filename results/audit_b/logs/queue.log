@@ -1,0 +1,581 @@
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_f0 {'step': 200, 'loss': 1.1822107061743736, 'oof_ap': 0.07461660507427628, 's': 48.7623872756958}
+gru_f0 {'step': 400, 'loss': 1.0389065182209014, 'oof_ap': 0.07239589534589205, 's': 95.40891671180725}
+gru_f0 {'step': 600, 'loss': 1.0291153806447983, 'oof_ap': 0.08141981073526118, 's': 142.97648859024048}
+gru_f0 {'step': 800, 'loss': 0.9938677993416786, 'oof_ap': 0.08651508475699066, 's': 189.87499117851257}
+Traceback (most recent call last):
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 720, in <module>
+    queue(args[0].split(","), [int(s) for s in args[1].split(",")] if len(args) > 1 else (0,))
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 324, in queue
+    train(cn, f, s)
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 305, in train
+    q = load_seq(name, c, dev, drop=0.5)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\audit_b.py", line 192, in load_seq
+    s = pt.to_gpu(pt.Cached("v2e", name, tag, 0.5 if draw is not None else drop), dev)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py", line 154, in __init__
+    self.X = np.load(d / "X.npy", mmap_mode="r")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\datasets\\liquidmap_cache\\audit_b\\v2e\\train_0\\w10_drop50\\X.npy'
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_f0 {'step': 200, 'loss': 1.1808996558189393, 'oof_ap': 0.0757623176360199, 's': 51.0858039855957}
+gru_f0 {'step': 400, 'loss': 1.0397251760959625, 'oof_ap': 0.07076144258844191, 's': 99.7446608543396}
+gru_f0 {'step': 600, 'loss': 1.0330273535847665, 'oof_ap': 0.07565803371237723, 's': 147.448260307312}
+gru_f0 {'step': 800, 'loss': 1.0240248444676399, 'oof_ap': 0.07900251968770616, 's': 195.84940648078918}
+done gru_f0 oof_ap 0.079 train 196s
+gru_f1 {'step': 200, 'loss': 1.171706584393978, 'oof_ap': 0.038121910878163204, 's': 50.765026330947876}
+gru_f1 {'step': 400, 'loss': 1.0431044900417328, 'oof_ap': 0.04804923570131729, 's': 101.76060080528259}
+gru_f1 {'step': 600, 'loss': 1.0110781580209731, 'oof_ap': 0.06549643830049832, 's': 152.26258182525635}
+gru_f1 {'step': 800, 'loss': 0.9793886438012123, 'oof_ap': 0.07196576040883089, 's': 203.5749363899231}
+done gru_f1 oof_ap 0.072 train 204s
+gru_f2 {'step': 200, 'loss': 1.1866835954785346, 'oof_ap': 0.043608819295863736, 's': 51.311880350112915}
+gru_f2 {'step': 400, 'loss': 1.042776165008545, 'oof_ap': 0.04284894290820472, 's': 102.29279923439026}
+gru_f2 {'step': 600, 'loss': 1.0316638907790183, 'oof_ap': 0.07001165497615175, 's': 155.12869548797607}
+gru_f2 {'step': 800, 'loss': 1.009706281721592, 'oof_ap': 0.07633428895828079, 's': 205.94212412834167}
+done gru_f2 oof_ap 0.0763 train 206s
+gru_f3 {'step': 200, 'loss': 1.1421369388699532, 'oof_ap': 0.07131550758050274, 's': 47.13509678840637}
+gru_f3 {'step': 400, 'loss': 1.0391378483176232, 'oof_ap': 0.07858378813365693, 's': 94.49593043327332}
+gru_f3 {'step': 600, 'loss': 1.0175057697296142, 'oof_ap': 0.08741997672511916, 's': 141.2660973072052}
+gru_f3 {'step': 800, 'loss': 1.0011111596226692, 'oof_ap': 0.08536547599367639, 's': 188.12524724006653}
+done gru_f3 oof_ap 0.0854 train 188s
+ff_f0 {'step': 200, 'loss': 1.1891882619261742, 'oof_ap': 0.07246732416962395, 's': 46.36051106452942}
+ff_f0 {'step': 400, 'loss': 1.0402096059918404, 'oof_ap': 0.0682143633264049, 's': 92.75803351402283}
+ff_f0 {'step': 600, 'loss': 1.0325005015730857, 'oof_ap': 0.07388008343518353, 's': 138.9755139350891}
+ff_f0 {'step': 800, 'loss': 1.0213636472821235, 'oof_ap': 0.07824970578782058, 's': 187.36274528503418}
+done ff_f0 oof_ap 0.0782 train 187s
+ff_f1 {'step': 200, 'loss': 1.1422822767496108, 'oof_ap': 0.03806861330916603, 's': 48.257739543914795}
+ff_f1 {'step': 400, 'loss': 1.0483733853697776, 'oof_ap': 0.039527916380817464, 's': 96.71612477302551}
+ff_f1 {'step': 600, 'loss': 1.0249727010726928, 'oof_ap': 0.05262924469916485, 's': 145.03210926055908}
+ff_f1 {'step': 800, 'loss': 1.0136858803033828, 'oof_ap': 0.052699270356809755, 's': 193.80797266960144}
+done ff_f1 oof_ap 0.0527 train 194s
+ff_f2 {'step': 200, 'loss': 1.2757240876555442, 'oof_ap': 0.03711471721186757, 's': 49.31808686256409}
+ff_f2 {'step': 400, 'loss': 1.046846568286419, 'oof_ap': 0.0394420939512694, 's': 97.28834867477417}
+ff_f2 {'step': 600, 'loss': 1.0394014424085618, 'oof_ap': 0.057896658109323734, 's': 143.51175260543823}
+ff_f2 {'step': 800, 'loss': 1.0178586703538894, 'oof_ap': 0.0614825537717023, 's': 190.15705919265747}
+done ff_f2 oof_ap 0.0615 train 190s
+ff_f3 {'step': 200, 'loss': 1.129658741056919, 'oof_ap': 0.0707058968534609, 's': 46.36773681640625}
+ff_f3 {'step': 400, 'loss': 1.0392870709300042, 'oof_ap': 0.07434645065960226, 's': 92.87284135818481}
+ff_f3 {'step': 600, 'loss': 1.0293269971013068, 'oof_ap': 0.07820597225969973, 's': 138.50706362724304}
+ff_f3 {'step': 800, 'loss': 1.017904546558857, 'oof_ap': 0.08133734349565734, 's': 184.50769639015198}
+done ff_f3 oof_ap 0.0813 train 185s
+cfc_f0 {'step': 200, 'loss': 1.2026001772284507, 'oof_ap': 0.06002493748524934, 's': 52.9926221370697}
+cfc_f0 {'step': 400, 'loss': 1.0287889751791954, 'oof_ap': 0.0905784570942641, 's': 105.21321845054626}
+cfc_f0 {'step': 600, 'loss': 0.986616692841053, 'oof_ap': 0.12880087673609483, 's': 157.10396456718445}
+cfc_f0 {'step': 800, 'loss': 0.9570179440081119, 'oof_ap': 0.14421664373911108, 's': 208.1704499721527}
+done cfc_f0 oof_ap 0.1442 train 208s
+cfc_f1 {'step': 200, 'loss': 1.158709790110588, 'oof_ap': 0.03673832155803063, 's': 53.23627161979675}
+cfc_f1 {'step': 400, 'loss': 1.0479972887039184, 'oof_ap': 0.04139348354024689, 's': 103.81427812576294}
+cfc_f1 {'step': 600, 'loss': 1.024464184343815, 'oof_ap': 0.054470408254753425, 's': 153.92146372795105}
+cfc_f1 {'step': 800, 'loss': 1.007690279185772, 'oof_ap': 0.06057970258278203, 's': 203.67796850204468}
+done cfc_f1 oof_ap 0.0606 train 204s
+cfc_f2 {'step': 200, 'loss': 1.151177098453045, 'oof_ap': 0.040334319776330216, 's': 48.64680624008179}
+cfc_f2 {'step': 400, 'loss': 1.0435171982645988, 'oof_ap': 0.04863484144839996, 's': 96.56900811195374}
+cfc_f2 {'step': 600, 'loss': 1.0264055344462395, 'oof_ap': 0.047438515540438646, 's': 144.0427052974701}
+cfc_f2 {'step': 800, 'loss': 0.994967420399189, 'oof_ap': 0.06109068308292657, 's': 191.713223695755}
+done cfc_f2 oof_ap 0.0611 train 192s
+cfc_f3 {'step': 200, 'loss': 1.1365519908070565, 'oof_ap': 0.06872154158150084, 's': 47.447529315948486}
+cfc_f3 {'step': 400, 'loss': 1.0724389976263047, 'oof_ap': 0.07282055663243026, 's': 94.97262477874756}
+cfc_f3 {'step': 600, 'loss': 1.0339713656902314, 'oof_ap': 0.07761313657539282, 's': 142.04023265838623}
+cfc_f3 {'step': 800, 'loss': 1.027379414141178, 'oof_ap': 0.07655726522604162, 's': 188.6089882850647}
+done cfc_f3 oof_ap 0.0766 train 189s
+C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\optim\lr_scheduler.py:182: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+gru_sw3_f0 {'step': 200, 'loss': 1.4242187908291817, 'oof_ap': 0.07376093085495118, 's': 49.67641496658325}
+gru_sw3_f0 {'step': 400, 'loss': 1.0804391187429427, 'oof_ap': 0.07087520610841694, 's': 95.75557565689087}
+gru_sw3_f0 {'step': 600, 'loss': 1.0730085155367852, 'oof_ap': 0.07687070938659374, 's': 143.94166135787964}
+gru_sw3_f0 {'step': 800, 'loss': 1.0653930985927582, 'oof_ap': 0.0775197307420021, 's': 192.38771033287048}
+done gru_sw3_f0 oof_ap 0.0775 train 192s
+gru_sw3_f1 {'step': 200, 'loss': 1.4066293868422508, 'oof_ap': 0.036935893385242925, 's': 48.60866117477417}
+gru_sw3_f1 {'step': 400, 'loss': 1.1103037452697755, 'oof_ap': 0.04434954385838116, 's': 96.66777443885803}
+gru_sw3_f1 {'step': 600, 'loss': 1.0808429005742073, 'oof_ap': 0.05571447032027673, 's': 145.52513766288757}
+gru_sw3_f1 {'step': 800, 'loss': 1.0639241069555283, 'oof_ap': 0.06505749345137879, 's': 193.60152578353882}
+done gru_sw3_f1 oof_ap 0.0651 train 194s
+gru_sw3_f2 {'step': 200, 'loss': 1.4472320517897606, 'oof_ap': 0.03782977798416759, 's': 48.3523850440979}
+gru_sw3_f2 {'step': 400, 'loss': 1.097365489602089, 'oof_ap': 0.04073166359773413, 's': 97.69207692146301}
+gru_sw3_f2 {'step': 600, 'loss': 1.0888085293769836, 'oof_ap': 0.07481443929266177, 's': 146.37260007858276}
+gru_sw3_f2 {'step': 800, 'loss': 1.0739275947213174, 'oof_ap': 0.0792410923960795, 's': 194.8645555973053}
+done gru_sw3_f2 oof_ap 0.0792 train 195s
+gru_sw3_f3 {'step': 200, 'loss': 1.3521272560954094, 'oof_ap': 0.06843208911184073, 's': 48.373554944992065}
+gru_sw3_f3 {'step': 400, 'loss': 1.0856903299689293, 'oof_ap': 0.07774865776529674, 's': 96.81049036979675}
+gru_sw3_f3 {'step': 600, 'loss': 1.0647746339440345, 'oof_ap': 0.08280209133358364, 's': 145.343647480011}
+gru_sw3_f3 {'step': 800, 'loss': 1.0514419853687287, 'oof_ap': 0.08246015155529807, 's': 193.19468593597412}
+done gru_sw3_f3 oof_ap 0.0825 train 193s
+gru_sw10_f0 {'step': 200, 'loss': 2.186544815301895, 'oof_ap': 0.06745125099995448, 's': 47.090256690979004}
+gru_sw10_f0 {'step': 400, 'loss': 1.1220573085546492, 'oof_ap': 0.06899046850913487, 's': 93.94174551963806}
+gru_sw10_f0 {'step': 600, 'loss': 1.122165020108223, 'oof_ap': 0.07728327123385327, 's': 141.24864959716797}
+gru_sw10_f0 {'step': 800, 'loss': 1.1194707399606705, 'oof_ap': 0.07653633081326834, 's': 189.07023525238037}
+done gru_sw10_f0 oof_ap 0.0765 train 189s
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+preddrop gru_f0
+preddrop gru_f1
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+C:\Users\Chris\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\optim\lr_scheduler.py:182: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+gru_sw10_f1 {'step': 200, 'loss': 2.0812548437714575, 'oof_ap': 0.03723631455077873, 's': 49.09090185165405}
+gru_sw10_f1 {'step': 400, 'loss': 1.159334298968315, 'oof_ap': 0.04347057876661985, 's': 95.28488326072693}
+gru_sw10_f1 {'step': 600, 'loss': 1.149249536395073, 'oof_ap': 0.04975384443633858, 's': 141.3458878993988}
+gru_sw10_f1 {'step': 800, 'loss': 1.1296424090862274, 'oof_ap': 0.054157874070670714, 's': 187.91366529464722}
+done gru_sw10_f1 oof_ap 0.0542 train 188s
+gru_sw10_f2 {'step': 200, 'loss': 2.2338408279418944, 'oof_ap': 0.041459089766841366, 's': 46.858455419540405}
+gru_sw10_f2 {'step': 400, 'loss': 1.1457886677980422, 'oof_ap': 0.037379627261587306, 's': 93.6255750656128}
+gru_sw10_f2 {'step': 600, 'loss': 1.1475996631383896, 'oof_ap': 0.05304394618403705, 's': 140.4881250858307}
+gru_sw10_f2 {'step': 800, 'loss': 1.1385405600070952, 'oof_ap': 0.05898138595651176, 's': 187.5470244884491}
+done gru_sw10_f2 oof_ap 0.059 train 188s
+gru_sw10_f3 {'step': 200, 'loss': 2.0151513051986694, 'oof_ap': 0.06797722360201755, 's': 46.650370597839355}
+gru_sw10_f3 {'step': 400, 'loss': 1.1310542351007462, 'oof_ap': 0.07731558551934908, 's': 93.0867657661438}
+gru_sw10_f3 {'step': 600, 'loss': 1.1177881008386612, 'oof_ap': 0.08014785331405669, 's': 139.75265669822693}
+gru_sw10_f3 {'step': 800, 'loss': 1.1089841124415398, 'oof_ap': 0.07958581925091654, 's': 186.22371912002563}
+done gru_sw10_f3 oof_ap 0.0796 train 186s
+gru_samp_f0 {'step': 200, 'loss': 1.1634571042656898, 'oof_ap': 0.07358612269860586, 's': 46.964438915252686}
+gru_samp_f0 {'step': 400, 'loss': 1.0412077364325523, 'oof_ap': 0.08003659506805352, 's': 93.7523844242096}
+gru_samp_f0 {'step': 600, 'loss': 1.0305482015013694, 'oof_ap': 0.07706943130710102, 's': 140.58234882354736}
+gru_samp_f0 {'step': 800, 'loss': 1.0265896266698837, 'oof_ap': 0.07262766683587733, 's': 187.41458916664124}
+done gru_samp_f0 oof_ap 0.0726 train 187s
+gru_samp_f1 {'step': 200, 'loss': 1.1705787301063537, 'oof_ap': 0.03730483042031124, 's': 46.2530632019043}
+gru_samp_f1 {'step': 400, 'loss': 1.0456688025593757, 'oof_ap': 0.04362495821401113, 's': 92.60253620147705}
+gru_samp_f1 {'step': 600, 'loss': 1.0312747967243194, 'oof_ap': 0.04479953865596809, 's': 138.5753800868988}
+gru_samp_f1 {'step': 800, 'loss': 1.0223454868793487, 'oof_ap': 0.0458899033352186, 's': 185.40063738822937}
+done gru_samp_f1 oof_ap 0.0459 train 185s
+gru_samp_f2 {'step': 200, 'loss': 1.1704855704307555, 'oof_ap': 0.03367555865975271, 's': 47.116729974746704}
+gru_samp_f2 {'step': 400, 'loss': 1.0495186746120453, 'oof_ap': 0.03807993375783211, 's': 93.91164088249207}
+gru_samp_f2 {'step': 600, 'loss': 1.0358671042323113, 'oof_ap': 0.04762485406208478, 's': 141.04545617103577}
+gru_samp_f2 {'step': 800, 'loss': 1.0294557788968086, 'oof_ap': 0.0600928444229304, 's': 187.674907207489}
+done gru_samp_f2 oof_ap 0.0601 train 188s
+gru_samp_f3 {'step': 200, 'loss': 1.1409471929073334, 'oof_ap': 0.0697677293275972, 's': 47.128103494644165}
+gru_samp_f3 {'step': 400, 'loss': 1.0400318214297295, 'oof_ap': 0.07895179959273417, 's': 94.09097242355347}
+gru_samp_f3 {'step': 600, 'loss': 1.0327811002731324, 'oof_ap': 0.0788815259460008, 's': 140.487389087677}
+gru_samp_f3 {'step': 800, 'loss': 1.0163284572958946, 'oof_ap': 0.08063231570938888, 's': 187.25415587425232}
+done gru_samp_f3 oof_ap 0.0806 train 187s
+gru_lr1e-3_f0 {'step': 200, 'loss': 1.1953449675440788, 'oof_ap': 0.0670263570880302, 's': 46.69829225540161}
+gru_lr1e-3_f0 {'step': 400, 'loss': 1.0433557337522508, 'oof_ap': 0.07138110929827783, 's': 94.27282857894897}
+gru_lr1e-3_f0 {'step': 600, 'loss': 1.0299531954526902, 'oof_ap': 0.08013301662992729, 's': 141.83615136146545}
+gru_lr1e-3_f0 {'step': 800, 'loss': 1.013668147623539, 'oof_ap': 0.08374746039336588, 's': 188.89850401878357}
+done gru_lr1e-3_f0 oof_ap 0.0837 train 189s
+gru_lr1e-3_f1 {'step': 200, 'loss': 1.1733426979184152, 'oof_ap': 0.0405722627394974, 's': 47.341670751571655}
+gru_lr1e-3_f1 {'step': 400, 'loss': 1.0403230610489844, 'oof_ap': 0.04462069090488838, 's': 93.57794070243835}
+gru_lr1e-3_f1 {'step': 600, 'loss': 1.0168043142557144, 'oof_ap': 0.05476163625236752, 's': 139.1631932258606}
+gru_lr1e-3_f1 {'step': 800, 'loss': 1.0009997621178628, 'oof_ap': 0.054591123776728374, 's': 184.77909326553345}
+done gru_lr1e-3_f1 oof_ap 0.0546 train 185s
+gru_lr1e-3_f2 {'step': 200, 'loss': 1.208605106472969, 'oof_ap': 0.045402282258289996, 's': 45.51327991485596}
+gru_lr1e-3_f2 {'step': 400, 'loss': 1.0430291947722434, 'oof_ap': 0.0441138435576914, 's': 91.06508708000183}
+gru_lr1e-3_f2 {'step': 600, 'loss': 1.0346439906954765, 'oof_ap': 0.07223076720308208, 's': 136.51290822029114}
+gru_lr1e-3_f2 {'step': 800, 'loss': 1.0154755517840386, 'oof_ap': 0.07506152634000998, 's': 182.14376878738403}
+done gru_lr1e-3_f2 oof_ap 0.0751 train 182s
+gru_lr1e-3_f3 {'step': 200, 'loss': 1.159992715716362, 'oof_ap': 0.07191788474781023, 's': 45.153398275375366}
+gru_lr1e-3_f3 {'step': 400, 'loss': 1.0345297330617904, 'oof_ap': 0.07582618446837006, 's': 90.6188292503357}
+gru_lr1e-3_f3 {'step': 600, 'loss': 1.0047320637106896, 'oof_ap': 0.09239830980420724, 's': 135.72656106948853}
+gru_lr1e-3_f3 {'step': 800, 'loss': 0.9878857129812241, 'oof_ap': 0.09096022116487279, 's': 180.81074905395508}
+done gru_lr1e-3_f3 oof_ap 0.091 train 181s
+gru_lr4e-3_f0 {'step': 200, 'loss': 1.1587231358885766, 'oof_ap': 0.07690807366705942, 's': 46.75823640823364}
+gru_lr4e-3_f0 {'step': 400, 'loss': 1.039143612086773, 'oof_ap': 0.07099357777648094, 's': 94.03595399856567}
+gru_lr4e-3_f0 {'step': 600, 'loss': 1.0299745357036592, 'oof_ap': 0.08391060756050335, 's': 141.3916139602661}
+gru_lr4e-3_f0 {'step': 800, 'loss': 1.0015185424685478, 'oof_ap': 0.0861758985913742, 's': 188.06936168670654}
+done gru_lr4e-3_f0 oof_ap 0.0862 train 188s
+gru_lr4e-3_f1 {'step': 200, 'loss': 1.158558361530304, 'oof_ap': 0.04105890347780745, 's': 46.7497992515564}
+gru_lr4e-3_f1 {'step': 400, 'loss': 1.046708567738533, 'oof_ap': 0.041288438995030624, 's': 92.37327885627747}
+gru_lr4e-3_f1 {'step': 600, 'loss': 1.0249719274044038, 'oof_ap': 0.05379673463466953, 's': 137.94237518310547}
+gru_lr4e-3_f1 {'step': 800, 'loss': 1.0088289666175843, 'oof_ap': 0.05648669247008036, 's': 183.22772789001465}
+done gru_lr4e-3_f1 oof_ap 0.0565 train 183s
+gru_lr4e-3_f2 {'step': 200, 'loss': 1.148028782904148, 'oof_ap': 0.04382916758930324, 's': 45.23133111000061}
+gru_lr4e-3_f2 {'step': 400, 'loss': 1.0421147146821022, 'oof_ap': 0.03735982816818378, 's': 90.48308086395264}
+gru_lr4e-3_f2 {'step': 600, 'loss': 1.0398906993865966, 'oof_ap': 0.05303884091313502, 's': 135.6161184310913}
+gru_lr4e-3_f2 {'step': 800, 'loss': 1.0246621409058572, 'oof_ap': 0.05801960215885136, 's': 180.9344289302826}
+done gru_lr4e-3_f2 oof_ap 0.058 train 181s
+gru_lr4e-3_f3 {'step': 200, 'loss': 1.1264911481738091, 'oof_ap': 0.06920206906099087, 's': 44.784560680389404}
+gru_lr4e-3_f3 {'step': 400, 'loss': 1.0439114406704904, 'oof_ap': 0.07324737969117613, 's': 89.75174713134766}
+gru_lr4e-3_f3 {'step': 600, 'loss': 1.0199504527449608, 'oof_ap': 0.08552961619391684, 's': 134.41870307922363}
+gru_lr4e-3_f3 {'step': 800, 'loss': 0.99928621083498, 'oof_ap': 0.092205532089061, 's': 179.17770218849182}
+done gru_lr4e-3_f3 oof_ap 0.0922 train 179s
+gru_s1600_f0 {'step': 400, 'loss': 1.1237147371470928, 'oof_ap': 0.07085596404648233, 's': 89.28840780258179}
+gru_s1600_f0 {'step': 800, 'loss': 1.0323463208973407, 'oof_ap': 0.07456121271670647, 's': 181.4642243385315}
+gru_s1600_f0 {'step': 1200, 'loss': 1.000152376294136, 'oof_ap': 0.09567499394265241, 's': 274.6700987815857}
+gru_s1600_f0 {'step': 1600, 'loss': 0.9730768690258265, 'oof_ap': 0.09374694181954636, 's': 367.24314045906067}
+done gru_s1600_f0 oof_ap 0.0937 train 367s
+gru_s1600_f1 {'step': 400, 'loss': 1.1292284306883813, 'oof_ap': 0.042799428804483855, 's': 89.29374146461487}
+gru_s1600_f1 {'step': 800, 'loss': 1.0140315228700638, 'oof_ap': 0.06982596352516895, 's': 239.64725470542908}
+gru_s1600_f1 {'step': 1200, 'loss': 0.9539284414052963, 'oof_ap': 0.10190867175784733, 's': 441.4976797103882}
+gru_s1600_f1 {'step': 1600, 'loss': 0.8974003785103559, 'oof_ap': 0.12767208577693204, 's': 614.5983793735504}
+done gru_s1600_f1 oof_ap 0.1277 train 615s
+gru_s1600_f2 {'step': 400, 'loss': 1.1308574472367763, 'oof_ap': 0.04475564031685519, 's': 166.1033329963684}
+gru_s1600_f2 {'step': 800, 'loss': 1.0244349935650825, 'oof_ap': 0.10326611624236666, 's': 327.36058950424194}
+gru_s1600_f2 {'step': 1200, 'loss': 0.9541179364919663, 'oof_ap': 0.16501406074755895, 's': 489.8909420967102}
+gru_s1600_f2 {'step': 1600, 'loss': 0.8860491245239973, 'oof_ap': 0.18174279889358386, 's': 650.4748630523682}
+done gru_s1600_f2 oof_ap 0.1817 train 650s
+gru_s1600_f3 {'step': 400, 'loss': 1.108984756618738, 'oof_ap': 0.07568008593207005, 's': 160.92221570014954}
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_s1600_f3 {'step': 400, 'loss': 1.1091152600944043, 'oof_ap': 0.0764925894218511, 's': 146.2510917186737}
+gru_s1600_f3 {'step': 800, 'loss': 1.0066247889399529, 'oof_ap': 0.08922284362504068, 's': 304.0158414840698}
+gru_s1600_f3 {'step': 1200, 'loss': 0.9591953364014626, 'oof_ap': 0.10261896984899031, 's': 462.8081088066101}
+gru_s1600_f3 {'step': 1600, 'loss': 0.9312117786705494, 'oof_ap': 0.10021575680155231, 's': 619.3225984573364}
+done gru_s1600_f3 oof_ap 0.1002 train 619s
+gru_s3200_f0 {'step': 800, 'loss': 1.0869417897611857, 'oof_ap': 0.0860616392738505, 's': 363.5065863132477}
+gru_s3200_f0 {'step': 1600, 'loss': 0.9736664136499167, 'oof_ap': 0.13724447960069955, 's': 674.6069450378418}
+gru_s3200_f0 {'step': 2400, 'loss': 0.9001030495762825, 'oof_ap': 0.22187452109602193, 's': 983.4044952392578}
+gru_s3200_f0 {'step': 3200, 'loss': 0.8577697186172009, 'oof_ap': 0.23949204397508853, 's': 1288.1556468009949}
+done gru_s3200_f0 oof_ap 0.2395 train 1288s
+gru_s3200_f1 {'step': 800, 'loss': 1.0879665337502957, 'oof_ap': 0.05155772785387263, 's': 307.76935267448425}
+gru_s3200_f1 {'step': 1600, 'loss': 0.9471668460965157, 'oof_ap': 0.09556077540124869, 's': 612.9109008312225}
+gru_s3200_f1 {'step': 2400, 'loss': 0.8471303213387728, 'oof_ap': 0.1712543984043957, 's': 922.2780392169952}
+gru_s3200_f1 {'step': 3200, 'loss': 0.7734695598483086, 'oof_ap': 0.1632565180213118, 's': 1228.9563157558441}
+done gru_s3200_f1 oof_ap 0.1633 train 1229s
+gru_s3200_f2 {'step': 800, 'loss': 1.0950564144551753, 'oof_ap': 0.093273527776164, 's': 310.48131561279297}
+gru_s3200_f2 {'step': 1600, 'loss': 0.9383952090889216, 'oof_ap': 0.16919616410022956, 's': 617.2184190750122}
+gru_s3200_f2 {'step': 2400, 'loss': 0.8310982017219066, 'oof_ap': 0.21537664034853155, 's': 923.4962618350983}
+gru_s3200_f2 {'step': 3200, 'loss': 0.7887764400988817, 'oof_ap': 0.2119106699327318, 's': 1230.844999551773}
+done gru_s3200_f2 oof_ap 0.2119 train 1231s
+gru_s3200_f3 {'step': 800, 'loss': 1.0707700365036725, 'oof_ap': 0.08900877705483426, 's': 306.3032238483429}
+gru_s3200_f3 {'step': 1600, 'loss': 0.9368180788308382, 'oof_ap': 0.08287815901815455, 's': 612.630820274353}
+gru_s3200_f3 {'step': 2400, 'loss': 0.8447993227466941, 'oof_ap': 0.1675395026634879, 's': 914.4120528697968}
+gru_s3200_f3 {'step': 3200, 'loss': 0.737328569740057, 'oof_ap': 0.20502159626802813, 's': 1218.877900838852}
+done gru_s3200_f3 oof_ap 0.205 train 1219s
+ff_s1600_f0 {'step': 400, 'loss': 1.125397157818079, 'oof_ap': 0.07927586823450858, 's': 174.86277651786804}
+ff_s1600_f0 {'step': 800, 'loss': 1.0449086230993272, 'oof_ap': 0.10355804215224396, 's': 353.2556290626526}
+ff_s1600_f0 {'step': 1200, 'loss': 0.9709436459839345, 'oof_ap': 0.14219569681238906, 's': 501.6899518966675}
+ff_s1600_f0 {'step': 1600, 'loss': 0.9562749887257814, 'oof_ap': 0.14889261798301154, 's': 652.1055271625519}
+done ff_s1600_f0 oof_ap 0.1489 train 652s
+ff_s1600_f1 {'step': 400, 'loss': 1.1143876503407955, 'oof_ap': 0.0390549046959089, 's': 153.1565818786621}
+ff_s1600_f1 {'step': 800, 'loss': 1.0248476377129554, 'oof_ap': 0.0540588642812805, 's': 317.1670722961426}
+ff_s1600_f1 {'step': 1200, 'loss': 0.9530240312218666, 'oof_ap': 0.07047864478153576, 's': 507.940789937973}
+ff_s1600_f1 {'step': 1600, 'loss': 0.8248469169437885, 'oof_ap': 0.08255849584639713, 's': 700.6303000450134}
+done ff_s1600_f1 oof_ap 0.0826 train 701s
+ff_s1600_f2 {'step': 400, 'loss': 1.1342435628175735, 'oof_ap': 0.05112975521968893, 's': 190.0910816192627}
+ff_s1600_f2 {'step': 800, 'loss': 1.0271491019427776, 'oof_ap': 0.07720212521960898, 's': 361.4834933280945}
+ff_s1600_f2 {'step': 1200, 'loss': 0.9685200278460979, 'oof_ap': 0.11749222221209828, 's': 510.19318199157715}
+ff_s1600_f2 {'step': 1600, 'loss': 0.9210673850029707, 'oof_ap': 0.14985601276557908, 's': 663.0415606498718}
+done ff_s1600_f2 oof_ap 0.1499 train 663s
+paused
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+ff_s1600_f3 {'step': 400, 'loss': 1.0955791567265987, 'oof_ap': 0.07325240804531016, 's': 88.35164666175842}
+ff_s1600_f3 {'step': 800, 'loss': 1.0159127412736415, 'oof_ap': 0.08472287517841993, 's': 175.10663509368896}
+ff_s1600_f3 {'step': 1200, 'loss': 0.9624861712008714, 'oof_ap': 0.11795516908865829, 's': 261.81431818008423}
+ff_s1600_f3 {'step': 1600, 'loss': 0.9147076224535704, 'oof_ap': 0.12199447486182148, 's': 434.07955288887024}
+done ff_s1600_f3 oof_ap 0.122 train 434s
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_s3200_f0_s1 {'step': 800, 'loss': 1.0816395615786314, 'oof_ap': 0.0987202212827765, 's': 360.0221633911133}
+gru_s3200_f0_s1 {'step': 1600, 'loss': 0.9924426789581776, 'oof_ap': 0.14693766703178293, 's': 664.604660987854}
+gru_s3200_f0_s1 {'step': 2400, 'loss': 0.9221009638160467, 'oof_ap': 0.12720326843228472, 's': 965.9090485572815}
+gru_s3200_f0_s1 {'step': 3200, 'loss': 0.8681174218468368, 'oof_ap': 0.13543448653918444, 's': 1268.2952771186829}
+done gru_s3200_f0_s1 oof_ap 0.1354 train 1268s
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_s3200_f1_s1 {'step': 800, 'loss': 1.0835516169667243, 'oof_ap': 0.0486146301166316, 's': 178.85558485984802}
+gru_s3200_f1_s1 {'step': 1600, 'loss': 0.9794595029577613, 'oof_ap': 0.1294577366017761, 's': 361.4870593547821}
+gru_s3200_f1_s1 {'step': 2400, 'loss': 0.8072132619470358, 'oof_ap': 0.24275004730567348, 's': 546.9986970424652}
+gru_s3200_f1_s1 {'step': 3200, 'loss': 0.5981836122274399, 'oof_ap': 0.17353094271459527, 's': 733.2237422466278}
+done gru_s3200_f1_s1 oof_ap 0.1735 train 733s
+gru_s3200_f2_s1 {'step': 800, 'loss': 1.093048574179411, 'oof_ap': 0.08326319430290065, 's': 189.1606307029724}
+gru_s3200_f2_s1 {'step': 1600, 'loss': 0.9491526518017054, 'oof_ap': 0.13841967638014505, 's': 378.54094099998474}
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_s3200_f2_s1 {'step': 800, 'loss': 1.0942202592641115, 'oof_ap': 0.08826208138295087, 's': 249.49916744232178}
+gru_s3200_f2_s1 {'step': 1600, 'loss': 0.9875958230346441, 'oof_ap': 0.10802572319283225, 's': 527.6234195232391}
+gru_s3200_f2_s1 {'step': 2400, 'loss': 0.9313468323647975, 'oof_ap': 0.1251717041848849, 's': 812.6101133823395}
+gru_s3200_f2_s1 {'step': 3200, 'loss': 0.7486502119526267, 'oof_ap': 0.1757812603106072, 's': 1077.7213740348816}
+done gru_s3200_f2_s1 oof_ap 0.1758 train 1078s
+gru_s3200_f3_s1 {'step': 800, 'loss': 1.0700986933708192, 'oof_ap': 0.09316451560591343, 's': 316.8324830532074}
+gru_s3200_f3_s1 {'step': 1600, 'loss': 0.9408605283871293, 'oof_ap': 0.14077122402482442, 's': 591.2859373092651}
+gru_s3200_f3_s1 {'step': 2400, 'loss': 0.850186771415174, 'oof_ap': 0.16614658814636088, 's': 873.630407333374}
+gru_s3200_f3_s1 {'step': 3200, 'loss': 0.7980264846794307, 'oof_ap': 0.17799229679151043, 's': 1171.9303405284882}
+done gru_s3200_f3_s1 oof_ap 0.178 train 1172s
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+preddrop gru_f2
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+gru_c5k_f0 {'step': 200, 'loss': 1.5082318168878555, 'oof_ap': 0.02824423772278047, 's': 29.86444854736328}
+gru_c5k_f0 {'step': 400, 'loss': 1.3956083065271379, 'oof_ap': 0.02824423772278047, 's': 62.46128463745117}
+gru_c5k_f0 {'step': 600, 'loss': 1.3351425606012344, 'oof_ap': 0.02824423772278047, 's': 95.05362462997437}
+gru_c5k_f0 {'step': 800, 'loss': 1.31740361392498, 'oof_ap': 0.02824423772278047, 's': 128.7735550403595}
+done gru_c5k_f0 oof_ap 0.0282 train 129s
+gru_c5k_f1 {'step': 200, 'loss': 1.843441830277443, 'oof_ap': 0.013858710815351833, 's': 33.583170890808105}
+gru_c5k_f1 {'step': 400, 'loss': 1.669043353199959, 'oof_ap': 0.013858710815351833, 's': 67.70249676704407}
+gru_c5k_f1 {'step': 600, 'loss': 1.5727458953857423, 'oof_ap': 0.013858710815351833, 's': 102.0077850818634}
+gru_c5k_f1 {'step': 800, 'loss': 1.546606628894806, 'oof_ap': 0.013858710815351833, 's': 136.18794965744019}
+done gru_c5k_f1 oof_ap 0.0139 train 136s
+gru_c5k_f2 {'step': 200, 'loss': 1.3293392181396484, 'oof_ap': 0.0281810578975762, 's': 34.70375943183899}
+gru_c5k_f2 {'step': 400, 'loss': 1.0662061870098114, 'oof_ap': 0.029469068636514096, 's': 67.64450263977051}
+gru_c5k_f2 {'step': 600, 'loss': 1.060408066213131, 'oof_ap': 0.03227003269617274, 's': 100.28064298629761}
+gru_c5k_f2 {'step': 800, 'loss': 1.052098115682602, 'oof_ap': 0.03226664495519309, 's': 132.27647280693054}
+done gru_c5k_f2 oof_ap 0.0323 train 132s
+gru_c5k_f3 {'step': 200, 'loss': 1.436325169801712, 'oof_ap': 0.021670818267010568, 's': 33.01528835296631}
+gru_c5k_f3 {'step': 400, 'loss': 1.0672945594787597, 'oof_ap': 0.06368995394288451, 's': 63.67335486412048}
+gru_c5k_f3 {'step': 600, 'loss': 1.0506260028481484, 'oof_ap': 0.06924048617381952, 's': 93.55925750732422}
+gru_c5k_f3 {'step': 800, 'loss': 1.0498942232131958, 'oof_ap': 0.06820572399234202, 's': 132.90565299987793}
+done gru_c5k_f3 oof_ap 0.0682 train 133s
+gru_c20k_f0 {'step': 200, 'loss': 1.2180846863985062, 'oof_ap': 0.0534395021638652, 's': 48.13647770881653}
+gru_c20k_f0 {'step': 400, 'loss': 1.054622067809105, 'oof_ap': 0.06378082423854557, 's': 91.05016136169434}
+gru_c20k_f0 {'step': 600, 'loss': 1.0493646356463433, 'oof_ap': 0.06708454496768472, 's': 131.08741879463196}
+gru_c20k_f0 {'step': 800, 'loss': 1.0452366700768472, 'oof_ap': 0.0689799860069604, 's': 170.8338725566864}
+done gru_c20k_f0 oof_ap 0.069 train 171s
+gru_c20k_f1 {'step': 200, 'loss': 1.2234423571825028, 'oof_ap': 0.0345582315980851, 's': 37.872013330459595}
+gru_c20k_f1 {'step': 400, 'loss': 1.048010041117668, 'oof_ap': 0.03816139605893873, 's': 81.58976793289185}
+gru_c20k_f1 {'step': 600, 'loss': 1.0249100324511529, 'oof_ap': 0.046294134540213305, 's': 131.51505780220032}
+gru_c20k_f1 {'step': 800, 'loss': 1.014186355173588, 'oof_ap': 0.048667191540965146, 's': 174.92550349235535}
+done gru_c20k_f1 oof_ap 0.0487 train 175s
+gru_c20k_f2 {'step': 200, 'loss': 1.186576926112175, 'oof_ap': 0.02842764130158405, 's': 38.578359603881836}
+gru_c20k_f2 {'step': 400, 'loss': 1.0606256604194642, 'oof_ap': 0.03749783708780014, 's': 79.14013648033142}
+gru_c20k_f2 {'step': 600, 'loss': 1.0525354170799255, 'oof_ap': 0.04148600054203763, 's': 118.98154878616333}
+gru_c20k_f2 {'step': 800, 'loss': 1.039818213880062, 'oof_ap': 0.04148318588217409, 's': 158.5024757385254}
+done gru_c20k_f2 oof_ap 0.0415 train 159s
+gru_c20k_f3 {'step': 200, 'loss': 1.3301797118782996, 'oof_ap': 0.07066502685869656, 's': 41.39342975616455}
+gru_c20k_f3 {'step': 400, 'loss': 1.0467270469665528, 'oof_ap': 0.07286387418536151, 's': 90.11298274993896}
+gru_c20k_f3 {'step': 600, 'loss': 1.0252688893675803, 'oof_ap': 0.08117631703796886, 's': 128.24007725715637}
+gru_c20k_f3 {'step': 800, 'loss': 1.0223795279860497, 'oof_ap': 0.07982370469636806, 's': 167.2555868625641}
+done gru_c20k_f3 oof_ap 0.0798 train 167s
+gru_c80k_f0 {'step': 200, 'loss': 1.1841808474063873, 'oof_ap': 0.06342436829440343, 's': 49.35995006561279}
+gru_c80k_f0 {'step': 400, 'loss': 1.0432019013166427, 'oof_ap': 0.08816780913513592, 's': 113.78300309181213}
+gru_c80k_f0 {'step': 600, 'loss': 1.0258118951320647, 'oof_ap': 0.10694790482743656, 's': 165.91179704666138}
+gru_c80k_f0 {'step': 800, 'loss': 0.9860281431674958, 'oof_ap': 0.1083558550510217, 's': 217.46557569503784}
+done gru_c80k_f0 oof_ap 0.1084 train 217s
+gru_c80k_f1 {'step': 200, 'loss': 1.2194801241159439, 'oof_ap': 0.035188288503716365, 's': 47.31760382652283}
+gru_c80k_f1 {'step': 400, 'loss': 1.049725803732872, 'oof_ap': 0.03907334809767067, 's': 96.0081295967102}
+gru_c80k_f1 {'step': 600, 'loss': 1.0286829340457917, 'oof_ap': 0.04889996004367482, 's': 150.019681930542}
+gru_c80k_f1 {'step': 800, 'loss': 1.014855522811413, 'oof_ap': 0.05007103509266032, 's': 203.7020525932312}
+done gru_c80k_f1 oof_ap 0.0501 train 204s
+gru_c80k_f2 {'step': 200, 'loss': 1.203359934091568, 'oof_ap': 0.03561493228683516, 's': 53.037121534347534}
+gru_c80k_f2 {'step': 400, 'loss': 1.050665763914585, 'oof_ap': 0.048430463692801164, 's': 113.58658480644226}
+gru_c80k_f2 {'step': 600, 'loss': 1.030629443526268, 'oof_ap': 0.0700274017336238, 's': 189.27121686935425}
+gru_c80k_f2 {'step': 800, 'loss': 0.9991389209032059, 'oof_ap': 0.08014780528422247, 's': 238.633855342865}
+done gru_c80k_f2 oof_ap 0.0801 train 239s
+gru_c80k_f3 {'step': 200, 'loss': 1.1805651202797889, 'oof_ap': 0.06964364198967897, 's': 48.14092230796814}
+gru_c80k_f3 {'step': 400, 'loss': 1.0415436542034149, 'oof_ap': 0.07384556197084906, 's': 105.13743996620178}
+gru_c80k_f3 {'step': 600, 'loss': 1.0180808925628662, 'oof_ap': 0.08225943405634151, 's': 169.87009358406067}
+gru_c80k_f3 {'step': 800, 'loss': 1.0118388509750367, 'oof_ap': 0.0823292890495412, 's': 222.557856798172}
+done gru_c80k_f3 oof_ap 0.0823 train 223s
+ff_c5k_f0 {'step': 200, 'loss': 1.812793006300926, 'oof_ap': 0.02824423772278047, 's': 27.202518463134766}
+ff_c5k_f0 {'step': 400, 'loss': 1.646779914498329, 'oof_ap': 0.02824423772278047, 's': 61.41407537460327}
+ff_c5k_f0 {'step': 600, 'loss': 1.5518116986751556, 'oof_ap': 0.02824423772278047, 's': 100.6565191745758}
+ff_c5k_f0 {'step': 800, 'loss': 1.5228187316656112, 'oof_ap': 0.02824423772278047, 's': 134.2952537536621}
+done ff_c5k_f0 oof_ap 0.0282 train 134s
+ff_c5k_f1 {'step': 200, 'loss': 1.4831327056884767, 'oof_ap': 0.013858710815351833, 's': 28.017911672592163}
+ff_c5k_f1 {'step': 400, 'loss': 1.3746769630908966, 'oof_ap': 0.013858710815351833, 's': 57.51786470413208}
+ff_c5k_f1 {'step': 600, 'loss': 1.3186979222297668, 'oof_ap': 0.013858710815351833, 's': 86.36378240585327}
+ff_c5k_f1 {'step': 800, 'loss': 1.3036406528949738, 'oof_ap': 0.013858710815351833, 's': 116.69517302513123}
+done ff_c5k_f1 oof_ap 0.0139 train 117s
+ff_c5k_f2 {'step': 200, 'loss': 1.3526107490062713, 'oof_ap': 0.01365814905940733, 's': 29.510586261749268}
+ff_c5k_f2 {'step': 400, 'loss': 1.1284274739027023, 'oof_ap': 0.02777817490546912, 's': 60.08823776245117}
+ff_c5k_f2 {'step': 600, 'loss': 1.0676481375098228, 'oof_ap': 0.031905763150668384, 's': 90.42144227027893}
+ff_c5k_f2 {'step': 800, 'loss': 1.0631739348173141, 'oof_ap': 0.032228139131456966, 's': 120.24981927871704}
+done ff_c5k_f2 oof_ap 0.0322 train 120s
+ff_c5k_f3 {'step': 200, 'loss': 1.5198889857530593, 'oof_ap': 0.052037448712984526, 's': 30.219768524169922}
+ff_c5k_f3 {'step': 400, 'loss': 1.0726436048746109, 'oof_ap': 0.06305397884851739, 's': 59.47356200218201}
+ff_c5k_f3 {'step': 600, 'loss': 1.0614860445261, 'oof_ap': 0.07054364977786214, 's': 87.53152918815613}
+ff_c5k_f3 {'step': 800, 'loss': 1.0515529844164848, 'oof_ap': 0.07061122738626441, 's': 114.73793768882751}
+done ff_c5k_f3 oof_ap 0.0706 train 115s
+ff_c20k_f0 {'step': 200, 'loss': 1.2665440559387207, 'oof_ap': 0.050263843456030556, 's': 39.29737401008606}
+ff_c20k_f0 {'step': 400, 'loss': 1.0566047805547714, 'oof_ap': 0.06497452892569494, 's': 86.08775663375854}
+ff_c20k_f0 {'step': 600, 'loss': 1.0475300258398057, 'oof_ap': 0.07741909459469225, 's': 132.44162583351135}
+ff_c20k_f0 {'step': 800, 'loss': 1.039754315018654, 'oof_ap': 0.0804633366707634, 's': 174.1875627040863}
+done ff_c20k_f0 oof_ap 0.0805 train 174s
+ff_c20k_f1 {'step': 200, 'loss': 1.2612039810419082, 'oof_ap': 0.028356177013704922, 's': 38.531821727752686}
+ff_c20k_f1 {'step': 400, 'loss': 1.0641595032811164, 'oof_ap': 0.033332641130981853, 's': 77.74277067184448}
+ff_c20k_f1 {'step': 600, 'loss': 1.0383579072356224, 'oof_ap': 0.03898308540952586, 's': 116.56678295135498}
+ff_c20k_f1 {'step': 800, 'loss': 1.0251286938786506, 'oof_ap': 0.04056169550524498, 's': 155.0693883895874}
+done ff_c20k_f1 oof_ap 0.0406 train 155s
+ff_c20k_f2 {'step': 200, 'loss': 1.1998302030563355, 'oof_ap': 0.02573518536212773, 's': 38.71632361412048}
+ff_c20k_f2 {'step': 400, 'loss': 1.0670645201206208, 'oof_ap': 0.0328358048693517, 's': 81.33975481987}
+ff_c20k_f2 {'step': 600, 'loss': 1.056790816783905, 'oof_ap': 0.03444065214443359, 's': 128.54192233085632}
+ff_c20k_f2 {'step': 800, 'loss': 1.0510212588310242, 'oof_ap': 0.034394365588341046, 's': 176.690265417099}
+done ff_c20k_f2 oof_ap 0.0344 train 177s
+ff_c20k_f3 {'step': 200, 'loss': 1.1578216016292573, 'oof_ap': 0.06197199276200938, 's': 37.87416219711304}
+ff_c20k_f3 {'step': 400, 'loss': 1.0586818900704384, 'oof_ap': 0.06465678986928135, 's': 79.6462755203247}
+ff_c20k_f3 {'step': 600, 'loss': 1.0474448129534721, 'oof_ap': 0.07132752693178972, 's': 127.92481684684753}
+ff_c20k_f3 {'step': 800, 'loss': 1.0467146435379981, 'oof_ap': 0.0695627643772617, 's': 170.92232418060303}
+done ff_c20k_f3 oof_ap 0.0696 train 171s
+ff_c80k_f0 {'step': 200, 'loss': 1.1714343991875649, 'oof_ap': 0.07439200179057183, 's': 48.11876606941223}
+ff_c80k_f0 {'step': 400, 'loss': 1.043014013171196, 'oof_ap': 0.07314095646011087, 's': 97.16146159172058}
+ff_c80k_f0 {'step': 600, 'loss': 1.0364518734812735, 'oof_ap': 0.07748734959608448, 's': 145.28257036209106}
+ff_c80k_f0 {'step': 800, 'loss': 1.0223505789041518, 'oof_ap': 0.08096496500682995, 's': 195.32789063453674}
+done ff_c80k_f0 oof_ap 0.081 train 195s
+ff_c80k_f1 {'step': 200, 'loss': 1.1963997808098794, 'oof_ap': 0.039627801712066237, 's': 51.63524079322815}
+ff_c80k_f1 {'step': 400, 'loss': 1.0438987359404563, 'oof_ap': 0.046500179745565424, 's': 121.07929611206055}
+ff_c80k_f1 {'step': 600, 'loss': 1.021515814960003, 'oof_ap': 0.05162334308183646, 's': 193.0704960823059}
+C:\Users\Chris\Documents-local\GitHub\liquidmap\scripts\pixel_train.py:166: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  c.X, c.Y = torch.from_numpy(np.asarray(c.X)).to(dev), torch.from_numpy(np.asarray(c.Y)).to(dev)
+ff_c80k_f1 {'step': 200, 'loss': 1.197996570467949, 'oof_ap': 0.03587517954713762, 's': 72.721186876297}
+ff_c80k_f1 {'step': 400, 'loss': 1.0444087448716164, 'oof_ap': 0.04395647502856085, 's': 142.63265109062195}
+ff_c80k_f1 {'step': 600, 'loss': 1.0218154695630073, 'oof_ap': 0.04943066545880659, 's': 240.82241249084473}
+ff_c80k_f1 {'step': 800, 'loss': 1.008467071056366, 'oof_ap': 0.05267274672063379, 's': 309.91135263442993}
+done ff_c80k_f1 oof_ap 0.0527 train 310s
+ff_c80k_f2 {'step': 200, 'loss': 1.2023046213388442, 'oof_ap': 0.033713781339463914, 's': 67.65900874137878}
+ff_c80k_f2 {'step': 400, 'loss': 1.0525532087683678, 'oof_ap': 0.08228041727825602, 's': 136.48080921173096}
+ff_c80k_f2 {'step': 600, 'loss': 1.0209787833690642, 'oof_ap': 0.08641855543035695, 's': 206.18191289901733}
+ff_c80k_f2 {'step': 800, 'loss': 0.9918924123048782, 'oof_ap': 0.0863976026623093, 's': 275.0248625278473}
+done ff_c80k_f2 oof_ap 0.0864 train 275s
+ff_c80k_f3 {'step': 200, 'loss': 1.1447382640838624, 'oof_ap': 0.0747439762314315, 's': 68.07584428787231}
+ff_c80k_f3 {'step': 400, 'loss': 1.0363818049430846, 'oof_ap': 0.07920665541810062, 's': 137.11039996147156}
+ff_c80k_f3 {'step': 600, 'loss': 1.013444446325302, 'oof_ap': 0.08944148467886784, 's': 205.62521243095398}
+ff_c80k_f3 {'step': 800, 'loss': 0.9949184542894364, 'oof_ap': 0.08939615383338342, 's': 274.1122636795044}
+done ff_c80k_f3 oof_ap 0.0894 train 274s
+gru_nogyro_f0 {'step': 200, 'loss': 1.1804122215509414, 'oof_ap': 0.07189224832395193, 's': 92.12645077705383}
+gru_nogyro_f0 {'step': 400, 'loss': 1.0518507584929466, 'oof_ap': 0.07308197380837832, 's': 184.5443935394287}
+gru_nogyro_f0 {'step': 600, 'loss': 1.0448732128739358, 'oof_ap': 0.07739882103502935, 's': 276.0265817642212}
+gru_nogyro_f0 {'step': 800, 'loss': 1.0419940105080605, 'oof_ap': 0.08116904817467537, 's': 367.9781458377838}
+done gru_nogyro_f0 oof_ap 0.0812 train 368s
+gru_nogyro_f1 {'step': 200, 'loss': 1.1575219911336898, 'oof_ap': 0.04159704165419911, 's': 90.44792413711548}
+gru_nogyro_f1 {'step': 400, 'loss': 1.0261167746782303, 'oof_ap': 0.05793516589728358, 's': 182.2583224773407}
+gru_nogyro_f1 {'step': 600, 'loss': 0.9800664274394513, 'oof_ap': 0.05849246963641684, 's': 273.72262835502625}
+gru_nogyro_f1 {'step': 800, 'loss': 0.9191095058619976, 'oof_ap': 0.07186648441897184, 's': 365.38349056243896}
+done gru_nogyro_f1 oof_ap 0.0719 train 365s
+gru_nogyro_f2 {'step': 200, 'loss': 1.1847431641817092, 'oof_ap': 0.039162226766044216, 's': 90.75036001205444}
+gru_nogyro_f2 {'step': 400, 'loss': 1.0420793041586875, 'oof_ap': 0.04785073175240995, 's': 182.21792697906494}
+gru_nogyro_f2 {'step': 600, 'loss': 1.0395286971330642, 'oof_ap': 0.055920278916594124, 's': 273.6780378818512}
+gru_nogyro_f2 {'step': 800, 'loss': 1.023467964231968, 'oof_ap': 0.06087315376216128, 's': 365.07897114753723}
+done gru_nogyro_f2 oof_ap 0.0609 train 365s
+gru_nogyro_f3 {'step': 200, 'loss': 1.1432233291864395, 'oof_ap': 0.07084967508487769, 's': 90.04942321777344}
+gru_nogyro_f3 {'step': 400, 'loss': 1.0359943106770515, 'oof_ap': 0.07482578779269888, 's': 181.14945483207703}
+gru_nogyro_f3 {'step': 600, 'loss': 1.0087840414047242, 'oof_ap': 0.0854039176301832, 's': 271.7096903324127}
+gru_nogyro_f3 {'step': 800, 'loss': 0.9904287743568421, 'oof_ap': 0.0880702040933808, 's': 362.34950137138367}
+done gru_nogyro_f3 oof_ap 0.0881 train 362s
+gru_flow_f0 {'step': 200, 'loss': 1.1647431337833405, 'oof_ap': 0.07425832366903408, 's': 91.41371273994446}
+gru_flow_f0 {'step': 400, 'loss': 1.034981881082058, 'oof_ap': 0.05961844863499565, 's': 183.5045325756073}
+gru_flow_f0 {'step': 600, 'loss': 1.0302609381079675, 'oof_ap': 0.06574826307792227, 's': 275.9704966545105}
+gru_flow_f0 {'step': 800, 'loss': 1.0237486436963081, 'oof_ap': 0.06800935355034511, 's': 368.1231498718262}
+done gru_flow_f0 oof_ap 0.068 train 368s
+gru_flow_f1 {'step': 200, 'loss': 1.1581772965192796, 'oof_ap': 0.04370437243968622, 's': 90.82274222373962}
+gru_flow_f1 {'step': 400, 'loss': 1.0477951776981353, 'oof_ap': 0.03913359411364702, 's': 183.1462836265564}
+gru_flow_f1 {'step': 600, 'loss': 1.0164106792211534, 'oof_ap': 0.05120820705730339, 's': 275.0941216945648}
+gru_flow_f1 {'step': 800, 'loss': 0.9479122295975685, 'oof_ap': 0.0481686184113808, 's': 367.3540256023407}
+done gru_flow_f1 oof_ap 0.0482 train 367s
+gru_flow_f2 {'step': 200, 'loss': 1.1458087787032127, 'oof_ap': 0.08736146101341316, 's': 90.72208166122437}
+gru_flow_f2 {'step': 400, 'loss': 1.0438170996308327, 'oof_ap': 0.040133370757224125, 's': 182.6451165676117}
+gru_flow_f2 {'step': 600, 'loss': 1.0413074231147765, 'oof_ap': 0.06827323821127693, 's': 274.9267337322235}
+gru_flow_f2 {'step': 800, 'loss': 1.0180866995453834, 'oof_ap': 0.07893135413429768, 's': 366.8300042152405}
+done gru_flow_f2 oof_ap 0.0789 train 367s
+gru_flow_f3 {'step': 200, 'loss': 1.1353756245970725, 'oof_ap': 0.07891622768902277, 's': 91.09945893287659}
+gru_flow_f3 {'step': 400, 'loss': 1.0389695954322815, 'oof_ap': 0.07958850693755004, 's': 182.25210237503052}
+gru_flow_f3 {'step': 600, 'loss': 1.0104430696368218, 'oof_ap': 0.08596597638351748, 's': 273.44584584236145}
+gru_flow_f3 {'step': 800, 'loss': 0.9881376013159752, 'oof_ap': 0.09143715312739895, 's': 364.83437418937683}
+done gru_flow_f3 oof_ap 0.0914 train 365s
+gru_depth_f0 {'step': 200, 'loss': 1.1715316969156264, 'oof_ap': 0.293828744960416, 's': 91.62635159492493}
+gru_depth_f0 {'step': 400, 'loss': 0.8671072731167078, 'oof_ap': 0.43921277805380277, 's': 184.45908188819885}
+gru_depth_f0 {'step': 600, 'loss': 0.741775921806693, 'oof_ap': 0.5810361555309917, 's': 276.8423948287964}
+gru_depth_f0 {'step': 800, 'loss': 0.6539912551641465, 'oof_ap': 0.5980970143304997, 's': 369.2306880950928}
+done gru_depth_f0 oof_ap 0.5981 train 369s
+gru_depth_f1 {'step': 200, 'loss': 1.0907561522722244, 'oof_ap': 0.41632259022264984, 's': 91.33803462982178}
+gru_depth_f1 {'step': 400, 'loss': 0.8417143659293651, 'oof_ap': 0.2891429862171744, 's': 183.68499541282654}
+gru_depth_f1 {'step': 600, 'loss': 0.725609979480505, 'oof_ap': 0.4725718646186717, 's': 276.12776732444763}
+gru_depth_f1 {'step': 800, 'loss': 0.6792755025625229, 'oof_ap': 0.44368245278457324, 's': 368.60970282554626}
+done gru_depth_f1 oof_ap 0.4437 train 369s
+gru_depth_f2 {'step': 200, 'loss': 1.1788623061776162, 'oof_ap': 0.3465809441996501, 's': 90.99218249320984}
+gru_depth_f2 {'step': 400, 'loss': 0.770046359449625, 'oof_ap': 0.44609338166131807, 's': 183.61414694786072}
+gru_depth_f2 {'step': 600, 'loss': 0.6504562499374151, 'oof_ap': 0.5075213035088608, 's': 275.87574195861816}
+gru_depth_f2 {'step': 800, 'loss': 0.5800510921701789, 'oof_ap': 0.5061388197440931, 's': 368.2201416492462}
+done gru_depth_f2 oof_ap 0.5061 train 368s
+gru_depth_f3 {'step': 200, 'loss': 1.0553681397438048, 'oof_ap': 0.29141380069685574, 's': 90.91894626617432}
+gru_depth_f3 {'step': 400, 'loss': 0.7727283284813166, 'oof_ap': 0.27846349548665905, 's': 182.66848754882812}
+gru_depth_f3 {'step': 600, 'loss': 0.7131845183670521, 'oof_ap': 0.3138849691581899, 's': 274.2261242866516}
+gru_depth_f3 {'step': 800, 'loss': 0.6922446604818105, 'oof_ap': 0.3303939917778733, 's': 365.65629267692566}
+done gru_depth_f3 oof_ap 0.3304 train 366s
+gru_nocount_f0 {'step': 200, 'loss': 1.1851066699624062, 'oof_ap': 0.07703415515721648, 's': 90.25283408164978}
+gru_nocount_f0 {'step': 400, 'loss': 1.032279376089573, 'oof_ap': 0.07526559375888235, 's': 182.16636276245117}
+gru_nocount_f0 {'step': 600, 'loss': 1.0162568214535712, 'oof_ap': 0.08917910973540878, 's': 273.49600291252136}
+gru_nocount_f0 {'step': 800, 'loss': 0.9717595368623734, 'oof_ap': 0.09236263175411526, 's': 365.1717336177826}
+done gru_nocount_f0 oof_ap 0.0924 train 365s
+gru_nocount_f1 {'step': 200, 'loss': 1.1770846551656724, 'oof_ap': 0.041068286899370116, 's': 90.12694501876831}
+gru_nocount_f1 {'step': 400, 'loss': 1.0376535427570344, 'oof_ap': 0.0423498369585056, 's': 181.36765027046204}
+gru_nocount_f1 {'step': 600, 'loss': 1.0136309033632278, 'oof_ap': 0.04865518349413563, 's': 273.04736042022705}
+gru_nocount_f1 {'step': 800, 'loss': 1.0013130342960357, 'oof_ap': 0.04950139192210335, 's': 364.4907639026642}
+done gru_nocount_f1 oof_ap 0.0495 train 364s
+gru_nocount_f2 {'step': 200, 'loss': 1.190754027068615, 'oof_ap': 0.06010947677307167, 's': 90.58205914497375}
+gru_nocount_f2 {'step': 400, 'loss': 1.0376454436779021, 'oof_ap': 0.05091485031454829, 's': 182.14472699165344}
+gru_nocount_f2 {'step': 600, 'loss': 1.0246254634857177, 'oof_ap': 0.07417236035006057, 's': 273.6113886833191}
+gru_nocount_f2 {'step': 800, 'loss': 0.9955297669768334, 'oof_ap': 0.08036201170335927, 's': 365.58857345581055}
+done gru_nocount_f2 oof_ap 0.0804 train 366s
+gru_nocount_f3 {'step': 200, 'loss': 1.1450139072537422, 'oof_ap': 0.08038467340937736, 's': 89.99860787391663}
+gru_nocount_f3 {'step': 400, 'loss': 1.0351448726654053, 'oof_ap': 0.08146356380095575, 's': 180.93054032325745}
+gru_nocount_f3 {'step': 600, 'loss': 1.0013003143668175, 'oof_ap': 0.09843191013895737, 's': 271.87658977508545}
+gru_nocount_f3 {'step': 800, 'loss': 0.983739470243454, 'oof_ap': 0.09903692393393151, 's': 362.25373578071594}
+done gru_nocount_f3 oof_ap 0.099 train 362s
+gru_dropfix_f0 {'step': 200, 'loss': 1.16402861982584, 'oof_ap': 0.07134445856735235, 's': 90.43702459335327}
+gru_dropfix_f0 {'step': 400, 'loss': 1.0502143722772599, 'oof_ap': 0.08112344157643199, 's': 181.7331931591034}
+gru_dropfix_f0 {'step': 600, 'loss': 1.0411893993616104, 'oof_ap': 0.07830903917536938, 's': 273.09414291381836}
+gru_dropfix_f0 {'step': 800, 'loss': 1.0252054554224015, 'oof_ap': 0.08151406876723907, 's': 364.8193709850311}
+done gru_dropfix_f0 oof_ap 0.0815 train 365s
+gru_dropfix_f1 {'step': 200, 'loss': 1.1718126633763313, 'oof_ap': 0.034727024803265255, 's': 90.19131016731262}
+gru_dropfix_f1 {'step': 400, 'loss': 1.056413116157055, 'oof_ap': 0.04297089750295759, 's': 181.39357042312622}
+gru_dropfix_f1 {'step': 600, 'loss': 1.0396121069788933, 'oof_ap': 0.04512488754027888, 's': 272.54133772850037}
+gru_dropfix_f1 {'step': 800, 'loss': 1.0263432750105859, 'oof_ap': 0.0444790388140184, 's': 363.59035086631775}
+done gru_dropfix_f1 oof_ap 0.0445 train 364s
+gru_dropfix_f2 {'step': 200, 'loss': 1.1892089959979057, 'oof_ap': 0.038682300511552734, 's': 90.2445821762085}
+gru_dropfix_f2 {'step': 400, 'loss': 1.0641905069351196, 'oof_ap': 0.0379669332756131, 's': 181.38576817512512}
+gru_dropfix_f2 {'step': 600, 'loss': 1.0455676087737082, 'oof_ap': 0.055836245532003705, 's': 272.73489594459534}
+gru_dropfix_f2 {'step': 800, 'loss': 1.0390887078642845, 'oof_ap': 0.05584836668145615, 's': 363.73810720443726}
+done gru_dropfix_f2 oof_ap 0.0558 train 364s
+gru_dropfix_f3 {'step': 200, 'loss': 1.1527558127045632, 'oof_ap': 0.06518548733374466, 's': 89.4861707687378}
+gru_dropfix_f3 {'step': 400, 'loss': 1.0452623212337493, 'oof_ap': 0.0815248654899061, 's': 180.146338224411}
+gru_dropfix_f3 {'step': 600, 'loss': 1.0259851107001305, 'oof_ap': 0.08717032919195036, 's': 270.4306218624115}
+gru_dropfix_f3 {'step': 800, 'loss': 1.009252924323082, 'oof_ap': 0.08989919266875968, 's': 361.0589096546173}
+done gru_dropfix_f3 oof_ap 0.0899 train 361s
+gru_dropres_f0 {'step': 200, 'loss': 1.1524053260684013, 'oof_ap': 0.0730722466550792, 's': 90.41583514213562}
+gru_dropres_f0 {'step': 400, 'loss': 1.0530148711800575, 'oof_ap': 0.08808425458616255, 's': 181.6848123073578}
+gru_dropres_f0 {'step': 600, 'loss': 1.0218224638700486, 'oof_ap': 0.10169396058887203, 's': 273.13453555107117}
+gru_dropres_f0 {'step': 800, 'loss': 1.0121608099341393, 'oof_ap': 0.10758597256956043, 's': 364.4558336734772}
+done gru_dropres_f0 oof_ap 0.1076 train 364s
+gru_dropres_f1 {'step': 200, 'loss': 1.1638713794946671, 'oof_ap': 0.043245736613971755, 's': 90.63682150840759}
+gru_dropres_f1 {'step': 400, 'loss': 1.0415849471092224, 'oof_ap': 0.04809907820172065, 's': 181.66301250457764}
+gru_dropres_f1 {'step': 600, 'loss': 1.0384228813648224, 'oof_ap': 0.051084371153621494, 's': 272.7261414527893}
+gru_dropres_f1 {'step': 800, 'loss': 1.0074904653429986, 'oof_ap': 0.04904870475760659, 's': 364.2004466056824}
+done gru_dropres_f1 oof_ap 0.049 train 364s
+gru_dropres_f2 {'step': 200, 'loss': 1.1823674076795578, 'oof_ap': 0.03891065912179397, 's': 90.1240611076355}
+gru_dropres_f2 {'step': 400, 'loss': 1.056928580403328, 'oof_ap': 0.053299476709321524, 's': 181.6097707748413}
+gru_dropres_f2 {'step': 600, 'loss': 1.0367365819215775, 'oof_ap': 0.05152286701210277, 's': 272.7587866783142}
+gru_dropres_f2 {'step': 800, 'loss': 1.02787969738245, 'oof_ap': 0.06460136713013069, 's': 363.7646133899689}
+done gru_dropres_f2 oof_ap 0.0646 train 364s
+gru_dropres_f3 {'step': 200, 'loss': 1.151136968433857, 'oof_ap': 0.06803396264429777, 's': 90.28616333007812}
+gru_dropres_f3 {'step': 400, 'loss': 1.0496657997369767, 'oof_ap': 0.08209371855597042, 's': 180.6603808403015}
+gru_dropres_f3 {'step': 600, 'loss': 1.0323160126805306, 'oof_ap': 0.09583214486246847, 's': 271.00447964668274}
+gru_dropres_f3 {'step': 800, 'loss': 1.0100560864806176, 'oof_ap': 0.0975007969972021, 's': 361.6830849647522}
+done gru_dropres_f3 oof_ap 0.0975 train 362s
+gru_w25_f0 {'step': 200, 'loss': 1.1637451562285424, 'oof_ap': 0.054758573812580445, 's': 90.21889877319336}
+gru_w25_f0 {'step': 400, 'loss': 1.024271337389946, 'oof_ap': 0.061106580618802774, 's': 181.08020114898682}
+gru_w25_f0 {'step': 600, 'loss': 1.0187131232023239, 'oof_ap': 0.06410040100962587, 's': 271.71115732192993}
+gru_w25_f0 {'step': 800, 'loss': 0.996422905921936, 'oof_ap': 0.07060592610372196, 's': 362.19629192352295}
+done gru_w25_f0 oof_ap 0.0706 train 362s
+gru_w25_f1 {'step': 200, 'loss': 1.145918889939785, 'oof_ap': 0.030464909476611065, 's': 90.47368907928467}
+gru_w25_f1 {'step': 400, 'loss': 1.0437810689210891, 'oof_ap': 0.03453806461781173, 's': 181.08687710762024}
+gru_w25_f1 {'step': 600, 'loss': 1.020570138990879, 'oof_ap': 0.031047143377229938, 's': 271.88642978668213}
+gru_w25_f1 {'step': 800, 'loss': 1.0090711003541946, 'oof_ap': 0.03314166602025375, 's': 362.46036672592163}
+done gru_w25_f1 oof_ap 0.0331 train 362s
+gru_w25_f2 {'step': 200, 'loss': 1.1718816772103309, 'oof_ap': 0.04706830254378578, 's': 90.23799967765808}
+gru_w25_f2 {'step': 400, 'loss': 1.0371845015883445, 'oof_ap': 0.04077320690290278, 's': 181.33061051368713}
+gru_w25_f2 {'step': 600, 'loss': 1.029446129500866, 'oof_ap': 0.05881066989942904, 's': 272.0561361312866}
+gru_w25_f2 {'step': 800, 'loss': 1.0134648406505584, 'oof_ap': 0.05483493535906332, 's': 362.5013632774353}
+done gru_w25_f2 oof_ap 0.0548 train 363s
+gru_w25_f3 {'step': 200, 'loss': 1.13894915163517, 'oof_ap': 0.06495768676382783, 's': 90.15108966827393}
+gru_w25_f3 {'step': 400, 'loss': 1.0445018967986106, 'oof_ap': 0.06784267583222993, 's': 180.60234570503235}
+gru_w25_f3 {'step': 600, 'loss': 1.0298438343405723, 'oof_ap': 0.07618056191866006, 's': 271.36852622032166}
+gru_w25_f3 {'step': 800, 'loss': 1.0245881256461145, 'oof_ap': 0.07968634211799916, 's': 361.8403069972992}
+done gru_w25_f3 oof_ap 0.0797 train 362s
+gru_w100_f0 {'step': 200, 'loss': 1.1172455084323882, 'oof_ap': 0.04589082400298669, 's': 91.09150409698486}
+gru_w100_f0 {'step': 400, 'loss': 0.9805013802647591, 'oof_ap': 0.04300490108796936, 's': 182.80457377433777}
+gru_w100_f0 {'step': 600, 'loss': 0.9707713964581489, 'oof_ap': 0.045199253997270955, 's': 273.814710855484}
+gru_w100_f0 {'step': 800, 'loss': 0.9573154771327972, 'oof_ap': 0.04502829721173925, 's': 365.276465177536}
+done gru_w100_f0 oof_ap 0.045 train 365s
+gru_w100_f1 {'step': 200, 'loss': 1.14118701338768, 'oof_ap': 0.037315694171403686, 's': 91.01884055137634}
+gru_w100_f1 {'step': 400, 'loss': 0.9292761304974556, 'oof_ap': 0.040682048705006954, 's': 182.05005025863647}
+gru_w100_f1 {'step': 600, 'loss': 0.7719194008409977, 'oof_ap': 0.07218856702324256, 's': 273.4191560745239}
+gru_w100_f1 {'step': 800, 'loss': 0.5648612995445729, 'oof_ap': 0.060717528961870944, 's': 364.34489393234253}
+done gru_w100_f1 oof_ap 0.0607 train 364s
+gru_w100_f2 {'step': 200, 'loss': 1.142858453989029, 'oof_ap': 0.03289433742643393, 's': 90.71628928184509}
+gru_w100_f2 {'step': 400, 'loss': 1.0410321155190467, 'oof_ap': 0.04215222413207227, 's': 181.5425591468811}
+gru_w100_f2 {'step': 600, 'loss': 0.9255085253715515, 'oof_ap': 0.04541824301589778, 's': 272.61718344688416}
+gru_w100_f2 {'step': 800, 'loss': 0.7653120216727257, 'oof_ap': 0.11772463552370772, 's': 363.9320194721222}
+done gru_w100_f2 oof_ap 0.1177 train 364s
+gru_w100_f3 {'step': 200, 'loss': 1.1345520845055581, 'oof_ap': 0.0586519392408822, 's': 90.92909550666809}
+gru_w100_f3 {'step': 400, 'loss': 1.0400627979636192, 'oof_ap': 0.05776000661298663, 's': 181.90181946754456}
+gru_w100_f3 {'step': 600, 'loss': 0.8956672503054142, 'oof_ap': 0.06489433006474626, 's': 273.06353545188904}
+gru_w100_f3 {'step': 800, 'loss': 0.755870727300644, 'oof_ap': 0.07551258108640262, 's': 363.9382429122925}
+done gru_w100_f3 oof_ap 0.0755 train 364s
+chain done
