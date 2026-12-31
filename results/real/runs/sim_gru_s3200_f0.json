@@ -1,0 +1,14 @@
+{
+ "run": "sim_gru_s3200_f0",
+ "arm": "sim",
+ "source": "gru_s3200_f0",
+ "held": [
+  "scene13_dyn_test_01",
+  "scene14_dyn_test_01",
+  "scene16_d_dyn_test_02",
+  "scene13_dyn_test_02",
+  "scene15_dyn_test_03",
+  "scene14_dyn_test_00",
+  "scene16_d_dyn_test_00"
+ ]
+}
